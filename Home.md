@@ -1,1 +1,1 @@
-### [MS Chart Analysis](./ms-chart-analysis)
+### [차트 구성 요소](./ms-chart-analysis)
