@@ -1,1 +1,1 @@
-### MS Chart Analysis
+### [MS Chart Analysis](../ms-chart-analysis)
