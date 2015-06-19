@@ -2,7 +2,7 @@
 
 ![Microsoft Chart Controls](https://i-msdn.sec.s-msft.com/dynimg/IC267997.gif)
 
-* 차트 픽쳐(Chart Picture)
+* 차트 픽쳐 (Chart Picture)
 
   차트가 구성되는 전체를 말함니다.
 
