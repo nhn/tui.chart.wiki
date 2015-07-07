@@ -7,11 +7,12 @@ var options = {
   isStacked: true, // stack 형태로 그래프를 표현할 것인가
   colors: ['#b0120a', '#ffab91'], //시리즈, 범례 커스텀 색상 배열
   hAxis: {
-    title: 'Total Population',
-    minValue: 0 // min value 임의 설정
+    title: 'Total Population'
   },
   vAxis: {
-    title: 'City'
+    title: 'City',
+    minValue: 0 // min value 임의 설정
+    format: '0.00' // label format
   },
   bars: 'vertical' // 바차트 타입 horizontal, vertical
 };
