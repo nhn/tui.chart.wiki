@@ -18,6 +18,7 @@
 * Axis Area O
 * Plot Area O
 * Series Area O
+* Series Popup
 * Legend Area
 
 ### 지원 옵션
@@ -52,7 +53,6 @@
 * 각종 Label, Title 길이 관련 처리 (ex: 영역을 넘어 갈 경우의 회전, 글줄임 처리)
 * Legend 위치 변경 구현안됨
 * - Axis 처리 구현 안됨
-* Series 마우스 오버 시 Popup 구현안됨
 * Series Marker 표시 구현안됨
 * Stocked Bar 차트 구현안됨
 * IE8에서 Vertical Axis Title 회전시 글자 깨짐 현상
