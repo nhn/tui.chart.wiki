@@ -53,5 +53,6 @@
 * - Axis 처리 구현 안됨
 * Series 마우스 오버 시 Popup 구현안됨
 * Series Marker 표시 구현안됨
+* Stocked Bar 차트 구현안됨
 * IE8에서 Vertical Axis Title 회전시 글자 깨짐 현상
 
