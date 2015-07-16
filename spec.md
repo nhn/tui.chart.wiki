@@ -1,5 +1,6 @@
 ## 2015년 7월 21일 배포 Spec
 
+*O 표시는 현재 구현된 상태임
 ### 지원 OS
 * Windows XP+
 * 최신 iOS
@@ -19,7 +20,7 @@
 * Series Area O
 * Legend Area
 
-### 지원 옵션 (O표시는 현재 구현된 상태임)
+### 지원 옵션
 * Chart Title
   * Title 변경
   * Font 변경
