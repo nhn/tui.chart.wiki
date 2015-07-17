@@ -14,12 +14,12 @@
 * Bar 차트
 
 ### 지원 영역
-* Chart Title Area
+* Chart Title Area O
 * Axis Area O
 * Plot Area O
 * Series Area O
 * Series Popup
-* Legend Area
+* Legend Area O
 
 ### 지원 옵션
 * Chart Title
