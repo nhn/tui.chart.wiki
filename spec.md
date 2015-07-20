@@ -23,7 +23,7 @@
 
 ### 지원 옵션
 * Chart Title
-  * Title 변경
+  * Title 변경 O
   * Font 변경
   * Font Size 변경
 * Axis
