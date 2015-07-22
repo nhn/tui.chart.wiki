@@ -18,34 +18,33 @@
 * Axis Area O
 * Plot Area O
 * Series Area O
-* Series Popup
+* Popup Area O
 * Legend Area O
 
 ### 지원 옵션
 * Chart Title
   * Title 변경 O
   * Font 변경
-  * Font Size 변경
+  * Font Size 변경 O
+  * Font 색상 변경 O
 * Axis
   * Title
     * Title 변경 O
     * Font 변경
     * Font Size 변경 O
+    * Font 색상 변경 O
   * Label
     * Font 변경
     * Font Size 변경 O
     * Format 설정 (ex: 10.01) O
   * Tick
     * 최소 Tick 설정 O
+    * Tick 색상 변경
 * Series
   * 색상 변경 O
-  * 테두리 색상 변경
 * Plot
   * 배경색 변경
   * 라인색 변경
-* Legend
-  * 배경색 변경
-  * 테두리색 변경
 * x, y 축 변경 O
 
 ### 제약 사항
