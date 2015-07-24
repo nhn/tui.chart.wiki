@@ -1,3 +1,4 @@
+### 차트 기본 테마
 
 ```javascript
 var defaultTheme = {
