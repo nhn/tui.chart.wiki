@@ -53,35 +53,55 @@ ne.application.chart.lineChart(container, data);
 ### Register Theme
 ```javascript
 var theme = {
+    chart: {
+        background: '#ffffff', // chart background
+        fontFamily: 'Verdana' // chart font family
+    },
+    title: {
+        fontSize: 16, // font size of chart title
+        fontFamily: 'Arial', // font family of chart title
+        color: 'blue', // font color of chart title
+        background: 'ivory' // background of chart title area
+    },
     vAxis: {
-        tickColor: '#ccbd9a',
+        tickColor: '#ccbd9a', tick color of vertical axis
         title: {
-            color: '#333333'
+            fontSize: 12, // font size of vertical axis
+            fontFamily: 'courier new', // font family of vertical axis
+            color: '#333333' // font color of vertical axis
         },
         label: {
-            color: '#6f491d'
+            fontSize: 11, // font size of vertical label
+            fontFamily: 'Aria', // font family of vertical label
+            color: '#6f491d' // font color of vertical label
         }
     },
     hAxis: {
-        tickColor: '#ccbd9a',
+        tickColor: '#ccbd9a', tick color of horizontal axis
         title: {
-            color: '#333333'
+            fontSize: 12, // font size of horizontal axis
+            fontFamily: 'courier new', // font family of horizontal axis
+            color: '#6f491d' // font color of horizontal axis
         },
         label: {
-            color: '#6f491d'
+            fontSize: 11, // font size of horizontal label
+            fontFamily: 'Aria', // font family of horizontal label
+            color: '#6f491d' // font color of horizontal label
         }
     },
     plot: {
-        lineColor: '#e5dbc4',
-        background: '#f6f1e5'
+        lineColor: '#e5dbc4', // plot line color
+        background: '#f6f1e5' // plot background color
     },
     series: {
-        colors: ['#40abb4', '#e78a31', '#c1c452', '#795224', '#f5f5f5'],
-        borderColor: '#8e6535'
+        colors: ['#40abb4', '#e78a31', '#c1c452', '#795224', '#f5f5f5'], // series colors
+        borderColor: '#8e6535' // series border color
     },
     legend: {
         label: {
-            color: '#6f491d'
+            fontSize: 12, // font size of legend label
+            fontFamily: 'courier new', // font family of legend label
+            color: '#6f491d' // font color of legend label
         }
     }
 };
@@ -108,10 +128,13 @@ var options = {
     },
     vAxis: {
         title: 'Vertical Axis' // vertical axis title
-        min: 0 // minimal data axis value
+        min: 0 // minimal value of data axis
     },
     hAxis: {
         title: 'Horizontal Axis' // horizontal axis title
+    },
+    series: {
+        hasDot: true // whether line chart has dot or not
     },
     tooltip: {
         suffix: 'pt' // tooltip content suffix
