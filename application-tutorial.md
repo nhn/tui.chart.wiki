@@ -64,7 +64,7 @@ var theme = {
         background: 'ivory' // background of chart title area
     },
     vAxis: {
-        tickColor: '#ccbd9a', tick color of vertical axis
+        tickColor: '#ccbd9a', // tick color of vertical axis
         title: {
             fontSize: 12, // font size of vertical axis
             fontFamily: 'courier new', // font family of vertical axis
@@ -77,7 +77,7 @@ var theme = {
         }
     },
     hAxis: {
-        tickColor: '#ccbd9a', tick color of horizontal axis
+        tickColor: '#ccbd9a', // tick color of horizontal axis
         title: {
             fontSize: 12, // font size of horizontal axis
             fontFamily: 'courier new', // font family of horizontal axis
