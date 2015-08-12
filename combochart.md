@@ -8,11 +8,7 @@ var barData = [
       ['Legend4', 80, 10, 70],
     ],
     lineData = [
-      ['Groups', 'Group1', 'Group2', 'Group3'],
-      ['Legend1', 2, 3, 50],
-      ['Legend2', 4, 40, 60],
-      ['Legend3', 6, 5, 10],
-      ['Legend4', 8, 1, 70],
+      ['Legend1', 40, 30, 70]
     ],
     options = {
       series: {
