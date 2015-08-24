@@ -1,7 +1,7 @@
 ### 차트 데이터 입력방식 1
 ```javascript
 // 일반차트
-var data1  = {
+var data  = {
     categories: ['cate1', 'cate2', 'cate3'],
     series: [{
         name: 'John',
@@ -16,7 +16,7 @@ var data1  = {
 };
 
 // 콤보차트
-var comboData1  = {
+var comboData  = {
     categories: ['cate1', 'cate2', 'cate3'],
     series: {
         column: [{
