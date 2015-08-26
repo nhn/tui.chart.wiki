@@ -209,6 +209,38 @@ var theme = {
 };
 ```
 
+### Combo Chart Theme
+```javascript
+var theme = {
+    //...
+    "yAxis": {
+        "column": {
+            "tickColor": "#ccbd9a",
+            "title": {
+                "color": "#333333"
+            },
+            "label": {
+                "color": "#6f491d"
+            }
+        },
+        "line": {
+        //...
+        }
+    },
+    //...
+    "series": {
+            "column": {
+                "colors": ["#40abb4", "#e78a31", "#c1c452", "#795224", "#f5f5f5"],
+                "borderColor": "#8e6535"
+            },
+            "line": {
+                //...
+            },
+    },
+    //...
+};
+```
+
 ## Options
 ```javascript
 
