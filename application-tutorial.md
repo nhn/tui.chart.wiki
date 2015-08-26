@@ -152,7 +152,7 @@ var options = {
 };
 chart.lineChart(container, data, options);
 ```
-### Full Theme
+### Base Theme
 ```javascript
 var theme = {
     chart: {
