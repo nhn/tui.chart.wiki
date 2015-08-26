@@ -286,14 +286,14 @@ var options = {
     yAxis: [
         {
             title: 'Y Axis' // y axis title
-            min: 0, // minimum value of y data axis
-            max: 90, // maximum value of y data axis,
-            chartType: 'line'
+            min: 0, // minimum value of y axis
+            max: 90, // maximum value of y axis,
+            chartType: 'line' // mapping chart type
         },
         {
             title: 'YR Axis' // yr axis title
-            min: 0, // minimum value of y data axis
-            max: 90 // maximum value of y data axis
+            min: 0, // minimum value of yr axis
+            max: 90 // maximum value of yr axis
         },
     ],
     series: {
