@@ -152,7 +152,7 @@ var options = {
 };
 chart.lineChart(container, data, options);
 ```
-### Basic Theme
+### Full Theme
 ```javascript
 var theme = {
     chart: {
@@ -242,6 +242,8 @@ var theme = {
 ```
 
 ## Options
+
+### Full Options.
 ```javascript
 
 var options = {
@@ -251,25 +253,69 @@ var options = {
         title: 'Chart title', // chart title
         format: '1,000' // value format type
     },
-    vAxis: {
-        title: 'Vertical Axis' // vertical axis title
-        min: 0 // minimal value of data axis
+    yAxis: {
+        title: 'Y Axis' // y axis title
+        min: 0, // minimum value of y data axis
+        max: 90 // maximum value of y data axis
     },
     hAxis: {
-        title: 'Horizontal Axis' // horizontal axis title
+        title: 'X Axis' // horizontal axis title
+        min: 0, // minimum value of x data axis
+        max: 90 // maximum value of x data axis
     },
     series: {
         hasDot: true // whether line chart has dot or not
+        stacked: 'normal' // stacked type of bar, column chart (ex: percent, normal)
     },
     tooltip: {
         suffix: 'pt' // tooltip content suffix
-        template: '<div>{{label}}:{{legendLabel}}:{{value}}:{{suffix}}</div>' // template
+        template: '<div>{{label}}:{{legendLabel}}:{{value}}:{{suffix}}</div>', // tooltip template
+        position: 'left top', // base position of tooltip (ex: left|center|right top|middle|bottom)
+        addPosition: { // add position value of tooltip
+            left: 10,
+            top: 10
+        }
     },
     theme: 'themeName' // theme name
 };
 ```
 
-### format option
+### Combo Chart Options
+```javascript
+var options = {
+    yAxis: [
+        {
+            title: 'Y Axis' // y axis title
+            min: 0, // minimum value of y data axis
+            max: 90, // maximum value of y data axis,
+            chartType: 'line'
+        },
+        {
+            title: 'YR Axis' // yr axis title
+            min: 0, // minimum value of y data axis
+            max: 90 // maximum value of y data axis
+        },
+    ],
+    series: {
+        column: {
+            stacked: 'normal'
+        },
+        line: {
+            hasDot: true
+        }
+    },
+    tooltip: {
+        column: {
+            suffix: 'px'
+        },
+        line: {
+            suffix: '%'
+        }
+    }
+};
+```
+
+### Format Option
 ```javascript
 // Decimal format
 var value = 1.1122;
