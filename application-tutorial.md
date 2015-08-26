@@ -137,6 +137,25 @@ ne.application.chart.pieChart(container, data);
 ```javascript
 var theme = {
     chart: {
+        background: '#ffffff',
+        fontFamily: 'Verdana'
+    },
+    //...
+};
+chart.registerTheme('themeName', theme);
+```
+### Use Theme
+```javascript
+//...
+var options = {
+    theme: 'themeName'
+};
+chart.lineChart(container, data, options);
+```
+### Full Theme
+```javascript
+var theme = {
+    chart: {
         background: '#ffffff', // chart background
         fontFamily: 'Verdana' // chart font family
     },
@@ -188,15 +207,6 @@ var theme = {
         }
     }
 };
-chart.registerTheme('themeName', theme);
-```
-### Use Theme
-```javascript
-//...
-var options = {
-    theme: 'themeName'
-};
-chart.lineChart(container, data, options);
 ```
 
 ## Options
