@@ -9,20 +9,34 @@ bower install ne-application-chart
 ### Bar Chart
 ```html
 <!-- ... -->
-<link rel="stylesheet" type="text/css" href="bower_components/ne-application-chart/dist/style.min.css" />
+<link rel="stylesheet" type="text/css" href="bower_components/ne-application-chart/dist/application-chart.min.css" />
 <!-- ... -->
 <script src="bower_components/ne-code-snippet/code-snippet.min.js"></script>
 <script src="bower_components/raphael/raphael-min.js"></script>
 <script src="bower_components/ne-application-chart/dist/application-chart.min.js"></script>
 <script>
 var container = document.getElementById('container-id'),
-    data = [
-        ['Groups', 'Group1', 'Group2', 'Group3'],
-        ['Legend1', 20, 30, 50],
-        ['Legend2', 40, 40, 60],
-        ['Legend3', 60, 50, 10],
-        ['Legend4', 80, 10, 70]
-    ];
+    data = {
+        categories: ['cate1', 'cate2', 'cate3'],
+        series: [
+            {
+                name: 'Legend1',
+                data: [20, 30, 50]
+            },
+            {
+                name: 'Legend2',
+                data: [40, 40, 60]
+            },
+            {
+                name: 'Legend3',
+                data: [60, 50, 10]
+            },
+            {
+                name: 'Legend4',
+                data: [80, 10, 70]
+            }
+        ]
+    };
 
 ne.application.chart.barChart(container, data);
 </script>
@@ -48,7 +62,76 @@ var container = document.getElementById('container-id'),
 ne.application.chart.lineChart(container, data);
 ```
 
+### Combo Chart
+```javascript
+var container = document.getElementById('container-id'),
+    data = {
+        categories: ['cate1', 'cate2', 'cate3'],
+        series: {
+            column: [
+                {
+                    name: 'Legend1',
+                    data: [20, 30, 50]
+                },
+                {
+                    name: 'Legend2',
+                    data: [40, 40, 60]
+                },
+                {
+                    name: 'Legend3',
+                    data: [60, 50, 10]
+                },
+                {
+                    name: 'Legend4',
+                    data: [80, 10, 70]
+                }
+            ],
+            line: [
+                {
+                    name: 'Legend2_1',
+                    data: [1, 2, 3]
+                }
+            ]
+        }
+    };
 
+ne.application.chart.comboChart(container, data);
+```
+
+### Pie Chart
+```javascript
+var container = document.getElementById('container-id'),
+    data = {
+        series: [
+            {
+                name: 'Legend1',
+                data: 20
+            },
+            {
+                name: 'Legend2',
+                data: 50
+            },
+            {
+                name: 'Legend3',
+                data: 60
+            },
+            {
+                name: 'Legend4',
+                data: 80
+            },
+            {
+                name: 'Legend5',
+                data: 10
+            },
+            {
+                name: 'Legend6',
+                data: 30
+            }
+        ]
+    };
+
+ne.application.chart.pieChart(container, data);
+```
 ## Design Theme
 ### Register Theme
 ```javascript
