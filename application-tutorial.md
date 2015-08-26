@@ -152,7 +152,7 @@ var options = {
 };
 chart.lineChart(container, data, options);
 ```
-### Base Theme
+### Basic Theme
 ```javascript
 var theme = {
     chart: {
@@ -165,30 +165,30 @@ var theme = {
         color: 'blue', // font color of chart title
         background: 'ivory' // background of chart title area
     },
-    vAxis: {
-        tickColor: '#ccbd9a', // tick color of vertical axis
+    yAxis: {
+        tickColor: '#ccbd9a', // tick color of y axis
         title: {
-            fontSize: 12, // font size of vertical axis
-            fontFamily: 'courier new', // font family of vertical axis
-            color: '#333333' // font color of vertical axis
+            fontSize: 12, // font size of y axis title
+            fontFamily: 'courier new', // font family of y axis title
+            color: '#333333' // font color of y axis title
         },
         label: {
-            fontSize: 11, // font size of vertical label
-            fontFamily: 'Aria', // font family of vertical label
-            color: '#6f491d' // font color of vertical label
+            fontSize: 11, // font size of y axis label
+            fontFamily: 'Aria', // font family of y axis label
+            color: '#6f491d' // font color of y axis label
         }
     },
-    hAxis: {
-        tickColor: '#ccbd9a', // tick color of horizontal axis
+    xAxis: {
+        tickColor: '#ccbd9a', // tick color of x axis
         title: {
-            fontSize: 12, // font size of horizontal axis
-            fontFamily: 'courier new', // font family of horizontal axis
-            color: '#6f491d' // font color of horizontal axis
+            fontSize: 12, // font size of x axis title
+            fontFamily: 'courier new', // font family of x axis title
+            color: '#6f491d' // font color of x axis title
         },
         label: {
-            fontSize: 11, // font size of horizontal label
-            fontFamily: 'Aria', // font family of horizontal label
-            color: '#6f491d' // font color of horizontal label
+            fontSize: 11, // font size of x axis label
+            fontFamily: 'Aria', // font family of x axis label
+            color: '#6f491d' // font color of x axis label
         }
     },
     plot: {
