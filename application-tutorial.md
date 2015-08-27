@@ -36,7 +36,20 @@ var container = document.getElementById('container-id'),
                 data: [80, 10, 70]
             }
         ]
-    };
+    },
+    options: {
+        chart: {
+            width: 500,
+            height: 400,
+            title: 'Chart Title'
+        }
+        yAxis: {
+            title: 'Y Axis Title'
+        },
+        xAxis: {
+            title: 'X Axis Title'
+        }
+    }
 
 ne.application.chart.barChart(container, data);
 </script>
