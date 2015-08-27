@@ -256,7 +256,7 @@ var theme = {
 
 ## Options
 
-### Full Options.
+### Full Options
 ```javascript
 
 var options = {
