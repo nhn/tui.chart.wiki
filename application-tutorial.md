@@ -45,9 +45,9 @@ ne.application.chart.barChart(container, data);
 ### Column Chart
 ```javascript
 var container = document.getElementById('container-id'),
-    data = [
+    data = {
         //...
-    ];
+    };
 
 ne.application.chart.columnChart(container, data);
 ```
@@ -55,9 +55,9 @@ ne.application.chart.columnChart(container, data);
 ### Line Chart
 ```javascript
 var container = document.getElementById('container-id'),
-    data = [
+    data = {
         //...
-    ];
+    };
 
 ne.application.chart.lineChart(container, data);
 ```
