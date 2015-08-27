@@ -51,7 +51,7 @@ var container = document.getElementById('container-id'),
         }
     }
 
-ne.application.chart.barChart(container, data);
+ne.application.chart.barChart(container, data, options);
 </script>
 ```
 
