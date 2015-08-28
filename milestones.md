@@ -76,4 +76,4 @@
 ### milstone-201602 ~
 * dynamic 차트
   * http://www.highcharts.com/demo/dynamic-update
-* 3d 작업 시작
+* 3d 차트
