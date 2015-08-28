@@ -8,7 +8,7 @@
   * http://www.highcharts.com/demo/area-basic
 
 ### milstone-201510
-* bar, column, line, pie, area 차트 마우스 오버 아웃 애니메이션 작업
+* bar, column, line, pie, area 차트 마우스 오버, 마우스 아웃 애니메이션 작업
 * pie 차트 tooltip 위치 표현 방식 변경
 * donut 차트 추가
   * http://ecomfe.github.io/echarts/doc/example/pie2.html#-en
