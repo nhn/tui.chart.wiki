@@ -74,6 +74,6 @@
   * http://www.highcharts.com/demo/line-ajax
 
 ### milstone-201602 ~
-* dynamic charts
+* dynamic 차트
   * http://www.highcharts.com/demo/dynamic-update
 * 3d 작업 시작
