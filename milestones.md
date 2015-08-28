@@ -13,6 +13,7 @@
 * semi circle donut 차트 추가
 * bar, column range 차트 추가
 * area range 차트 추가
+* area range, line combo 추가
 
 ### milstone-201511
 * line chart spline 옵션 추가
