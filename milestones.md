@@ -11,6 +11,8 @@
   * https://github.nhnent.com/fe/application-chart/issues/84
   * https://github.nhnent.com/fe/application-chart/issues/85
 * pie 차트 legend 위치 옵션
+  * right, top, bottom, absolute
+  * 상세 위치 조절
 * pie 차트 legend 표현 형식 확장
   * https://github.nhnent.com/fe/application-chart/issues/80
   * https://github.nhnent.com/fe/application-chart/issues/81
