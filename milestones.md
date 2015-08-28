@@ -59,7 +59,7 @@
 * ajax loaded data
   * http://www.highcharts.com/demo/line-ajax
 
-### milstone-201602
+### milstone-201602 ~
 * dynamic charts
   * http://www.highcharts.com/demo/dynamic-update
 * 3d 작업 시작
