@@ -13,7 +13,7 @@ bower install ne-application-chart
 ## Creating a Chart
 You can easily create a chart using the following sample.
 ### Bar Chart
-Include the Following code in your HTML <HTML> tag
+Include the following code in your HTML <HTML> tag
 ```html
 <!-- include application-chart.min.css -->
 <link rel="stylesheet" type="text/css" href="bower_components/ne-application-chart/dist/application-chart.min.css" />
@@ -90,6 +90,7 @@ ne.application.chart.lineChart(container, data);
 ```
 
 ### Combo Chart
+Combo Chart data is more complicated.
 ```javascript
 var container = document.getElementById('container-id'),
     data = {
@@ -126,6 +127,7 @@ ne.application.chart.comboChart(container, data);
 ```
 
 ### Pie Chart
+Pie chart data is more simple.
 ```javascript
 var container = document.getElementById('container-id'),
     data = {
