@@ -3,7 +3,7 @@
 This application is dependent on ne-code-snippet and Raphael.js.
 Using the Bower, you can download them easily.
 The downloaded file will be saved in ```bower_components``` directory.
-If you want to know more about the Bower, please refer to the 'http://bower.io/'.
+If you want to know more about the Bower, please refer to the http://bower.io/.
 
 ```
 bower install ne-code-snippet
@@ -13,7 +13,7 @@ bower install ne-application-chart
 ## Creating a Chart
 You can easily create a chart using the following sample.
 ### Bar Chart
-Include the following code in your HTML <HTML> tag
+Include the following code in your HTML <HTML> tag.
 ```html
 <!-- include application-chart.min.css -->
 <link rel="stylesheet" type="text/css" href="bower_components/ne-application-chart/dist/application-chart.min.css" />
