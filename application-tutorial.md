@@ -1,7 +1,14 @@
 ## Bower Install
+
+If you use a bower, you will be able to easily use the Chart.
+
+This application is dependent on 'ne-code-snippet' and 'Raphael.js'.
+Using the Bower , you can download them easily.
+The downloaded file will be saved in ```bower_components``` directory.
+
 http://bower.io/
 ```
-bower install ne-codesnippet
+bower install ne-code-snippet
 bower install raphael
 bower install ne-application-chart
 ```
