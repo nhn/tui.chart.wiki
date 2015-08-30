@@ -127,7 +127,7 @@ ne.application.chart.comboChart(container, data);
 ```
 
 ### Pie Chart
-Pie chart data is more simple.
+Pie Chart data is more simple.
 ```javascript
 var container = document.getElementById('container-id'),
     data = {
@@ -162,7 +162,9 @@ var container = document.getElementById('container-id'),
 ne.application.chart.pieChart(container, data);
 ```
 ## Design Theme
+You can apply design to a chart by using themes.
 ### Register Theme
+The code to register the theme.
 ```javascript
 var theme = {
     chart: {
@@ -173,7 +175,8 @@ var theme = {
 };
 chart.registerTheme('themeName', theme);
 ```
-### Use Theme
+### Using themes
+If you want to use themes, you need to add the 'theme' option.
 ```javascript
 //...
 var options = {
