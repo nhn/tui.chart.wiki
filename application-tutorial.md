@@ -1,25 +1,30 @@
 ## Bower Install
 
-If you use a bower, you will be able to easily use the Chart.
-
-This application is dependent on 'ne-code-snippet' and 'Raphael.js'.
-Using the Bower , you can download them easily.
+This application is dependent on ne-code-snippet and Raphael.js.
+Using the Bower, you can download them easily.
 The downloaded file will be saved in ```bower_components``` directory.
+If you want to know more about the Bower, please refer to the 'http://bower.io/'.
 
-http://bower.io/
 ```
 bower install ne-code-snippet
 bower install raphael
 bower install ne-application-chart
 ```
-## Create Chart
+## Creating a Chart
+You can easily create a chart using the following sample.
 ### Bar Chart
+Include the Following code in your HTML <HTML> tag
 ```html
-<!-- ... -->
+<!-- include application-chart.min.css -->
 <link rel="stylesheet" type="text/css" href="bower_components/ne-application-chart/dist/application-chart.min.css" />
-<!-- ... -->
+...
+<!-- add div into body -->
+<div id="container-id"></div>
+...
+<!-- include libraries -->
 <script src="bower_components/ne-code-snippet/code-snippet.min.js"></script>
 <script src="bower_components/raphael/raphael-min.js"></script>
+<!-- include application-chart.min.js -->
 <script src="bower_components/ne-application-chart/dist/application-chart.min.js"></script>
 <script>
 var container = document.getElementById('container-id'),
@@ -63,6 +68,8 @@ ne.application.chart.barChart(container, data, options);
 ```
 
 ### Column Chart
+You can create a chart without options .
+
 ```javascript
 var container = document.getElementById('container-id'),
     data = {
