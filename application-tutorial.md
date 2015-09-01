@@ -185,6 +185,7 @@ var options = {
 chart.lineChart(container, data, options);
 ```
 ### Full Theme
+Here is the full theme that you can use.
 ```javascript
 var theme = {
     chart: {
@@ -242,6 +243,7 @@ var theme = {
 ```
 
 ### Combo Chart Theme
+In this combo chart, you can set themes for each chart.
 ```javascript
 var theme = {
     //...
@@ -274,8 +276,9 @@ var theme = {
 ```
 
 ## Options
-
+Additional information in the chart can be set as options.
 ### Full Options
+Here is the full options that you can use.
 ```javascript
 
 var options = {
@@ -313,6 +316,7 @@ var options = {
 ```
 
 ### Combo Chart Options
+In this combo chart, you can set options for each chart.
 ```javascript
 var options = {
     yAxis: [
