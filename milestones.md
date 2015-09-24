@@ -13,19 +13,21 @@
 * pie 차트 legend 표현 형식 확장
   * https://github.nhnent.com/fe/application-chart/issues/80
   * https://github.nhnent.com/fe/application-chart/issues/81
-* basic area chart 추가
-  * http://www.highcharts.com/demo/area-basic
 
 ### milestone-201510
 * bar, column, line, pie, area 차트 마우스 오버, 마우스 아웃 애니메이션 작업
 * pie 차트 tooltip 위치 표현 방식 변경
   * https://github.nhnent.com/fe/application-chart/issues/82
-* pie 차트 legend 위치 옵션
-  * right, top, bottom, absolute
-  * 상세 위치 조절
 * bar 차트 negative stacked 옵션 작업
   * http://www.highcharts.com/demo/bar-negative-stack
   * https://github.nhnent.com/fe/application-chart/issues/83
+* basic area chart 추가
+  * http://www.highcharts.com/demo/area-basic
+
+### milstone-201511
+* pie 차트 legend 위치 옵션
+  * right, top, bottom, absolute
+  * 상세 위치 조절
 * donut 차트 추가
   * http://ecomfe.github.io/echarts/doc/example/pie2.html#-en
   * https://github.nhnent.com/fe/application-chart/issues/86
@@ -33,7 +35,6 @@
   * http://www.highcharts.com/demo/pie-semi-circle
   * https://github.nhnent.com/fe/application-chart/issues/87
 
-### milstone-201511
 * bar, column 차트 range 옵션 추가
   * http://www.highcharts.com/demo/columnrange
 * area 차트 range 옵션 추가
@@ -52,6 +53,8 @@
   * http://www.highcharts.com/demo/spline-inverted
 * area chart inverted axes 옵션 추가
   * http://www.highcharts.com/demo/area-inverted
+
+
 
 ### milstone-201512
 * scatter 차트 추가
