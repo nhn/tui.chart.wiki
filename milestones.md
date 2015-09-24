@@ -15,9 +15,15 @@
   * https://github.nhnent.com/fe/application-chart/issues/81
 
 ### milestone-201510
-* bar, column, line, pie, area 차트 마우스 오버, 마우스 아웃 애니메이션 작업
-* pie 차트 tooltip 위치 표현 방식 변경
-  * https://github.nhnent.com/fe/application-chart/issues/82
+* 차트 툴립 방식 변경
+  * 외부 차트 라이브러리 검토 - 툴팁이 발생하는 이벤트와 표현방식 검토
+  * 결정된 방식으로 차트 전체적으로 툴팁 방식 변경
+    * pie 차트 tooltip 위치 표현 방식 변경  
+      * https://github.nhnent.com/fe/application-chart/issues/82
+* 라인차트 개선 작업
+  * 외부 라이브러리 검토 - 데이터 구성방식에 따른 라인차트 종류 검토
+  * 결정된 구성방식으로 라인차트 개선 작업 진행 
+* 마우스 동작(오버, 아웃)에 의한 애니메이션 작업
 * bar 차트 negative stacked 옵션 작업
   * http://www.highcharts.com/demo/bar-negative-stack
   * https://github.nhnent.com/fe/application-chart/issues/83
