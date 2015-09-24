@@ -191,8 +191,8 @@ Here is the full theme that you can use.
 ```javascript
 var theme = {
     chart: {
-        background: '#ffffff', // chart background
-        fontFamily: 'Verdana' // chart font family
+        background: '#ffffff', // background of chart
+        fontFamily: 'Verdana' // font family of chart
     },
     title: {
         fontSize: 16, // font size of chart title
@@ -227,12 +227,12 @@ var theme = {
         }
     },
     plot: {
-        lineColor: '#e5dbc4', // plot line color
-        background: '#f6f1e5' // plot background color
+        lineColor: '#e5dbc4', // color of plot line
+        background: '#f6f1e5' // background color of plot area
     },
     series: {
-        colors: ['#40abb4', '#e78a31', '#c1c452', '#795224', '#f5f5f5'], // series colors
-        borderColor: '#8e6535' // series border color
+        colors: ['#40abb4', '#e78a31', '#c1c452', '#795224', '#f5f5f5'], // colors of series
+        borderColor: '#8e6535' // color of series border
     },
     legend: {
         label: {
