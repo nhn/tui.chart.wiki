@@ -288,7 +288,7 @@ var options = {
         width: 500, // chart width
         height: 400, // chart height
         title: 'Chart title', // chart title
-        format: '1,000' // value format type
+        format: '1,000' // format type of value
     },
     yAxis: {
         title: 'Y Axis' // y axis title
@@ -302,7 +302,7 @@ var options = {
     },
     series: {
         hasDot: true // whether line chart has dot or not
-        stacked: 'normal' // stacked type of bar, column chart (ex: percent, normal)
+        stacked: 'normal' // stacked type of bar chart (ex: percent, normal)
     },
     tooltip: {
         suffix: 'pt' // tooltip content suffix
