@@ -15,6 +15,7 @@
   * https://github.nhnent.com/fe/application-chart/issues/81
 
 ### milestone-201510
+* 함수 경량화 작업
 * 차트 툴립 방식 변경
   * 외부 차트 라이브러리 검토 - 툴팁이 발생하는 이벤트와 표현방식 검토
   * 결정된 방식으로 차트 전체적으로 툴팁 방식 변경
