@@ -7,6 +7,7 @@ If you want to know more about the Bower, please refer to the http://bower.io/.
 
 ```
 bower install ne-code-snippet
+bower install ne-component-effects
 bower install raphael
 bower install ne-application-chart
 ```
@@ -23,6 +24,7 @@ Include the following code in your HTML <HTML> tag.
 ...
 <!-- include libraries -->
 <script src="bower_components/ne-code-snippet/code-snippet.min.js"></script>
+<script src="bower_components/component-effect-slide/effects.min.js"></script>
 <script src="bower_components/raphael/raphael-min.js"></script>
 <!-- include application-chart.min.js -->
 <script src="bower_components/ne-application-chart/dist/application-chart.min.js"></script>
