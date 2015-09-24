@@ -34,7 +34,6 @@
 * semi circle donut 차트 추가
   * http://www.highcharts.com/demo/pie-semi-circle
   * https://github.nhnent.com/fe/application-chart/issues/87
-
 * bar, column 차트 range 옵션 추가
   * http://www.highcharts.com/demo/columnrange
 * area 차트 range 옵션 추가
@@ -53,8 +52,6 @@
   * http://www.highcharts.com/demo/spline-inverted
 * area chart inverted axes 옵션 추가
   * http://www.highcharts.com/demo/area-inverted
-
-
 
 ### milstone-201512
 * scatter 차트 추가
