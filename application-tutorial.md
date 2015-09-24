@@ -301,14 +301,16 @@ var options = {
         max: 90 // maximum value of x data axis
     },
     series: {
-        hasDot: true // whether line chart has dot or not
-        stacked: 'normal' // stacked type of bar chart (ex: percent, normal)
+        hasDot: true, // whether line chart has dot or not
+        stacked: 'normal', // normal or percent
+        showLabel: true, // whether show label or not on series
+        legendType: 'center' // center or outer
     },
     tooltip: {
         suffix: 'pt' // tooltip content suffix
         template: '<div>{{label}}:{{legendLabel}}:{{value}}:{{suffix}}</div>', // tooltip template
         position: 'left top', // base position of tooltip (ex: left|center|right top|middle|bottom)
-        addPosition: { // add position value of tooltip
+        addPosition: {
             left: 10,
             top: 10
         }
