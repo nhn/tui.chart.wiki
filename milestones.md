@@ -32,7 +32,8 @@
   * http://www.highcharts.com/demo/area-basic
 
 ### milstone-201511
-* x axis 글자 넘치는 부분 회전 처리
+* x axis 글자 넘치는 부분 처리 (회전 or 중략)
+* series 레이블 글자 겹치는 부분 처리
 * pie 차트 legend 위치 옵션
   * right, top, bottom, absolute
   * 상세 위치 조절
