@@ -44,6 +44,14 @@
             data: [65, 59, 80, 81, 56, 55, 40]
         }, ...]
 
+* NVD3(협업개발팀 사용 모듈)
+  * series data 2차원 배열 구성 - legend 별 구성
+    * series = [{
+            key: 'Series 1',
+            data: [[ 1025409600000 , 0] , [ 1028088000000 , -6.3382185140371] , ...]
+        }, ...]
+    * 2차 배열의 첫번째 요소가 x축으로 구성됨
+
 ### tick과 series의 위치 규칙
 * high chart
   * category가 존재하면 tick과 tick 사이에 cateogory와 series가 위치함
