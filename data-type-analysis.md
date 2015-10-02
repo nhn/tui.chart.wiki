@@ -1,3 +1,5 @@
+## 경쟁 차트 라이브러리 Data 입력 타입 및 tick, series 위치 규칙 분석
+
 ### Data 입력 타입
 
 * high chart
@@ -60,3 +62,6 @@
 * e chart, chartjs
   * line, area chart - series, cateogory, tick의 위치가 동일함
   * bar, column - series, category가 tick 사이에 위치함
+
+* NVD3
+  * category 정보를 항시 data에서 추출하며, tick과 series의 위치가 동일함
