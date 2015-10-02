@@ -1,4 +1,4 @@
-## 경쟁 차트 라이브러리 Data 입력 타입 및 tick, series 위치 규칙 분석
+## 경쟁 차트 라이브러리 Data 입력 방식 및 tick, series 위치 규칙 분석
 
 ### 분석 대상 차트
  * Bar, Column, Line, Area
