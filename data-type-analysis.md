@@ -49,7 +49,7 @@
             data: [65, 59, 80, 81, 56, 55, 40]
         }, ...]
 
-* NVD3(협업개발팀 사용 모듈 - http://nvd3.org/)
+* NVD3(협업시스템개발팀 사용 모듈 - http://nvd3.org/)
   * (B1타입) series data 2차원 배열 구성 - legend 별 구성
     * series = [{
             key: 'Series 1',
