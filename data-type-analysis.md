@@ -34,7 +34,7 @@
   * (A1타입) xAxis.data, series 분리 타입 : toastUI 차트와 동일
     * xAxis.data = ['周一','周二','周三','周四','周五','周六','周日']
     * series = [{name:'最高气温', data: [11, 11, 15, 13, 12, 13, 10]}, ...] 
-  * (B1타입) series data 2차원 배열 구성 - legend 별 구성
+  * (B2타입) series data 2차원 배열 구성 - legend 별 구성
     * series = [{
             name: '数据',
             data: [[1.5, 10], [5, 7], [8, 8], ...]
@@ -50,7 +50,7 @@
         }, ...]
 
 * NVD3(협업시스템개발팀 사용 모듈 - http://nvd3.org/)
-  * (B1타입) series data 2차원 배열 구성 - legend 별 구성
+  * (B2타입) series data 2차원 배열 구성 - legend 별 구성
     * series = [{
             key: 'Series 1',
             data: [[ 1025409600000 , 0] , [ 1028088000000 , -6.3382185140371] , ...]
@@ -72,5 +72,5 @@
 ### 결론
 * NVD3에서 사용하는 data 입력방식(2차원 배열 구성)과 tick,series 규칙(data에서 추출할때 tick,series 위치 동일)은 현재 toastUI 차트에서 지원하지 않음
 * toastUI 차트에서도 2차원 배열 구성 방법과 tick,series규칙을 적용해야 함
-  * A2타입, B1타입에 대한 추가 개발 진행
-  * B2타입은 데이터 입력 방식이 완전히 달라지므로 추후 적용 고려
+  * A2타입, B2타입에 대한 추가 개발 진행
+  * B1타입은 추후 적용 고려
