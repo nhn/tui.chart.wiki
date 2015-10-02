@@ -1,25 +1,54 @@
-
-### Data 타입
+### Data 입력 타입
 
 * high chart
-  * 별도 카테고리 입력 타입 : 현재 구현된 차트와 동일
-    * tick과 tick 사이에 category와 series가 위치함
-  * 2차원 배열 타입
-    * tick과 같은 위치에 category와 series가 위치함
-    * legends = [x축, legend1, legend2], series = [[x축data, legend1 data, legend2 data], [x축data, legend1 data, legend2 data], ...]
-    * ex) legneds = [month, legned1, legend2], series = [[201501, 20, 30], [201502, 40, 50], [201503, 20, 10]....]
-    * 단일 legend의 경우 legend값 없이 data만 입력받음
-      * ex) series = [[201501, 10], [201502, 20],...]
+  * categories, series 분리 타입 : toastUI 차트와 동일
+    * xAxis.categories = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',...]
+    * series = [{
+            name: 'legend',
+            data: [7.0, 6.9, 9.5, 14.5, 18.2, 21.5, 25.2, 26.5, 23.3, ...]
+        }, ...]
+  * series data만 존재
+    * series = [{
+            name: 'legend',
+            data: [7.0, 6.9, 9.5, 14.5, 18.2, 21.5, 25.2, 26.5, 23.3, ...]
+        }, ...]
+    * series의 count를 기준으로 계산하여 xAxis 구성
+    * pointStart옵션(기본:0)을 기준으로 pointInterval옵션(기본:1) 만큼씩 증가하며 yAxis 구성
+      * 표시되는 scale은 계산된 plot line에 맞춰 표시 (tickInterval옵션이 있어 scale tick 조절 가능)
+  * series data 2차원 배열 구성1 - legend가 하나인 경우(legend label 배제)
+    * series = [[0, 7.0], [1, 6.9],..]
+    * 2차원배열 첫번째 요소가 x축으로 구성됨
+  * series data 2차원 배열 구성2 - legend 별 구성
+    * series = [{
+            name: 'legend',
+            data: [[Date.UTC(2015,10,1), 7.0], [Date.UTC(2015,10,2), 6.9], ...]
+        }, ...]
+    * 2차 배열의 첫번째 요소가 x축으로 구성됨
 
-### Tick과 series 위치
-* label type 축이 자동으로 생성되거나 2차원 배열 data로 입력 받았을 때 tick과 일치함
+* e chart
+  * xAxis.data, series 분리 타입 : toastUI 차트와 동일
+    * xAxis.data = ['周一','周二','周三','周四','周五','周六','周日']
+    * series = [{name:'最高气温', data: [11, 11, 15, 13, 12, 13, 10]}, ...] 
+  * series data 2차원 배열 구성 - legend 별 구성
+    * series = [{
+            name: '数据',
+            data: [[1.5, 10], [5, 7], [8, 8], ...]
+        }, ...]
+    * 2차 배열의 첫번째 요소가 x축으로 구성됨 - 이때 xAxis.type=datatime
 
-### category가 없을 때 자동 생성 로직 및 start option
+* chartjs
+  * labels, datasets 분리 타입 : toastUI 차트와 동일
+    * labels = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',...]
+    * datasets = [{
+            label: "My First dataset",
+            data: [65, 59, 80, 81, 56, 55, 40]
+        }, ...]
 
-### data type axis
+### tick과 series의 위치 규칙
+* high chart
+  * category가 존재하면 tick과 tick 사이에 cateogory와 series가 위치함
+  * category없이 data에 의해 추출되거나 증가될 경우에는 tick과 series의 위치가 동일함
 
-### axis label 자동 증가 옵션 ? tickInterval 고려 필요...
-
-### axis label 표시 간격 옵션?
-
-### tick width 옵션
+* e chart, chartjs
+  * line, area chart - series, cateogory, tick의 위치가 동일함
+  * bar, column - series, category가 tick 사이에 위치함
