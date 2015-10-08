@@ -68,9 +68,3 @@
 
 * NVD3
   * category 정보를 항시 data에서 추출하며, tick과 series의 위치가 동일함
-
-### 결론
-* NVD3에서 사용하는 data 입력방식(2차원 배열 구성)과 tick,series 규칙(data에서 추출할때 tick,series 위치 동일)은 현재 toastUI 차트에서 지원하지 않음
-* toastUI 차트에서도 2차원 배열 구성 방법과 tick,series규칙을 적용해야 함
-  * A2타입, B2타입에 대한 추가 개발 진행
-  * B1타입은 추후 적용 고려
