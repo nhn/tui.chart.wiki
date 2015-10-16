@@ -16,24 +16,29 @@
 
 ### milestone-201510
 * 함수 경량화 작업
+* 라인차트 개선 작업
+  * 외부 라이브러리 검토 - 데이터 구성방식에 따른 라인차트 종류 검토
+  * 결정된 구성방식으로 라인차트 개선 작업 진행 
+* labelInterval 옵션 작업
+* x axis 글자 넘치는 부분 처리 (회전)
 * 차트 툴립 방식 변경
   * 외부 차트 라이브러리 검토 - 툴팁이 발생하는 이벤트와 표현방식 검토
   * 결정된 방식으로 차트 전체적으로 툴팁 방식 변경
     * pie 차트 tooltip 위치 표현 방식 변경  
       * https://github.nhnent.com/fe/application-chart/issues/82
-* 라인차트 개선 작업
-  * 외부 라이브러리 검토 - 데이터 구성방식에 따른 라인차트 종류 검토
-  * 결정된 구성방식으로 라인차트 개선 작업 진행 
+* basic area chart 추가
+  * http://www.highcharts.com/demo/area-basic
+* IE7 지원 작업
+
+### milstone-201511
 * 마우스 동작(오버, 아웃)에 의한 애니메이션 작업
+* line chart, area spline 옵션 추가
+  * http://www.highcharts.com/demo/spline-plot-bands
+  * http://www.highcharts.com/demo/areaspline
+
 * bar 차트 negative stacked 옵션 작업
   * http://www.highcharts.com/demo/bar-negative-stack
   * https://github.nhnent.com/fe/application-chart/issues/83
-* basic area chart 추가
-  * http://www.highcharts.com/demo/area-basic
-
-### milstone-201511
-* x axis 글자 넘치는 부분 처리 (회전 or 중략)
-* series 레이블 글자 겹치는 부분 처리
 * pie 차트 legend 위치 옵션
   * right, top, bottom, absolute
   * 상세 위치 조절
@@ -49,10 +54,7 @@
   * http://www.highcharts.com/demo/arearange
 * area range, line combo 추가
   * http://www.highcharts.com/demo/arearange-line
-* line chart spline 옵션 추가
-  * http://www.highcharts.com/demo/spline-plot-bands
-* area chart spline 옵션 추가
-  * http://www.highcharts.com/demo/areaspline
+
 * line chart stacked 옵션 추가
   * http://ecomfe.github.io/echarts/doc/example/line2.html#-en
 * area chart stacked 옵션 추가
