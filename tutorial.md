@@ -6,9 +6,6 @@ The downloaded file will be saved in ```bower_components``` directory.
 If you want to know more about the Bower, please refer to the http://bower.io/.
 
 ```
-bower install tui-code-snippet
-bower install tui-component-effects
-bower install raphael
 bower install tui-chart
 ```
 ## Creating a Chart
@@ -65,7 +62,7 @@ var container = document.getElementById('container-id'),
         }
     }
 
-ne.application.chart.barChart(container, data, options);
+tui.chart.barChart(container, data, options);
 </script>
 ```
 
@@ -78,7 +75,7 @@ var container = document.getElementById('container-id'),
         //...
     };
 
-ne.application.chart.columnChart(container, data);
+tui.chart.columnChart(container, data);
 ```
 
 ### Line Chart
@@ -88,7 +85,7 @@ var container = document.getElementById('container-id'),
         //...
     };
 
-ne.application.chart.lineChart(container, data);
+tui.chart.lineChart(container, data);
 ```
 
 ### Combo Chart
@@ -125,7 +122,7 @@ var container = document.getElementById('container-id'),
         }
     };
 
-ne.application.chart.comboChart(container, data);
+tui.chart.comboChart(container, data);
 ```
 
 ### Pie Chart
@@ -161,7 +158,7 @@ var container = document.getElementById('container-id'),
         ]
     };
 
-ne.application.chart.pieChart(container, data);
+tui.chart.pieChart(container, data);
 ```
 ## Design Theme
 You can apply design to a chart by using themes.
@@ -175,7 +172,7 @@ var theme = {
     },
     //...
 };
-chart.registerTheme('themeName', theme);
+tui.chart.registerTheme('themeName', theme);
 ```
 ### Using themes
 If you want to use themes, you need to add the 'theme' option.
@@ -184,7 +181,7 @@ If you want to use themes, you need to add the 'theme' option.
 var options = {
     theme: 'themeName'
 };
-chart.lineChart(container, data, options);
+tui.chart.lineChart(container, data, options);
 ```
 ### Full Theme
 Here is the full theme that you can use.
