@@ -6,10 +6,10 @@ The downloaded file will be saved in ```bower_components``` directory.
 If you want to know more about the Bower, please refer to the http://bower.io/.
 
 ```
-bower install ne-code-snippet
-bower install ne-component-effects
+bower install tui-code-snippet
+bower install tui-component-effects
 bower install raphael
-bower install ne-application-chart
+bower install tui-chart
 ```
 ## Creating a Chart
 You can easily create a chart using the following sample.
@@ -17,17 +17,17 @@ You can easily create a chart using the following sample.
 Include the following code in your HTML <HTML> tag.
 ```html
 <!-- include application-chart.min.css -->
-<link rel="stylesheet" type="text/css" href="bower_components/ne-application-chart/dist/application-chart.min.css" />
+<link rel="stylesheet" type="text/css" href="bower_components/tui-chart/dist/chart.min.css" />
 ...
 <!-- add div into body -->
 <div id="container-id"></div>
 ...
 <!-- include libraries -->
-<script src="bower_components/ne-code-snippet/code-snippet.min.js"></script>
+<script src="bower_components/tui-code-snippet/code-snippet.min.js"></script>
 <script src="bower_components/component-effect-slide/effects.min.js"></script>
 <script src="bower_components/raphael/raphael-min.js"></script>
 <!-- include application-chart.min.js -->
-<script src="bower_components/ne-application-chart/dist/application-chart.min.js"></script>
+<script src="bower_components/tui-chart/dist/chart.min.js"></script>
 <script>
 var container = document.getElementById('container-id'),
     data = {
