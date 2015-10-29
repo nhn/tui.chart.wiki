@@ -21,7 +21,7 @@ Include the following code in your HTML <HTML> tag.
 ...
 <!-- include libraries -->
 <script src="bower_components/tui-code-snippet/code-snippet.min.js"></script>
-<script src="bower_components/component-effect-slide/effects.min.js"></script>
+<script src="bower_components/tui-component-effect-slide/effects.min.js"></script>
 <script src="bower_components/raphael/raphael-min.js"></script>
 <!-- include application-chart.min.js -->
 <script src="bower_components/tui-chart/dist/chart.min.js"></script>
