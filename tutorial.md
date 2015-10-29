@@ -88,6 +88,16 @@ var container = document.getElementById('container-id'),
 tui.chart.lineChart(container, data);
 ```
 
+### Area Chart
+```javascript
+var container = document.getElementById('container-id'),
+    data = {
+        //...
+    };
+
+tui.chart.areaChart(container, data);
+```
+
 ### Combo Chart
 Combo Chart data is more complicated.
 ```javascript
