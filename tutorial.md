@@ -160,6 +160,102 @@ var container = document.getElementById('container-id'),
 
 tui.chart.pieChart(container, data);
 ```
+
+## Options
+Additional information in the chart can be set as options.
+### Full Options
+Here is the full options that you can use.
+```javascript
+
+var options = {
+    chart: {
+        width: 500, // chart width
+        height: 400, // chart height
+        title: 'Chart title', // chart title
+        format: '1,000' // format type of value
+    },
+    yAxis: {
+        title: 'Y Axis' // y axis title
+        min: 0, // minimum value of y data axis
+        max: 90, // maximum value of y data axis
+        labelInterval: 2 // label interval option
+    },
+    hAxis: {
+        title: 'X Axis' // horizontal axis title
+        min: 0, // minimum value of x data axis
+        max: 90 // maximum value of x data axis
+    },
+    series: {
+        hasDot: true, // whether line chart has dot or not
+        stacked: 'normal', // normal or percent
+        showLabel: true, // whether show label or not on series
+        legendType: 'center' // center or outer
+    },
+    tooltip: {
+        suffix: 'pt' // tooltip content suffix
+        template: '<div>{{label}}:{{legendLabel}}:{{value}}:{{suffix}}</div>', // tooltip template
+        position: 'left top', // base position of tooltip (ex: left|center|right top|middle|bottom)
+        addPosition: {
+            left: 10,
+            top: 10
+        },
+        grouped: true // group tooltip option
+    },
+    theme: 'themeName' // theme name
+};
+```
+
+### Combo Chart Options
+In this combo chart, you can set options for each chart.
+```javascript
+var options = {
+    yAxis: [
+        {
+            title: 'Y Axis' // y axis title
+            min: 0, // minimum value of y axis
+            max: 90, // maximum value of y axis,
+            chartType: 'line' // mapping chart type
+        },
+        {
+            title: 'YR Axis' // yr axis title
+            min: 0, // minimum value of yr axis
+            max: 90 // maximum value of yr axis
+        },
+    ],
+    series: {
+        column: {
+            stacked: 'normal'
+        },
+        line: {
+            hasDot: true
+        }
+    },
+    tooltip: {
+        column: {
+            suffix: 'px'
+        },
+        line: {
+            suffix: '%'
+        }
+    }
+};
+```
+
+### Format Option
+```javascript
+// Decimal format
+var value = 1.1122;
+options.chart.format = '0.00'; // 1.11
+
+// Comma format
+value = 1000000;
+options.chart.format = '1,000'; // 1,000,000
+
+// Zero fill format
+value = 12;
+options.chart.format = '0001'; // 0012
+```
+
 ## Design Theme
 You can apply design to a chart by using themes.
 ### Register Theme
@@ -272,97 +368,4 @@ var theme = {
     },
     //...
 };
-```
-
-## Options
-Additional information in the chart can be set as options.
-### Full Options
-Here is the full options that you can use.
-```javascript
-
-var options = {
-    chart: {
-        width: 500, // chart width
-        height: 400, // chart height
-        title: 'Chart title', // chart title
-        format: '1,000' // format type of value
-    },
-    yAxis: {
-        title: 'Y Axis' // y axis title
-        min: 0, // minimum value of y data axis
-        max: 90 // maximum value of y data axis
-    },
-    hAxis: {
-        title: 'X Axis' // horizontal axis title
-        min: 0, // minimum value of x data axis
-        max: 90 // maximum value of x data axis
-    },
-    series: {
-        hasDot: true, // whether line chart has dot or not
-        stacked: 'normal', // normal or percent
-        showLabel: true, // whether show label or not on series
-        legendType: 'center' // center or outer
-    },
-    tooltip: {
-        suffix: 'pt' // tooltip content suffix
-        template: '<div>{{label}}:{{legendLabel}}:{{value}}:{{suffix}}</div>', // tooltip template
-        position: 'left top', // base position of tooltip (ex: left|center|right top|middle|bottom)
-        addPosition: {
-            left: 10,
-            top: 10
-        }
-    },
-    theme: 'themeName' // theme name
-};
-```
-
-### Combo Chart Options
-In this combo chart, you can set options for each chart.
-```javascript
-var options = {
-    yAxis: [
-        {
-            title: 'Y Axis' // y axis title
-            min: 0, // minimum value of y axis
-            max: 90, // maximum value of y axis,
-            chartType: 'line' // mapping chart type
-        },
-        {
-            title: 'YR Axis' // yr axis title
-            min: 0, // minimum value of yr axis
-            max: 90 // maximum value of yr axis
-        },
-    ],
-    series: {
-        column: {
-            stacked: 'normal'
-        },
-        line: {
-            hasDot: true
-        }
-    },
-    tooltip: {
-        column: {
-            suffix: 'px'
-        },
-        line: {
-            suffix: '%'
-        }
-    }
-};
-```
-
-### Format Option
-```javascript
-// Decimal format
-var value = 1.1122;
-options.chart.format = '0.00'; // 1.11
-
-// Comma format
-value = 1000000;
-options.chart.format = '1,000'; // 1,000,000
-
-// Zero fill format
-value = 12;
-options.chart.format = '0001'; // 0012
 ```
