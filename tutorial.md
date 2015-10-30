@@ -266,6 +266,7 @@ value = 12;
 options.chart.format = '0001'; // 0012
 ```
 
+
 ## Design Theme
 You can apply design to a chart by using themes.
 ### Register Theme
