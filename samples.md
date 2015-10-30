@@ -17,13 +17,13 @@
 ![negative column chart](https://cloud.githubusercontent.com/assets/2888775/10809244/41009874-7e38-11e5-8739-75535dde146f.png)
 
 #### Percent Stacked Column Chart Sample - [Link](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-03-percent-stacked-column-chart.html)
-![percent stacked column chart](https://cloud.githubusercontent.com/assets/2888775/10809247/47cd1d58-7e38-11e5-9800-7dabc6dc1679.png)
+![percent stacked column chart](https://cloud.githubusercontent.com/assets/2888775/10836377/3b9af344-7ef0-11e5-824c-2e4d6c5f605a.png)
 
 #### Line Chart Sample - [Link](https://nhnent.github.io/tui.chart/latest/tutorial-sample03-01-line-chart.html)
 ![line chart](https://cloud.githubusercontent.com/assets/2888775/10809249/4de3976c-7e38-11e5-9e5e-eda2dd0a6cd6.png)
 
 #### Combo Chart Sample - [Link](https://nhnent.github.io/tui.chart/latest/tutorial-sample04-01-combo-chart.html)
-![combo chart](https://cloud.githubusercontent.com/assets/2888775/10809259/64782722-7e38-11e5-962c-933b7094be15.png)
+![combo chart](https://cloud.githubusercontent.com/assets/2888775/10836378/41002b60-7ef0-11e5-8337-d66db2adaac8.png)
 
 #### Pie Chart Sample - [Link](https://nhnent.github.io/tui.chart/latest/tutorial-sample05-01-pie-chart.html)
 ![pie chart](https://cloud.githubusercontent.com/assets/2888775/10064137/468634d2-62b0-11e5-8961-402cd5a7e518.png)
