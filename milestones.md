@@ -29,7 +29,7 @@
 * basic area chart 추가
   * http://www.highcharts.com/demo/area-basic
 
-### milstone-201511
+### milestone-201511
 * IE7 지원 작업
 * bar 차트 negative stacked 옵션 작업
   * http://www.highcharts.com/demo/bar-negative-stack
