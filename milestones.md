@@ -28,17 +28,22 @@
       * https://github.nhnent.com/fe/application-chart/issues/82
 * basic area chart 추가
   * http://www.highcharts.com/demo/area-basic
-* IE7 지원 작업
 
 ### milstone-201511
-* 마우스 동작(오버, 아웃)에 의한 애니메이션 작업
-* line chart, area spline 옵션 추가
-  * http://www.highcharts.com/demo/spline-plot-bands
-  * http://www.highcharts.com/demo/areaspline
-
+* IE7 지원 작업
 * bar 차트 negative stacked 옵션 작업
   * http://www.highcharts.com/demo/bar-negative-stack
   * https://github.nhnent.com/fe/application-chart/issues/83
+* line chart, area spline 옵션 추가
+  * http://www.highcharts.com/demo/spline-plot-bands
+  * http://www.highcharts.com/demo/areaspline
+* 범례 선택 시 series show, hide 기능
+  * https://github.nhnent.com/fe/tui.chart/issues/126
+* 마우스 동작(오버, 아웃)에 의한 애니메이션 작업
+
+### milstone-201512
+* Combo차트 에서 해당 차트별로 series 보기 기능
+  * https://github.nhnent.com/fe/tui.chart/issues/126
 * pie 차트 legend 위치 옵션
   * right, top, bottom, absolute
   * 상세 위치 조절
@@ -64,7 +69,7 @@
 * area chart inverted axes 옵션 추가
   * http://www.highcharts.com/demo/area-inverted
 
-### milstone-201512
+### milstone-201601
 * scatter 차트 추가
   * http://www.highcharts.com/demo/scatter
 * bubble 차트 추가
@@ -72,7 +77,7 @@
 * line, area 차트 범위 zoom 기능 작업
   * http://www.highcharts.com/demo/line-time-series
 
-### milstone-201601
+### milstone-201602
 * bar, column group stacked 옵션 추가
   * http://www.highcharts.com/demo/column-stacked-and-grouped
 * radar(방사형) 차트 추가
@@ -84,7 +89,7 @@
 * ajax loaded data
   * http://www.highcharts.com/demo/line-ajax
 
-### milstone-201602 ~
+### milstone-201603 ~
 * dynamic 차트
   * http://www.highcharts.com/demo/dynamic-update
 * 3d 차트
