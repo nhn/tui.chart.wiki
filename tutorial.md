@@ -231,6 +231,7 @@ var options = {
 ```
 
 ### Combo Chart Options
+You can set the option of each sub chart.
 ```javascript
 var options = {
     yAxis: [
@@ -260,7 +261,8 @@ var options = {
         },
         line: {
             suffix: '%'
-        }
+        },
+        grouped: true
     }
 };
 ```
