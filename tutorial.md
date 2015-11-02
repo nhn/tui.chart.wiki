@@ -218,7 +218,7 @@ var options = {
     },
     tooltip: {
         suffix: 'pt' // tooltip content suffix
-        template: '<div>{{label}}:{{legendLabel}}:{{value}}:{{suffix}}</div>', // tooltip template
+        template: '<div>{{category}}:{{legend}}:{{value}}:{{suffix}}</div>', // tooltip template
         position: 'left top', // base position of tooltip (ex: left|center|right top|middle|bottom)
         addPosition: {
             left: 10,
