@@ -214,24 +214,23 @@ var options = {
         hasDot: true, // whether line chart has dot or not
         stacked: 'normal', // normal or percent
         showLabel: true, // whether show label or not on series
-        legendType: 'center' // center or outer
+        legendType: 'center' // This option is available only for pie charts. (center or outer)
     },
     tooltip: {
-        suffix: 'pt' // tooltip content suffix
+        suffix: 'pt' // suffix of tooltip value
         template: '<div>{{category}}:{{legend}}:{{value}}:{{suffix}}</div>', // tooltip template
         position: 'left top', // base position of tooltip (ex: left|center|right top|middle|bottom)
         addPosition: {
             left: 10,
             top: 10
         },
-        grouped: true // group tooltip option
+        grouped: true // whether group tooltip or not
     },
     theme: 'themeName' // theme name
 };
 ```
 
 ### Combo Chart Options
-In this combo chart, you can set options for each chart.
 ```javascript
 var options = {
     yAxis: [
