@@ -100,7 +100,7 @@ tui.chart.barChart(container, data, options);
 You can create chart without option.
 ```javascript
 var container = document.getElementById('container-id'),
-    data = { //... };
+    data = { ... };
 tui.chart.barChart(container, data);
 ```
 
