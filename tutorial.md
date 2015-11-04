@@ -13,14 +13,15 @@ bower install tui-chart
 ```
 
 #### Downloading from Git repasitory
-If you are unfamiliar to use "bower", you can download to source from git repasitory.
+If you are unfamiliar to use "bower", you can download to source from git repository.
 
 https://github.com/nhnent/tui.chart/archive/master.zip
 
 ## Installation
-다운받은 파일들을 HTML안에 인클루드 해야 차트 생성이 가능하다.
+Now, let's include the downloaded files.
 
 ### Include JS
+If you are used to bower, ```bower_components```
 바우어를 사용한 경우에는 아래 코드와 같이 browser_  경로 하위에서 해당 라이브러리와 차트 파일을 인클루드 해야 한다.
 ```html
 <!-- include libraries -->
