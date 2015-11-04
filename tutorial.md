@@ -12,8 +12,8 @@ If you want to know more about the Bower, please refer to the http://bower.io/.
 bower install tui-chart
 ```
 
-#### Downloading from Git repository
-If you are unfamiliar to use "Bower", you can download to source from git repository.
+#### Downloading from GitHub
+If you are unfamiliar to use "Bower", you can download to source from github.
 
 https://github.com/nhnent/tui.chart/archive/master.zip
 
@@ -31,7 +31,7 @@ You can use following sample, whether used to bower
 <script src="bower_components/tui-chart/dist/chart.min.js"></script>
 ```
 
-or downloaded from git.
+or downloaded from github.
 ```html
 <!-- include libraries -->
 <script src="tui.chart-master/samples/lib/code-snippet.min.js"></script>
@@ -46,7 +46,7 @@ You can use following sample, whether used to bower
 <!-- include application-chart.min.css -->
 <link rel="stylesheet" type="text/css" href="bower_components/tui-chart/dist/chart.min.css" />
 ```
-or downloaded from git.
+or downloaded from github.
 ```html
 <!-- include application-chart.min.css -->
 <link rel="stylesheet" type="text/css" href="tui.chart-master/samples/dist/chart.min.css" />
