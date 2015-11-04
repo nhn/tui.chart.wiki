@@ -51,7 +51,7 @@ You can use following sample, whether used to bower
 or downloaded from git.
 ```html
 <!-- include application-chart.min.css -->
-<link rel="stylesheet" type="text/css" href="samples/dist/chart.min.css" />
+<link rel="stylesheet" type="text/css" href="tui.chart-master/samples/dist/chart.min.css" />
 ```
 
 ## Creating Chart
