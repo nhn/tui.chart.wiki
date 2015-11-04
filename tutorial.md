@@ -104,7 +104,7 @@ var container = document.getElementById('container-id'),
 tui.chart.barChart(container, data);
 ```
 
-## Chart Data
+## Chart Data Type
 
 Toast UI Chart has a data of basic type and combo chart type and pie chart type.
 
