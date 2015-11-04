@@ -53,7 +53,11 @@ or downloaded from git.
 ```
 
 ## Creating Chart
-인스톨까지 완료되었으면, 다음 코드와 같이 차트를 생성할 수 있다. 다음은 바차트의 생성 예제인다.(옵션에 대해서는 아래의 옵션메뉴를 참고하길 바란다.)
+
+If you complete the installation, now you can create a chart.
+
+인스톨까지 완료되었으면, 다음 코드와 같이 차트를 생성할 수 있다.
+다음은 바차트의 생성 예제인다.(옵션에 대해서는 아래의 옵션메뉴를 참고하길 바란다.)
 ```javascript
 var container = document.getElementById('container-id'),
     data = {
