@@ -12,7 +12,7 @@ If you want to know more about the Bower, please refer to the http://bower.io/.
 bower install tui-chart
 ```
 
-#### Downloading from Git repasitory
+#### Downloading from Git repository
 If you are unfamiliar to use "Bower", you can download to source from git repository.
 
 https://github.com/nhnent/tui.chart/archive/master.zip
