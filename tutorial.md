@@ -1,16 +1,21 @@
 ## Download
-Toast UI Chart를 사용하기 위해선 우선 소스파일들을 다운로드 받아야 한다.
-This application is dependent on tui.code-snippet, tui.component-effects and Raphael.js. 
-바우어를 이용하는 방법과 소스코드에 포함된 샘플을 이용하는 방법이 있는데, 최신 코드를 쉽게 다운받을 수 있다는 점에서 바우어를 추천한다.
 
-### Bower install
-Using the Bower, you can download them easily. The downloaded file will be saved in bower_components directory. If you want to know more about the Bower, please refer to the http://bower.io/.
+To use the Toast UI Chart you will need to download the chart source and associated libraries.
+This application is dependent on tui.code-snippet, tui.component-effects and Raphael.js.
+
+There are two ways to download.
+
+#### Bower install
+Using the Bower, you can download them easily. The downloaded file will be saved in ```bower_components``` directory.
+If you want to know more about the Bower, please refer to the http://bower.io/.
 ```
 bower install tui-chart
 ```
 
-### Samples
-바우어 사용이 어려울 경우에는 전체 코드를 다운받은 후 samples 하위의 lib, dist에 포함되어있는 파일들을 사용하고자 하는 곳에 복사해 둔다.
+#### Downloading from Git repasitory
+If you are unfamiliar to use "bower", you can download to source from git repasitory.
+
+https://github.com/nhnent/tui.chart/archive/master.zip
 
 ## Installation
 다운받은 파일들을 HTML안에 인클루드 해야 차트 생성이 가능하다.
