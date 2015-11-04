@@ -233,7 +233,7 @@ var options = {
         title: 'Y Axis' // y axis title
         min: 0, // minimum value of y data axis
         max: 90, // maximum value of y data axis
-        labelInterval: 2 // label interval option
+        labelInterval: 2 // this option makes it possible to render the labels at specific intervals
     },
     hAxis: {
         title: 'X Axis' // horizontal axis title
