@@ -56,8 +56,7 @@ or downloaded from git.
 
 If you complete the installation, now you can create a chart.
 
-인스톨까지 완료되었으면, 다음 코드와 같이 차트를 생성할 수 있다.
-다음은 바차트의 생성 예제인다.(옵션에 대해서는 아래의 옵션메뉴를 참고하길 바란다.)
+The following example is creating a bar chart. (For a description of options, please see below.)
 ```javascript
 var container = document.getElementById('container-id'),
     data = {
@@ -98,7 +97,7 @@ var container = document.getElementById('container-id'),
 tui.chart.barChart(container, data, options);
 ```
 
-옵션 없이도 차트를 생성할 수 있다.
+You can create chart without option.
 ```javascript
 var container = document.getElementById('container-id'),
     data = ...;
@@ -106,9 +105,10 @@ tui.chart.barChart(container, data);
 ```
 
 ## Chart Data
-차트는 크게 기본형 데이터, 콤보차트형 데이터, 파이차트형 데이터로 구분된다.
 
-### Basic Type Data
+Toast UI Chart has a data of basic type and combo chart type and pie chart type.
+
+### Basic Data Type
 Basic data type is used in bar chart, column chart, line chart and area chart.
 ```javascript
 var data = {
@@ -133,8 +133,8 @@ var data = {
     ]
 };
 ```
-### Combo Chart Type Data
-Combo Chart data is more complicated.
+### Combo Chart Data Type
+Combo Chart data type is more complicated.
 ```javascript
 var data = {
     categories: ['cate1', 'cate2', 'cate3'],
@@ -166,8 +166,8 @@ var data = {
     }
 };
 ```
-### Pie Chart Type Data
-Pie Chart data is more simple.
+### Pie Chart Data Type
+Pie Chart data type is more simple.
 ```javascript
 var data = {
     series: [
