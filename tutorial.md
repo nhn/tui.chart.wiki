@@ -92,7 +92,7 @@ var container = document.getElementById('container-id'),
         xAxis: {
             title: 'X Axis Title'
         }
-    }
+    };
 
 tui.chart.barChart(container, data, options);
 ```
@@ -199,5 +199,231 @@ var data = {
 };
 ```
 ## Options
+How to set options are as follows:
+```javascript
+var container = document.getElementById('container-id'),
+    data = { ... },
+    options: {
+        chart: {
+            width: 500,
+            height: 400,
+            title: 'Chart Title'
+        }
+        yAxis: {
+            title: 'Y Axis Title'
+        },
+        xAxis: {
+            title: 'X Axis Title'
+        }
+    };
 
+tui.chart.barChart(container, data, options);
+```
+#### Basic Option
+The following is the default option used in the chart.
+```javascript
+var options = {
+    chart: {
+        width: 500, // chart width
+        height: 400, // chart height
+        title: 'Chart title', // chart title
+        format: '1,000' // format type of value
+    },
+    yAxis: {
+        title: 'Y Axis' // y axis title
+        min: 0, // minimum value of y data axis
+        max: 90, // maximum value of y data axis
+        labelInterval: 2 // label interval option
+    },
+    hAxis: {
+        title: 'X Axis' // horizontal axis title
+        min: 0, // minimum value of x data axis
+        max: 90 // maximum value of x data axis
+    },
+    series: {
+        hasDot: true, // whether line chart has dot or not
+        stacked: 'normal', // normal or percent
+        showLabel: true, // whether show label or not on series
+        legendType: 'center' // This option is available only for pie charts. (center or outer)
+    },
+    tooltip: {
+        suffix: 'pt' // suffix of tooltip value
+        template: '<div>{{category}}:{{legend}}:{{value}}:{{suffix}}</div>', // tooltip template
+        position: 'left top', // base position of tooltip (ex: left|center|right top|middle|bottom)
+        addPosition: {
+            left: 10,
+            top: 10
+        },
+        grouped: true // whether group tooltip or not
+    },
+    theme: 'themeName' // theme name
+};
+```
+
+#### Combo Chart Options
+The combo chart, you can set options for each sub chart.
+```javascript
+var options = {
+    yAxis: [
+        {
+            title: 'Y Axis' // y axis title
+            min: 0, // minimum value of y axis
+            max: 90, // maximum value of y axis,
+            chartType: 'line' // mapping chart type
+        },
+        {
+            title: 'YR Axis' // yr axis title
+            min: 0, // minimum value of yr axis
+            max: 90 // maximum value of yr axis
+        },
+    ],
+    series: {
+        column: {
+            stacked: 'normal'
+        },
+        line: {
+            hasDot: true
+        }
+    },
+    tooltip: {
+        column: {
+            suffix: 'px'
+        },
+        line: {
+            suffix: '%'
+        },
+        grouped: true
+    }
+};
+```
+
+#### Label(Series, Axes) Formatting Option
+
+```javascript
+// Decimal formatting
+var value = 1.1122;
+options.chart.format = '0.00'; // 1.11
+
+// Comma formatting
+value = 1000000;
+options.chart.format = '1,000'; // 1,000,000
+
+// Zero fill formatting
+value = 12;
+options.chart.format = '0001'; // 0012
+```
 ## Themes
+You can apply design to a chart by using themes.
+
+### Register Themes
+How to register themes are as follows:
+```javascript
+var theme = {
+    chart: {
+        background: '#ffffff',
+        fontFamily: 'Verdana'
+    },
+    //...
+};
+tui.chart.registerTheme('themeName', theme);
+```
+### Using themes
+If you want to use themes, you need to add the 'theme' option.
+```javascript
+//...
+var options = {
+    theme: 'themeName'
+};
+tui.chart.lineChart(container, data, options);
+```
+
+### Full Theme
+Here is the full theme that you can use.
+```javascript
+var theme = {
+    chart: {
+        background: '#ffffff', // background of chart
+        fontFamily: 'Verdana' // font family of chart
+    },
+    title: {
+        fontSize: 16, // font size of chart title
+        fontFamily: 'Arial', // font family of chart title
+        color: 'blue', // font color of chart title
+        background: 'ivory' // background of chart title area
+    },
+    yAxis: {
+        tickColor: '#ccbd9a', // tick color of y axis
+        title: {
+            fontSize: 12, // font size of y axis title
+            fontFamily: 'courier new', // font family of y axis title
+            color: '#333333' // font color of y axis title
+        },
+        label: {
+            fontSize: 11, // font size of y axis label
+            fontFamily: 'Aria', // font family of y axis label
+            color: '#6f491d' // font color of y axis label
+        }
+    },
+    xAxis: {
+        tickColor: '#ccbd9a', // tick color of x axis
+        title: {
+            fontSize: 12, // font size of x axis title
+            fontFamily: 'courier new', // font family of x axis title
+            color: '#6f491d' // font color of x axis title
+        },
+        label: {
+            fontSize: 11, // font size of x axis label
+            fontFamily: 'Aria', // font family of x axis label
+            color: '#6f491d' // font color of x axis label
+        }
+    },
+    plot: {
+        lineColor: '#e5dbc4', // color of plot line
+        background: '#f6f1e5' // background color of plot area
+    },
+    series: {
+        colors: ['#40abb4', '#e78a31', '#c1c452', '#795224', '#f5f5f5'], // colors of series
+        borderColor: '#8e6535' // color of series border
+    },
+    legend: {
+        label: {
+            fontSize: 12, // font size of legend label
+            fontFamily: 'courier new', // font family of legend label
+            color: '#6f491d' // font color of legend label
+        }
+    }
+};
+```
+
+### Combo Chart Theme
+The combo chart, you can set themes for each sub chart.
+```javascript
+var theme = {
+    //...
+    "yAxis": {
+        "column": {
+            "tickColor": "#ccbd9a",
+            "title": {
+                "color": "#333333"
+            },
+            "label": {
+                "color": "#6f491d"
+            }
+        },
+        "line": {
+        //...
+        }
+    },
+    //...
+    "series": {
+            "column": {
+                "colors": ["#40abb4", "#e78a31", "#c1c452", "#795224", "#f5f5f5"],
+                "borderColor": "#8e6535"
+            },
+            "line": {
+                //...
+            },
+    },
+    //...
+};
+```
