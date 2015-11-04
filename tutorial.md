@@ -1,30 +1,63 @@
-## Bower Install
+## Download
 
+To use the Toast UI Chart you will need to download the chart source and associated libraries.
 This application is dependent on tui.code-snippet, tui.component-effects and Raphael.js.
-Using the Bower, you can download them easily.
-The downloaded file will be saved in ```bower_components``` directory.
-If you want to know more about the Bower, please refer to the http://bower.io/.
 
+There are two ways to download.
+
+#### Bower install
+Using the Bower, you can download them easily. The downloaded file will be saved in ```bower_components``` directory.
+If you want to know more about the Bower, please refer to the http://bower.io/.
 ```
 bower install tui-chart
 ```
-## Creating a Chart
-You can easily create a chart using the following sample.
-Include the following code in your HTML <HTML> tag.
+
+#### Downloading from GitHub
+If you are unfamiliar to use "Bower", you can download to source from github.
+
+https://github.com/nhnent/tui.chart/archive/master.zip
+
+## Installation
+Now, let's include the downloaded files.
+
+### Include JS
+You can use following sample, whether used to bower
 ```html
-<!-- include application-chart.min.css -->
-<link rel="stylesheet" type="text/css" href="bower_components/tui-chart/dist/chart.min.css" />
-...
-<!-- add div into body -->
-<div id="container-id"></div>
-...
 <!-- include libraries -->
 <script src="bower_components/tui-code-snippet/code-snippet.min.js"></script>
 <script src="bower_components/tui-component-effects/effects.min.js"></script>
 <script src="bower_components/raphael/raphael-min.js"></script>
-<!-- include application-chart.min.js -->
+<!-- include chart.min.js -->
 <script src="bower_components/tui-chart/dist/chart.min.js"></script>
-<script>
+```
+
+or downloaded from github.
+```html
+<!-- include libraries -->
+<script src="tui.chart-master/samples/lib/code-snippet.min.js"></script>
+<script src="tui.chart-master/samples/lib/effects.min.js"></script>
+<script src="tui.chart-master/samples/raphael-min.js"></script>
+<!-- include chart.min.js -->
+<script src="tui.chart-master/samples/dist/chart.min.js"></script>
+```
+### Include CSS
+You can use following sample, whether used to bower
+```html
+<!-- include application-chart.min.css -->
+<link rel="stylesheet" type="text/css" href="bower_components/tui-chart/dist/chart.min.css" />
+```
+or downloaded from github.
+```html
+<!-- include application-chart.min.css -->
+<link rel="stylesheet" type="text/css" href="tui.chart-master/samples/dist/chart.min.css" />
+```
+
+## Create Chart
+
+If you complete the installation, now you can create a chart.
+
+The following example is creating a bar chart. (For a description of options, please see below.)
+```javascript
 var container = document.getElementById('container-id'),
     data = {
         categories: ['cate1', 'cate2', 'cate3'],
@@ -59,13 +92,23 @@ var container = document.getElementById('container-id'),
         xAxis: {
             title: 'X Axis Title'
         }
-    }
+    };
 
 tui.chart.barChart(container, data, options);
-</script>
 ```
 
-### Basic data type
+You can create chart without option.
+```javascript
+var container = document.getElementById('container-id'),
+    data = { ... };
+tui.chart.barChart(container, data);
+```
+
+## Chart Data Type
+
+Toast UI Chart has three types of data - basic type, combo chart type and pie chart type.
+
+### Basic Data Type
 Basic data type is used in bar chart, column chart, line chart and area chart.
 ```javascript
 var data = {
@@ -90,108 +133,95 @@ var data = {
     ]
 };
 ```
-
-### Creating charts using the basic data type
-You can create a chart without options .
-``` javascript
-var container = document.getElementById('container-id'),
-    data = {
-        // basic data ...
-    };
-
-// Bar chart
-tui.chart.barChart(container, data);
-
-// Column chart
-tui.chart.columnChart(container, data);
-
-// Line chart
-tui.chart.lineChart(container, data);
-
-// Area chart
-tui.chart.areaChart(container, data);
-```
-
-### Creating a Combo Chart
-Combo Chart data is more complicated.
+### Combo Chart Data Type
+Combo Chart data type is more complicated.
 ```javascript
-var container = document.getElementById('container-id'),
-    data = {
-        categories: ['cate1', 'cate2', 'cate3'],
-        series: {
-            column: [
-                {
-                    name: 'Legend1',
-                    data: [20, 30, 50]
-                },
-                {
-                    name: 'Legend2',
-                    data: [40, 40, 60]
-                },
-                {
-                    name: 'Legend3',
-                    data: [60, 50, 10]
-                },
-                {
-                    name: 'Legend4',
-                    data: [80, 10, 70]
-                }
-            ],
-            line: [
-                {
-                    name: 'Legend2_1',
-                    data: [1, 2, 3]
-                }
-            ]
-        }
-    };
-
-tui.chart.comboChart(container, data);
-```
-
-### Creating a Pie Chart
-Pie Chart data is more simple.
-```javascript
-var container = document.getElementById('container-id'),
-    data = {
-        series: [
+var data = {
+    categories: ['cate1', 'cate2', 'cate3'],
+    series: {
+        column: [
             {
                 name: 'Legend1',
-                data: 20
+                data: [20, 30, 50]
             },
             {
                 name: 'Legend2',
-                data: 50
+                data: [40, 40, 60]
             },
             {
                 name: 'Legend3',
-                data: 60
+                data: [60, 50, 10]
             },
             {
                 name: 'Legend4',
-                data: 80
-            },
+                data: [80, 10, 70]
+            }
+        ],
+        line: [
             {
-                name: 'Legend5',
-                data: 10
-            },
-            {
-                name: 'Legend6',
-                data: 30
+                name: 'Legend2_1',
+                data: [1, 2, 3]
             }
         ]
+    }
+};
+```
+### Pie Chart Data Type
+Pie Chart data type is more simple.
+```javascript
+var data = {
+    series: [
+        {
+            name: 'Legend1',
+            data: 20
+        },
+        {
+            name: 'Legend2',
+            data: 50
+        },
+        {
+            name: 'Legend3',
+            data: 60
+        },
+        {
+            name: 'Legend4',
+            data: 80
+        },
+        {
+            name: 'Legend5',
+            data: 10
+        },
+        {
+            name: 'Legend6',
+            data: 30
+        }
+    ]
+};
+```
+## Options
+How to set options are as follows:
+```javascript
+var container = document.getElementById('container-id'),
+    data = { ... },
+    options: {
+        chart: {
+            width: 500,
+            height: 400,
+            title: 'Chart Title'
+        }
+        yAxis: {
+            title: 'Y Axis Title'
+        },
+        xAxis: {
+            title: 'X Axis Title'
+        }
     };
 
-tui.chart.pieChart(container, data);
+tui.chart.barChart(container, data, options);
 ```
-
-## Chart Options
-Additional information in the chart can be set as options.
-
-### Basic Options
-Here is the full options that you can use.
+#### Basic Option
+The following is the basic option used in the chart.
 ```javascript
-
 var options = {
     chart: {
         width: 500, // chart width
@@ -203,7 +233,7 @@ var options = {
         title: 'Y Axis' // y axis title
         min: 0, // minimum value of y data axis
         max: 90, // maximum value of y data axis
-        labelInterval: 2 // label interval option
+        labelInterval: 2 // this option makes it possible to render the labels at specific intervals
     },
     hAxis: {
         title: 'X Axis' // horizontal axis title
@@ -230,8 +260,8 @@ var options = {
 };
 ```
 
-### Combo Chart Options
-You can set the option of each sub chart.
+#### Combo Chart Options
+The combo chart, you can set options for each sub chart.
 ```javascript
 var options = {
     yAxis: [
@@ -267,26 +297,26 @@ var options = {
 };
 ```
 
-### Format Option
+#### Label(Series, Axis) Formatting Option
+If you use this option , you can formatted into three types to label of series and axis, as in the following example.
 ```javascript
-// Decimal format
+// Decimal formatting
 var value = 1.1122;
 options.chart.format = '0.00'; // 1.11
 
-// Comma format
+// Comma formatting
 value = 1000000;
 options.chart.format = '1,000'; // 1,000,000
 
-// Zero fill format
+// Zero fill formatting
 value = 12;
 options.chart.format = '0001'; // 0012
 ```
-
-
-## Design Theme
+## Themes
 You can apply design to a chart by using themes.
-### Register Theme
-The code to register the theme.
+
+### Register Themes
+How to register themes are as follows:
 ```javascript
 var theme = {
     chart: {
@@ -306,6 +336,7 @@ var options = {
 };
 tui.chart.lineChart(container, data, options);
 ```
+
 ### Full Theme
 Here is the full theme that you can use.
 ```javascript
@@ -365,7 +396,7 @@ var theme = {
 ```
 
 ### Combo Chart Theme
-In this combo chart, you can set themes for each chart.
+The combo chart, you can set themes for each sub chart.
 ```javascript
 var theme = {
     //...
