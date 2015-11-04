@@ -298,7 +298,7 @@ var options = {
 ```
 
 #### Label(Series, Axis) Formatting Option
-If you use this option , you may be formatted into three types , as in the following example
+If you use this option , you can formatted into three types to label of series and axis, as in the following example.
 ```javascript
 // Decimal formatting
 var value = 1.1122;
