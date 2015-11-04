@@ -21,8 +21,6 @@ https://github.com/nhnent/tui.chart/archive/master.zip
 Now, let's include the downloaded files.
 
 ### Include JS
-If you are used to bower, you can use following sample.
-
 You can use following sample, whether used to bower
 ```html
 <!-- include libraries -->
