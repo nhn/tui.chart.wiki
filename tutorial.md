@@ -52,7 +52,7 @@ or downloaded from github.
 <link rel="stylesheet" type="text/css" href="tui.chart-master/samples/dist/chart.min.css" />
 ```
 
-## Creating Chart
+## Create Chart
 
 If you complete the installation, now you can create a chart.
 
@@ -100,7 +100,7 @@ tui.chart.barChart(container, data, options);
 You can create chart without option.
 ```javascript
 var container = document.getElementById('container-id'),
-    data = ...;
+    data = { //... };
 tui.chart.barChart(container, data);
 ```
 
