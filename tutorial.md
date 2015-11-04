@@ -21,8 +21,9 @@ https://github.com/nhnent/tui.chart/archive/master.zip
 Now, let's include the downloaded files.
 
 ### Include JS
-If you are used to bower, ```bower_components```
-바우어를 사용한 경우에는 아래 코드와 같이 browser_  경로 하위에서 해당 라이브러리와 차트 파일을 인클루드 해야 한다.
+If you are used to bower, you can use following sample.
+
+You can use following sample, whether used to bower
 ```html
 <!-- include libraries -->
 <script src="bower_components/tui-code-snippet/code-snippet.min.js"></script>
@@ -31,22 +32,23 @@ If you are used to bower, ```bower_components```
 <!-- include chart.min.js -->
 <script src="bower_components/tui-chart/dist/chart.min.js"></script>
 ```
-samples는 복사해둔 경로의 lib, dist 경로로 인클루드한다.
+
+or downloaded from git.
 ```html
 <!-- include libraries -->
-<script src="samples/lib/code-snippet.min.js"></script>
-<script src="samples/lib/effects.min.js"></script>
-<script src="samples/raphael-min.js"></script>
+<script src="tui.chart-master/samples/lib/code-snippet.min.js"></script>
+<script src="tui.chart-master/samples/lib/effects.min.js"></script>
+<script src="tui.chart-master/samples/raphael-min.js"></script>
 <!-- include chart.min.js -->
-<script src="samples/ist/chart.min.js"></script>
+<script src="tui.chart-master/samples/ist/chart.min.js"></script>
 ```
 ### Include CSS
-바우어를 사용한 경우에는 아래 코드와 같이 browser_  경로 하위에서 해당 css 파일을 인클루드 해야 한다.
+You can use following sample, whether used to bower
 ```html
 <!-- include application-chart.min.css -->
 <link rel="stylesheet" type="text/css" href="bower_components/tui-chart/dist/chart.min.css" />
 ```
-samples는 복사해둔 경로의 dist 경로로 인클루드한다.
+or downloaded from git.
 ```html
 <!-- include application-chart.min.css -->
 <link rel="stylesheet" type="text/css" href="samples/dist/chart.min.css" />
