@@ -38,7 +38,7 @@ or downloaded from git.
 <script src="tui.chart-master/samples/lib/effects.min.js"></script>
 <script src="tui.chart-master/samples/raphael-min.js"></script>
 <!-- include chart.min.js -->
-<script src="tui.chart-master/samples/ist/chart.min.js"></script>
+<script src="tui.chart-master/samples/dist/chart.min.js"></script>
 ```
 ### Include CSS
 You can use following sample, whether used to bower
