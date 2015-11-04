@@ -106,7 +106,7 @@ tui.chart.barChart(container, data);
 
 ## Chart Data Type
 
-Toast UI Chart has a data of basic type and combo chart type and pie chart type.
+Toast UI Chart has three types of data - basic type, combo chart type and pie chart type.
 
 ### Basic Data Type
 Basic data type is used in bar chart, column chart, line chart and area chart.
