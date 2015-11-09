@@ -36,7 +36,7 @@ or downloaded from github.
 <!-- include libraries -->
 <script src="tui.chart-master/samples/lib/code-snippet.min.js"></script>
 <script src="tui.chart-master/samples/lib/effects.min.js"></script>
-<script src="tui.chart-master/samples/raphael-min.js"></script>
+<script src="tui.chart-master/samples/lib/raphael-min.js"></script>
 <!-- include chart.min.js -->
 <script src="tui.chart-master/samples/dist/chart.min.js"></script>
 ```
