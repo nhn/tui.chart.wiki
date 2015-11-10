@@ -12,16 +12,11 @@ If you want to know more about the Bower, please refer to the http://bower.io/.
 bower install tui-chart
 ```
 
-#### Downloading from GitHub
-If you are unfamiliar to use "Bower", you can download to source from github.
-
-https://github.com/nhnent/tui.chart/archive/master.zip
-
 ## Installation
 Now, let's include the downloaded files.
 
 ### Include JS
-You can use following sample, whether used to bower
+You can use following sample.
 ```html
 <!-- include libraries -->
 <script src="bower_components/tui-code-snippet/code-snippet.min.js"></script>
@@ -31,25 +26,11 @@ You can use following sample, whether used to bower
 <script src="bower_components/tui-chart/dist/chart.min.js"></script>
 ```
 
-or downloaded from github.
-```html
-<!-- include libraries -->
-<script src="tui.chart-master/samples/lib/code-snippet.min.js"></script>
-<script src="tui.chart-master/samples/lib/effects.min.js"></script>
-<script src="tui.chart-master/samples/lib/raphael-min.js"></script>
-<!-- include chart.min.js -->
-<script src="tui.chart-master/samples/dist/chart.min.js"></script>
-```
 ### Include CSS
-You can use following sample, whether used to bower
+You can use following sample.
 ```html
 <!-- include application-chart.min.css -->
 <link rel="stylesheet" type="text/css" href="bower_components/tui-chart/dist/chart.min.css" />
-```
-or downloaded from github.
-```html
-<!-- include application-chart.min.css -->
-<link rel="stylesheet" type="text/css" href="tui.chart-master/samples/dist/chart.min.css" />
 ```
 
 ## Create Chart
