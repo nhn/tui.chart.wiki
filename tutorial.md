@@ -301,3 +301,19 @@ chart.on('unselectSeries', function(info) {
   console.log(info);
 });
 ```
+
+### beforeShowTooltip, afterShowTooltip
+```javascript
+var data = {...},
+    chart = tui.chart.barChart(data);
+
+// 툴팁이 뜨기전에 발생
+chart.on('beforeShowTooltip', function(info) {
+  console.log(info);
+});
+
+// 툴팁이 뜨고난 후 발생
+chart.on('afterShowTooltip', function(info) {
+  console.log(info);
+});
+```
