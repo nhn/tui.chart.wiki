@@ -229,3 +229,75 @@ tui.chart.lineChart(container, data, options);
 ```
 
 [More Info](https://github.com/nhnent/tui.chart/wiki/theme)
+
+
+## APIs
+
+### resize
+```javascript
+var data = {...},
+    chart = tui.chart.barChart(data);
+
+chart.resize({
+  width: 700,
+  height: 800
+});
+```
+
+### tooltip options setting
+```javascript
+var data = {...},
+    options = {
+      //...
+      tooltip: {
+        align: 'left top',
+        position: {
+            left: 10,
+            top: 10
+        }
+      }
+    },
+    chart = tui.chart.barChart(data, options);
+
+// Set align option.
+chart.setTooltipAlign('center middle');
+
+// Set position option.
+chart.setTooltipPosition({
+  left: 20,
+  top: 30
+});
+
+// Reset align option.
+chart.resetTooltipAlign();
+
+// Reset position option.
+chart.resetTooltipPosition();
+```
+[More Info](https://nhnent.github.io/tui.chart/latest/)
+
+## User Event
+
+### selectLegend
+```javascript
+var data = {...},
+    chart = tui.chart.barChart(data);
+
+chart.on('selectLegend', function(info) {
+  console.log(info);
+});
+```
+
+### selectSeries, unselectSereis
+```javascript
+var data = {...},
+    chart = tui.chart.barChart(data);
+
+chart.on('selectSeries', function(info) {
+  console.log(info);
+});
+
+chart.on('unselectSeries', function(info) {
+  console.log(info);
+});
+```
