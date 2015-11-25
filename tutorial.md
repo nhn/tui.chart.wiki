@@ -179,6 +179,7 @@ var data = {
     ]
 };
 ```
+
 ## Options
 How to set options are as follows:
 ```javascript
@@ -224,19 +225,24 @@ var options = {
     series: {
         hasDot: true, // whether line chart has dot or not
         stacked: 'normal', // normal or percent
-        showLabel: true, // whether show label or not on series
-        legendType: 'center' // This option is available only for pie charts. (center or outer)
+        showLabel: true, // whether show label or not on series,
+        hasSelection: true, //
+        barWidth: 20 //
     },
     tooltip: {
         suffix: 'pt' // suffix of tooltip value
         template: '<div>{{category}}:{{legend}}:{{value}}:{{suffix}}</div>', // tooltip template
-        position: 'left top', // base position of tooltip (ex: left|center|right top|middle|bottom)
-        addPosition: {
+        align: 'left top', // align option of tooltip (ex: left|center|right top|middle|bottom)
+        position: {
             left: 10,
             top: 10
         },
         grouped: true // whether group tooltip or not
     },
+    legend: {
+        align: 'center', // This option is available only for pie charts. (center or outer),
+        hidden: true // 
+    }
     theme: 'themeName' // theme name
 };
 ```
@@ -364,7 +370,8 @@ var theme = {
     },
     series: {
         colors: ['#40abb4', '#e78a31', '#c1c452', '#795224', '#f5f5f5'], // colors of series
-        borderColor: '#8e6535' // color of series border
+        borderColor: '#8e6535', // color of series border,
+        selectionColor: '#cccccc' // color of series selection
     },
     legend: {
         label: {
