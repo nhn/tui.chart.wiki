@@ -1,5 +1,3 @@
-## Options
-
 ### Basic Option
 The following is the basic option used in the chart.
 ```javascript
