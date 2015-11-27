@@ -38,23 +38,28 @@
 * 컬럼 아이템 클릭 이벤트 리스너
 * 선택 컬럼 아이템 색상 지정 작업 - 테마 속성 추가 필요
 * 툴팁 포지션 동적 도절이 가능하도록 function 형태의 옵션 제공
+
 ### milstone-201512
-* bar 차트 negative stacked 옵션 작업
-  * http://www.highcharts.com/demo/bar-negative-stack
-  * https://github.nhnent.com/fe/application-chart/issues/83
+* 범례 선택 시 series show, hide 기능
+  * https://github.nhnent.com/fe/tui.chart/issues/126
+* line chart stacked 옵션 추가
+  * http://ecomfe.github.io/echarts/doc/example/line2.html#-en
+* area chart stacked 옵션 추가
+  * http://www.highcharts.com/demo/area-stacked
 * line chart, area spline 옵션 추가
   * http://www.highcharts.com/demo/spline-plot-bands
   * http://www.highcharts.com/demo/areaspline
-* 범례 선택 시 series show, hide 기능
-  * https://github.nhnent.com/fe/tui.chart/issues/126
+* bar 차트 negative stacked 옵션 작업
+  * http://www.highcharts.com/demo/bar-negative-stack
+  * https://github.nhnent.com/fe/application-chart/issues/83
 * 마우스 동작(오버, 아웃)에 의한 애니메이션 작업
 * Combo차트 에서 해당 차트별로 series 보기 기능
   * https://github.nhnent.com/fe/tui.chart/issues/126
+
+### milstone-201601
 * pie 차트 legend 위치 옵션
   * right, top, bottom, absolute
   * 상세 위치 조절
-
-### milstone-201601
 * donut 차트 추가
   * http://ecomfe.github.io/echarts/doc/example/pie2.html#-en
   * https://github.nhnent.com/fe/application-chart/issues/86
