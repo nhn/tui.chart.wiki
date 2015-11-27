@@ -42,9 +42,8 @@
 ### milstone-201512
 * 범례 선택 시 series show, hide 기능
   * https://github.nhnent.com/fe/tui.chart/issues/126
-* line chart stacked 옵션 추가
+* line, area chart stacked 옵션 추가
   * http://ecomfe.github.io/echarts/doc/example/line2.html#-en
-* area chart stacked 옵션 추가
   * http://www.highcharts.com/demo/area-stacked
 * line chart, area spline 옵션 추가
   * http://www.highcharts.com/demo/spline-plot-bands
