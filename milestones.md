@@ -31,7 +31,13 @@
 
 ### milestone-201511
 * IE7 지원 작업
-
+* 범례 컨트롤 옵션 작업
+* 파이차트를 제외한 나머지 차트가 좌표기반으로 동작하도록 작업
+* bar, colum 차트 그래프 너비, 간격 조절 옵션 작업
+* 차트 리사이즈 기능 작업
+* 컬럼 아이템 클릭 이벤트 리스너
+* 선택 컬럼 아이템 색상 지정 작업 - 테마 속성 추가 필요
+* 툴팁 포지션 동적 도절이 가능하도록 function 형태의 옵션 제공
 ### milstone-201512
 * bar 차트 negative stacked 옵션 작업
   * http://www.highcharts.com/demo/bar-negative-stack
