@@ -51,7 +51,7 @@
 * bar 차트 negative stacked 옵션 작업
   * http://www.highcharts.com/demo/bar-negative-stack
   * https://github.nhnent.com/fe/application-chart/issues/83
-* pie 차트 legend 위치 옵션
+* legend 위치 옵션
   * right, top, bottom
 * 그룹 툴팁 템플릿 옵션
 * 카테고리 회전되지 않고 자동 개행되는 옵션 작업
