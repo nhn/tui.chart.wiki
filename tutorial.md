@@ -61,12 +61,12 @@ var container = document.getElementById('container-id'),
             }
         ]
     },
-    options: {
+    options = {
         chart: {
             width: 500,
             height: 400,
             title: 'Chart Title'
-        }
+        },
         yAxis: {
             title: 'Y Axis Title'
         },
