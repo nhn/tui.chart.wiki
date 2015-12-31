@@ -58,6 +58,8 @@
 
 ### milstone-201601
 * 마우스 동작(오버, 아웃)에 의한 애니메이션 작업
+* 분포 차트 추가
+  * http://www.highcharts.com/demo/bar-negative-stack
 * donut 차트 추가
   * http://ecomfe.github.io/echarts/doc/example/pie2.html#-en
   * https://github.nhnent.com/fe/application-chart/issues/86
