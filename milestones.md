@@ -39,7 +39,7 @@
 * 선택 컬럼 아이템 색상 지정 작업 - 테마 속성 추가 필요
 * 툴팁 포지션 동적 도절이 가능하도록 function 형태의 옵션 제공
 
-### milstone-201512
+### milestone-201512
 * 범례 선택 시 series show, hide 기능
   * https://github.nhnent.com/fe/tui.chart/issues/126
 * area chart stacked 옵션 추가
@@ -56,7 +56,7 @@
 * 그룹 툴팁 템플릿 옵션
 * 카테고리 회전되지 않고 자동 개행되는 옵션 작업
 
-### milstone-201601
+### milestone-201601
 * 마우스 동작(오버, 아웃)에 의한 애니메이션 작업
 * 분포 차트 추가
   * http://www.highcharts.com/demo/bar-negative-stack
@@ -87,21 +87,33 @@
 * area chart inverted axes 옵션 추가
   * http://www.highcharts.com/demo/area-inverted
 
-### milstone-201604
+### milestone-201604
 * scatter 차트 추가
   * http://www.highcharts.com/demo/scatter
 * line, area 차트 범위 zoom 기능 작업
   * http://www.highcharts.com/demo/line-time-series
 
-### milstone-201605
+### milestone-201605
 * 선언적 스타일 지원
   * https://github.nhnent.com/fe/application-chart/issues/58
 * data defined in html table
   * http://www.highcharts.com/demo/column-parsed
+* 에디터 연동
+
+### milestone-201606
 * ajax loaded data
   * http://www.highcharts.com/demo/line-ajax
 
-### milstone-201606 ~
+### milestone-201607
 * dynamic 차트
   * http://www.highcharts.com/demo/dynamic-update
+
+### milestone-201608, milestone-201609
+* d3 plugin 작업
+* 모바일 지원 시작
+
+### milestone-201610
+* 모바일 지원 마무리
+
+### milestone-201611, milestone-201612
 * 3d 차트
