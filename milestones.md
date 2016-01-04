@@ -98,9 +98,10 @@
   * https://github.nhnent.com/fe/application-chart/issues/58
 * data defined in html table
   * http://www.highcharts.com/demo/column-parsed
-* 에디터 연동
+* 에디터 연동 시작
 
 ### milestone-201606
+* 에디터 연동 마무리
 * ajax loaded data
   * http://www.highcharts.com/demo/line-ajax
 
