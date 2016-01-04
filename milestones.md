@@ -68,6 +68,14 @@
   * https://github.nhnent.com/fe/application-chart/issues/87
 
 ### milstone-201602
+* radar(방사형) 차트 추가
+  * http://ecomfe.github.io/echarts/doc/example/radar1.html#-en
+* bubble 차트 추가
+  * http://www.highcharts.com/demo/bubble
+* bar, column group stacked 옵션 추가
+  * http://www.highcharts.com/demo/column-stacked-and-grouped
+
+### milstone-201603
 * bar, column 차트 range 옵션 추가
   * http://www.highcharts.com/demo/columnrange
 * area 차트 range 옵션 추가
@@ -78,18 +86,14 @@
   * http://www.highcharts.com/demo/spline-inverted
 * area chart inverted axes 옵션 추가
   * http://www.highcharts.com/demo/area-inverted
+
+### milstone-201604
 * scatter 차트 추가
   * http://www.highcharts.com/demo/scatter
-* bubble 차트 추가
-  * http://www.highcharts.com/demo/bubble
 * line, area 차트 범위 zoom 기능 작업
   * http://www.highcharts.com/demo/line-time-series
 
-### milstone-201603
-* bar, column group stacked 옵션 추가
-  * http://www.highcharts.com/demo/column-stacked-and-grouped
-* radar(방사형) 차트 추가
-  * http://ecomfe.github.io/echarts/doc/example/radar1.html#-en
+### milstone-201605
 * 선언적 스타일 지원
   * https://github.nhnent.com/fe/application-chart/issues/58
 * data defined in html table
@@ -97,7 +101,7 @@
 * ajax loaded data
   * http://www.highcharts.com/demo/line-ajax
 
-### milstone-201604 ~
+### milstone-201606 ~
 * dynamic 차트
   * http://www.highcharts.com/demo/dynamic-update
 * 3d 차트
