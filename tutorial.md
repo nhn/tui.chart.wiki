@@ -24,6 +24,8 @@ You can use following sample.
 <script src="bower_components/raphael/raphael-min.js"></script>
 <!-- include chart.min.js -->
 <script src="bower_components/tui-chart/dist/chart.min.js"></script>
+<!-- include map data (only map chart) -->
+<script src="bower_components/tui-chart/dist/maps/world.js"></script>
 ```
 
 ### Include CSS
