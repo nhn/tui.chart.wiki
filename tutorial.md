@@ -296,14 +296,26 @@ chart.resetTooltipAlign();
 // Reset position option.
 chart.resetTooltipPosition();
 ```
+
+### change for showLabel option
+```
+var chart = tui.chart.mapChart(data, options);
+
+chart.on('zoom', function(magnification) {
+  if (manification > 2) {
+    chart.showSeriesLabel();
+  } else {
+    chart.hideSeriesLabel();
+  }
+});
+```
 [More Info](https://nhnent.github.io/tui.chart/latest/)
 
 ## User Event
 
 ### selectLegend
 ```javascript
-var data = {...},
-    chart = tui.chart.barChart(data);
+var chart = tui.chart.barChart(data);
 
 chart.on('selectLegend', function(info) {
   console.log(info);
@@ -312,8 +324,7 @@ chart.on('selectLegend', function(info) {
 
 ### selectSeries, unselectSereis
 ```javascript
-var data = {...},
-    chart = tui.chart.barChart(data);
+var chart = tui.chart.barChart(data);
 
 chart.on('selectSeries', function(info) {
   console.log(info);
@@ -326,8 +337,7 @@ chart.on('unselectSeries', function(info) {
 
 ### beforeShowTooltip, afterShowTooltip
 ```javascript
-var data = {...},
-    chart = tui.chart.barChart(data);
+var chart = tui.chart.barChart(data);
 
 chart.on('beforeShowTooltip', function(info) {
   console.log(info);
@@ -335,5 +345,18 @@ chart.on('beforeShowTooltip', function(info) {
 
 chart.on('afterShowTooltip', function(info) {
   console.log(info);
+});
+```
+
+### zoom
+```javascript
+var chart = tui.chart.mapChart(data, options);
+
+chart.on('zoom', function(magnification) {
+  if (manification > 2) {
+    chart.showSeriesLabel();
+  } else {
+    chart.hideSeriesLabel();
+  }
 });
 ```
