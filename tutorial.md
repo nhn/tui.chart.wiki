@@ -179,6 +179,26 @@ var data = {
     ]
 };
 ```
+### Map Chart Data Type
+```javascript
+var data = {
+    series: [
+        {
+            code: 'KR',
+            data: 80,
+            labelCoordinate: {
+                x: 0.6,
+                y: 0.7
+            }
+        },
+        {
+            code: 'JP',
+            data: 70
+        },
+        //...
+    ]
+};
+```
 
 ## Options
 How to set options are as follows:
