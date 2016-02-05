@@ -63,7 +63,8 @@
 * 지도 차트 추가
 
 ### milestone-201602
-* 그룹 스택 옵션 추가 (바, 컬럼)
+* bar, column group stacked 옵션 추가
+  * http://www.highcharts.com/demo/column-stacked-and-grouped
 * donut 차트 추가
   * http://ecomfe.github.io/echarts/doc/example/pie2.html#-en
   * https://github.nhnent.com/fe/application-chart/issues/86
@@ -76,8 +77,6 @@
   * http://ecomfe.github.io/echarts/doc/example/radar1.html#-en
 * bubble 차트 추가
   * http://www.highcharts.com/demo/bubble
-* bar, column group stacked 옵션 추가
-  * http://www.highcharts.com/demo/column-stacked-and-grouped
 
 ### milstone-201604
 * bar, column 차트 range 옵션 추가
