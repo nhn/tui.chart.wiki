@@ -58,16 +58,20 @@
 
 ### milestone-201601
 * 마우스 동작(오버, 아웃)에 의한 애니메이션 작업
-* 분포 차트 추가
+* diverging option 추가
   * http://www.highcharts.com/demo/bar-negative-stack
+* 지도 차트 추가
+
+### milestone-201602
+* 그룹 스택 옵션 추가 (바, 컬럼)
 * donut 차트 추가
   * http://ecomfe.github.io/echarts/doc/example/pie2.html#-en
   * https://github.nhnent.com/fe/application-chart/issues/86
+
+### milstone-201603
 * semi circle donut 차트 추가
   * http://www.highcharts.com/demo/pie-semi-circle
   * https://github.nhnent.com/fe/application-chart/issues/87
-
-### milstone-201602
 * radar(방사형) 차트 추가
   * http://ecomfe.github.io/echarts/doc/example/radar1.html#-en
 * bubble 차트 추가
@@ -75,7 +79,7 @@
 * bar, column group stacked 옵션 추가
   * http://www.highcharts.com/demo/column-stacked-and-grouped
 
-### milstone-201603
+### milstone-201604
 * bar, column 차트 range 옵션 추가
   * http://www.highcharts.com/demo/columnrange
 * area 차트 range 옵션 추가
@@ -87,33 +91,33 @@
 * area chart inverted axes 옵션 추가
   * http://www.highcharts.com/demo/area-inverted
 
-### milestone-201604
+### milestone-201605
 * scatter 차트 추가
   * http://www.highcharts.com/demo/scatter
 * line, area 차트 범위 zoom 기능 작업
   * http://www.highcharts.com/demo/line-time-series
 
-### milestone-201605
+### milestone-201606
 * 선언적 스타일 지원
   * https://github.nhnent.com/fe/application-chart/issues/58
 * data defined in html table
   * http://www.highcharts.com/demo/column-parsed
 * 에디터 연동 시작
 
-### milestone-201606
+### milestone-201607
 * 에디터 연동 마무리
 * ajax loaded data
   * http://www.highcharts.com/demo/line-ajax
 
-### milestone-201607
+### milestone-201608
 * dynamic 차트
   * http://www.highcharts.com/demo/dynamic-update
 
-### milestone-201608, milestone-201609
+### milestone-201609, milestone-201610
 * d3 plugin 작업
 * 모바일 지원 시작
 
-### milestone-201610
+### milestone-201611
 * 모바일 지원 마무리
 
 ### milestone-201611, milestone-201612
