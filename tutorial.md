@@ -3,8 +3,6 @@
 To use the Toast UI Chart you will need to download the chart source and associated libraries.
 This application is dependent on tui.code-snippet, tui.component-effects and Raphael.js.
 
-There are two ways to download.
-
 #### Bower install
 Using the Bower, you can download them easily. The downloaded file will be saved in ```bower_components``` directory.
 If you want to know more about the Bower, please refer to the http://bower.io/.
