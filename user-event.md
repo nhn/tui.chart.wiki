@@ -1,4 +1,4 @@
-# User Event
+## User Event
 
 ### selectLegend
 ```javascript
