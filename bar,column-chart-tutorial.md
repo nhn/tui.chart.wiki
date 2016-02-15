@@ -1,8 +1,12 @@
-## Bar, Column chart tutorial
-차트의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
+# Bar, Column chart tutorial
+* Bar Chart
+  * A bar chart displays a series of data in the form of a horizontal bar.
+* Column Chart
+  * A column chart is a type of bar chart. Unlike a bar chart, a column chart, position the vertical bar.
+* 차트의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
 
-### Basic Data type
-Basic data type is used in bar chart, column chart, line chart and area chart.
+### Data type
+Bar, Column 차트는 Basic Data Type을 사용합니다.
 
 ```javascript
 var data = {
@@ -29,7 +33,8 @@ var data = {
 ```
 
 ### Series Options
-series의 기본 옵션은 [options.series](https://github.nhnent.com/fe/tui.chart/wiki/options#optionsseries)를 참고하시기 바랍니다.
+series 옵션은 차트의 그래프 영역에 변화를 줄 수 있는 옵션입니다.<br>
+기본 옵션은 [options.series](https://github.nhnent.com/fe/tui.chart/wiki/options#optionsseries)를 참고하시기 바랍니다.
 
 ##### options.series.stacked
 ``` javascript
@@ -45,7 +50,8 @@ var options = {
 ##### options.series.diverging
 
 ### samples
-위의 옵션으로 설정 가능한 차트 샘플입니다.
+데이터와 옵션 설정에 따른 여러 샘플입니다.<br>
+차트 데이터 변경과 옵션 적용에 참고하시기 바랍니다.
 
 * Bar charts samples
   * [Basic Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-01-bar-chart.html)
