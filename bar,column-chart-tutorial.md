@@ -1,4 +1,4 @@
-# Bar, Column chart tutorial
+## Bar, Column chart tutorial
 * Bar Chart
   * A bar chart displays a series of data in the form of a horizontal bar.
 * Column Chart
