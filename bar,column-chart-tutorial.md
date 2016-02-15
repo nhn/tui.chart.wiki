@@ -29,7 +29,7 @@ var data = {
 ```
 
 ### Series Options
-series의 기본 옵션은 를 참고하시기 바랍니다.
+series의 기본 옵션은 [options.series](https://github.nhnent.com/fe/tui.chart/wiki/options#optionsseries)를 참고하시기 바랍니다.
 
 ##### options.series.stacked
 ``` javascript
