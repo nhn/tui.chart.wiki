@@ -55,12 +55,12 @@ var options = {
 
 
 ### samples
-* Bar charts sample
+* Bar charts samples
   * [Basic Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-01-bar-chart.html)
   * [Negative Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-02-negative-bar-chart.html)
   * [Stacked Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-03-normal-stacked-bar-chart.html)
   * [Diverging Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-04-diverging-bar-chart.html)
-* Column charts sample
+* Column charts samples
   * [Basic Column Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-01-column-chart.html)
   * [Negative Column Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-02-negative-column-chart.html)
   * [Percent Stacked Column Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-03-percent-stacked-column-chart.html)
