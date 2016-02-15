@@ -6,7 +6,7 @@
   * Combo chart
   * Pie chart
   * Map chart
-* Chart, Axis, Legend Options
+* Options
 * User event
 * API
 * Theme
