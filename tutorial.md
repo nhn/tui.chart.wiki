@@ -6,7 +6,7 @@
   * Combo chart
   * Pie chart
   * Map chart
-* Options
-* User event
-* API
-* Theme
+* [Options](options)
+* [User event](user-event)
+* [API](api)
+* [Theme](theme)
