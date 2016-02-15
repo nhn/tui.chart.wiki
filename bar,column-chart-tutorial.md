@@ -42,7 +42,7 @@ var options = {
   series = {
     stacked: 'normal' // or 'percent'
   }
-}
+};
 ```
 * Bar, Column 차트에만 적용되는 옵션으로 여러 같은 카테고리의 series를 stack으로 쌓아서 보여줍니다.
 * normal 옵션의 경우는 수치값 그대로 적용하여 쌓아주고 percent 옵션의 경우는 수치를 비율로 계산하여 쌓아줍니다.
