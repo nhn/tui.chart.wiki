@@ -45,6 +45,8 @@ var options = {
 ##### options.series.diverging
 
 ### samples
+위의 옵션으로 설정 가능한 차트 샘플입니다.
+
 * Bar charts samples
   * [Basic Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-01-bar-chart.html)
   * [Negative Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-02-negative-bar-chart.html)
