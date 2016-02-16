@@ -1,0 +1,21 @@
+#### jeykill이란?
+* markdown으로 된 문서를 html로 변환시켜 정적 페이지를 만들어 주는 도구
+* 템플릿을 이용하여 메뉴,헤더, 푸터 등의 화면 구성이 가능함
+* https://jekyllrb.com/ (한글번역: http://jekyllrb-ko.github.io/)
+
+#### 장점
+* markdown으로 된 문서를 바로 활용하여 컨텐츠를 구성할 수 있음
+  * github wiki를 그대로 옮겨 넣을 수 있음
+* wiki와는 달리 폴더 구성이 가능함
+  * 한글/영문 튜토리얼 구성 시 폴더만 다르고 같은 파일명으로 처리 가능
+* 템플릿을 사용하여 원하는 형태의 레이아웃이 가능함
+  * github wiki의 폭 제약 이슈를 해결할 수 있음
+* github에서도 jekyll을 지원함
+  * gh-page에 마크다운 컨텐츠만 커밋하면 github에서 변환하여 보여줌
+* 좌측이나 상단 영역에 메뉴 구성이 가능하며 검색과 같은 부가기능 구성이 가능
+  * 사용자에게 편의를 제공
+
+#### 단점
+* ruby문법을 사용하여 약간의 학습비용은 있음
+  * ruby문접 자체가 많이 어렵지는 않고 예전에 학습한 경험이 있음
+  * 오픈된 템플릿 중 [document관련 템플릿](http://idratherbewriting.com/documentation-theme-jekyll/mydoc/home.html)을 기반으로 진행 예정임
