@@ -4,7 +4,8 @@
 
 |option|bar, column|line, area|combo|pie|map|
 |---|---|---|---|---|---|
-|options.series.showLabel|O|O|O|O|O|
+|[options.series.showLabel](#optionsseriesshowlabel)|O|O|O|O|O|
+|[options.series.hasSelection](#optionsserieshasselction)|O|O|O|O|O|
 
 
 ##### options.series.showLabel
