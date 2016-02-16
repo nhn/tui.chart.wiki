@@ -115,7 +115,7 @@ var options = {
 
 ### options.series
 * 시리즈 영역을 다양하게 표현할 수 있는 옵션입니다.
-* 차트 종류에 따라 허용되는 옵션이 다릅니다.<br>
+* 차트 종류에 따라 허용되는 옵션이 다릅니다.
 
 |option|bar|column|line|area|combo|pie|map|
 |---|---|---|---|---|---|---|---|
@@ -200,3 +200,40 @@ var options = {
 };
 ```
 * Line, Area 차트에만 적용되는 옵션으로, 라인의 꺽이는 지점을 곡선으로 처리합니다.
+
+### options.tooltip
+* 툴팁 옵션을 통해 툴팁을 다양하게 표현할 수 있습니다.
+
+##### options.tooltip.grouped
+``` javascript
+var options = {
+  series = {
+    grouped: true
+  }
+};
+```
+* 그룹 툴팁으로 지정할 수 있는 옵션입니다.
+
+##### options.tooltip.align
+``` javascript
+var options = {
+  series = {
+    align: 'center top'
+  }
+};
+```
+* 툴팁의 정렬 위치를 설정하는 옵션입니다.
+* 기본(default) align의 경우 Bar차트는'center bottom'으로 설정되며, 나머지 차트는 'center top'으로 설정됩니다.
+
+##### options.tooltip.position
+``` javascript
+var options = {
+  series = {
+    position: {
+      left: 10,
+      top: -10
+    }
+  }
+};
+```
+* 툴팁의 세부적인 위치를 조절할 수 있는 옵션입니다.
