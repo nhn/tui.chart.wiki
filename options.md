@@ -5,7 +5,7 @@
 |option|bar|column|line|area|combo|pie|map|
 |---|---|---|---|---|---|---|---|
 |[options.series.showLabel](#optionsseriesshowlabel)|O|O|O|O|O|O|O|
-|[options.series.hasSelection](#optionsserieshasselction)|O|O|O|O|O|O|O|
+|[options.series.hasSelection](#optionsserieshasselction)|O|O|O|O|O|O|X|
 |[options.series.stacked](#optionsseriesstacked)|O|O|X|X|O|X|X|
 |[options.series.diverging](#optionsseriesdiverging)|O|O|X|X|X|X|X|
 |[options.series.barWidth](#optionsseriesbarWidth)|O|O|X|X|O|X|X|
