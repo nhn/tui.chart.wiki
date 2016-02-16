@@ -1,4 +1,4 @@
-## Public Methods
+## Methods
 
 ### .resize
 ```javascript
