@@ -36,10 +36,86 @@ var options = {
 * 입력 데이터를 포맷팅 합니다.
 * '1,000', '0011', '0.000'등의 세가지 타입을 지원합니다.
 
+### options.yAxis
+* Y축 영역을 다양하게 표현할 수 있는 옵션입니다.
+* 차트의 종류에 따라 허용되는 옵션이 다릅니다.
+
+|option|bar|column|line|area|combo|pie|map|
+|---|---|---|---|---|---|---|---|
+|[title](#optionsyaxistitle)|O|O|O|O|O|X|X|
+|[min](#optionsyaxismin)|X|O|O|O|O|X|X|
+|[max](#optionsyaxismax)|X|O|O|O|O|X|X|
+
+##### options.yAxis.title
+``` javascript
+var options = {
+  yAxis = {
+    tiltle: 'Y Axis Title'
+  }
+};
+```
+* Y축의 제목을 설정합니다.
+
+##### options.yAxis.min, options.yAxis.max
+``` javascript
+var options = {
+  yAxis = {
+    min: 0,
+    max: 1000
+  }
+};
+```
+* Y축의 min, max값을 설정합니다.
+* Y축을 data로 사용하는 Column, Line, Area, Combo Chart에서 설정 가능합니다.
+
+
+### options.xAxis
+* X축 영역을 다양하게 표현할 수 있는 옵션입니다.
+* 차트의 종류에 따라 허용되는 옵션이 다릅니다.
+
+|option|bar|column|line|area|combo|pie|map|
+|---|---|---|---|---|---|---|---|
+|[title](#optionsxaxistitle)|O|O|O|O|O|X|X|
+|[min](#optionsxaxismin)|O|X|X|X|X|X|X|
+|[max](#optionsxaxismax)|O|X|X|X|X|X|X|
+|[labelInterval](#optionsaxislabelInterval)|X|O|O|O|O|X|X|
+
+##### options.xAxis.title
+``` javascript
+var options = {
+  yAxis = {
+    tiltle: 'X Axis Title'
+  }
+};
+```
+* X축의 제목을 설정합니다.
+
+##### options.xAxis.min, options.xAxis.max
+``` javascript
+var options = {
+  yAxis = {
+    min: 0,
+    max: 1000
+  }
+};
+```
+* X축의 min, max값을 설정합니다.
+* X축을 data로 사용하는 Bar Chart에서 설정 가능합니다.
+
+##### options.xAxis.labelInterval
+``` javascript
+var options = {
+  yAxis = {
+    labelInterval: 2
+  }
+};
+```
+* X축의 label을 설정된 간격마다 표시합니다.
+* X축을 category로 사용하는 Column, Line, Area, Combo Chart에서 설정 가능합니다.
 
 ### options.series
 * 시리즈 영역을 다양하게 표현할 수 있는 옵션입니다.
-* 시리즈 옵션의 경우 차트 종류에 따라 허용되는 옵션이 다릅니다.<br>
+* 차트 종류에 따라 허용되는 옵션이 다릅니다.<br>
 
 |option|bar|column|line|area|combo|pie|map|
 |---|---|---|---|---|---|---|---|
