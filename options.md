@@ -1,6 +1,45 @@
 ## Options
 
+### options.chart
+* 차트의 너비/높이, 제목, 포맷등을 설정할 수 있습니다.
+
+##### options.chart.width, options.chart.height
+``` javascript
+var options = {
+  series = {
+    width: 500,
+    height: 400
+  }
+};
+```
+* 차트의 너비와 높이를 설정합니다.
+
+##### options.chart.title
+``` javascript
+var options = {
+  series = {
+    title: 'Chart Title'
+  }
+};
+```
+* 차트의 제목을 설정합니다.
+* 설정된 제목은 차트 상단에 위치하게 됩니다.
+
+##### options.chart.format
+``` javascript
+var options = {
+  series = {
+    format: '1,000' // '0011', '0.000'
+  }
+};
+```
+* 입력 데이터를 포맷팅 합니다.
+* '1,000', '0011', '0.000'등의 세가지 타입을 지원합니다.
+
+
 ### options.series
+* 시리즈 영역을 다양하게 표현할 수 있는 옵션입니다.
+* 시리즈 옵션의 경우 차트 종류에 따라 허용되는 옵션이 다릅니다.<br>
 
 |option|bar|column|line|area|combo|pie|map|
 |---|---|---|---|---|---|---|---|
