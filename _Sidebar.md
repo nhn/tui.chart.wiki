@@ -7,9 +7,9 @@
   * Combo chart
   * Pie chart
   * Map chart
-* APIs
+* API
   * [Options](options)
   * [User event](user-event)
   * [Public methods](public-methods)
-  * [More APIs](https://nhnent.github.io/tui.chart/latest/)
+  * [More API](https://nhnent.github.io/tui.chart/latest/)
 * [Theme](theme)
