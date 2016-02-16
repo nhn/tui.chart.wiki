@@ -44,10 +44,31 @@ var options = {
   }
 };
 ```
-* Bar, Column 차트에만 적용되는 옵션으로 여러 같은 카테고리의 series를 stack으로 쌓아서 보여줍니다.
+* Bar, Column 차트에만 적용되는 옵션으로, 여러 같은 카테고리의 series를 stack으로 쌓아서 보여줍니다.
 * normal 옵션의 경우는 수치값 그대로 적용하여 쌓아주고 percent 옵션의 경우는 수치를 비율로 계산하여 쌓아줍니다.
 
 ##### options.series.diverging
+``` javascript
+var options = {
+  series = {
+    diverging: true
+  }
+};
+```
+* Bar, Column 차트에만 적용되는 옵션으로, 그래프가 대칭으로 배치되는 diverging 차트로 만들어줍니다.
+
+##### options.series.barWidth
+``` javascript
+var options = {
+  series = {
+    barWidth: 20
+  }
+};
+```
+* 렌더되는 bar의 너비를 지정할 수 있습니다.
+* 기본 bar 너비보다 넓을 경우 기본 bar 너비로 표현됩니다.
+
+
 
 ### samples
 데이터와 옵션 설정에 따른 여러 샘플입니다.<br>
