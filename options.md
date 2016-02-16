@@ -2,6 +2,11 @@
 
 ### options.series
 
+|option|bar, column|line, area|combo|pie|map|
+|---|---|---|---|---|---|
+|options.series.showLabel|O|O|O|O|O|
+
+
 ##### options.series.showLabel
 ``` javascript
 var options = {
