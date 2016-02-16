@@ -6,6 +6,10 @@
 |---|---|---|---|---|---|---|---|
 |[options.series.showLabel](#optionsseriesshowlabel)|O|O|O|O|O|O|O|
 |[options.series.hasSelection](#optionsserieshasselction)|O|O|O|O|O|O|O|
+|[options.series.stacked](#optionsseriesstacked)|O|O|X|X|O|X|X|
+|[options.series.diverging](#optionsseriesdiverging)|O|O|X|X|X|X|X|
+|[options.series.barWidth](#optionsseriesbarWidth)|O|O|X|X|O|X|X|
+|[options.series.hasDot](#optionsserieshasdot)|X|X|O|O|O|X|X|
 
 
 ##### options.series.showLabel
@@ -59,5 +63,15 @@ var options = {
   }
 };
 ```
-* 렌더되는 bar의 너비를 지정할 수 있습니다.
+* Bar, Column 차트에만 적용되는 옵션으로, 렌더되는 bar의 너비를 지정할 수 있습니다.
 * 기본 bar 너비보다 넓을 경우 기본 bar 너비로 표현됩니다.
+
+##### options.series.hasDot
+``` javascript
+var options = {
+  series = {
+    hasDot: true
+  }
+};
+```
+* Line, Area 차트에만 적용되는 옵션으로, 값 지점에 dot를 표시합니다.
