@@ -17,5 +17,5 @@
 
 #### 단점
 * ruby문법을 사용하여 약간의 학습비용은 있음
-  * ruby문접 자체가 많이 어렵지는 않고 예전에 학습한 경험이 있음
+  * ruby문법 자체가 많이 어렵지는 않고 예전에 학습한 경험이 있음
   * 오픈된 템플릿 중 [document관련 템플릿](http://idratherbewriting.com/documentation-theme-jekyll/mydoc/home.html)을 기반으로 진행 예정임
