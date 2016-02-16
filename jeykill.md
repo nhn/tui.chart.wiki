@@ -1,6 +1,6 @@
 #### jeykill이란?
 * markdown으로 된 문서를 html로 변환시켜 정적 페이지를 만들어 주는 도구
-* 템플릿을 이용하여 메뉴,헤더, 푸터 등의 화면 구성이 가능함
+* 템플릿을 이용하여 메뉴, 헤더, 푸터 등의 화면 구성이 가능함
 * https://jekyllrb.com/ (한글번역: http://jekyllrb-ko.github.io/)
 
 #### 장점
@@ -24,5 +24,6 @@
   * 오픈된 템플릿 중 [document관련 템플릿](http://idratherbewriting.com/documentation-theme-jekyll/mydoc/home.html)의 구성된 형태 대로 진행할 예정
 
 #### 적용 예시
-* https://sendgrid.com/docs
 * http://idratherbewriting.com/documentation-theme-jekyll/mydoc/home.html
+* https://sendgrid.com/blog/creating-sustainable-documentation-with-jekyll/
+  * https://sendgrid.com/docs
