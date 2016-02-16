@@ -78,7 +78,7 @@ var options = {
 |[title](#optionsxaxistitle)|O|O|O|O|O|X|X|
 |[min](#optionsxaxismin-optionsxaxismax)|O|X|X|X|X|X|X|
 |[max](#optionsxaxismin-optionsxaxismax)|O|X|X|X|X|X|X|
-|[labelInterval](#optionsxaxislabelInterval)|X|O|O|O|O|X|X|
+|[labelInterval](#optionsxaxislabelinterval)|X|O|O|O|O|X|X|
 
 ##### options.xAxis.title
 ``` javascript
