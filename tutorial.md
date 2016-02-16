@@ -1,6 +1,6 @@
 # Tutorial
 
-* Chart
+* Tutorial
   * [Bar, Column chart](bar,column-chart-tutorial)
   * [Line, Area chart](line,area-chart-tutorial)
   * [Combo chart](combo-chart-tutorial)
