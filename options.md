@@ -10,7 +10,7 @@
 |[options.series.diverging](#optionsseriesdiverging)|O|O|X|X|X|X|X|
 |[options.series.barWidth](#optionsseriesbarWidth)|O|O|X|X|O|X|X|
 |[options.series.hasDot](#optionsserieshasdot)|X|X|O|O|O|X|X|
-
+|[options.series.spline](#optionsseriesspline)|X|X|O|O|O|X|X|
 
 ##### options.series.showLabel
 ``` javascript
@@ -75,3 +75,13 @@ var options = {
 };
 ```
 * Line, Area 차트에만 적용되는 옵션으로, 값 지점에 dot를 표시합니다.
+
+##### options.series.hasDot
+``` javascript
+var options = {
+  series = {
+    spline: true
+  }
+};
+```
+* Line, Area 차트에만 적용되는 옵션으로, 라인의 꺽이는 지점을 곡선으로 처리합니다.
