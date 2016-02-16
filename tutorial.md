@@ -10,4 +10,5 @@
   * [Options](options)
   * [User event](user-event)
   * [Public methods](public-methods)
+  * [More API](https://nhnent.github.io/tui.chart/latest/)
 * [Theme](theme)
