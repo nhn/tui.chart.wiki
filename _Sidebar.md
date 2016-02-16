@@ -10,5 +10,5 @@
 * API
   * [Options](options)
   * [User event](user-event)
-  * [Public method](api)
+  * [Public methods](public-methods)
 * [Theme](theme)
