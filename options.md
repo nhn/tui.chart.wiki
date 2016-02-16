@@ -43,8 +43,8 @@ var options = {
 |option|bar|column|line|area|combo|pie|map|
 |---|---|---|---|---|---|---|---|
 |[title](#optionsyaxistitle)|O|O|O|O|O|X|X|
-|[min](#optionsyaxismin)|X|O|O|O|O|X|X|
-|[max](#optionsyaxismax)|X|O|O|O|O|X|X|
+|[min](#optionsyaxismin-optionsyaxismax)|X|O|O|O|O|X|X|
+|[max](#optionsyaxismin-optionsyaxismax)|X|O|O|O|O|X|X|
 
 ##### options.yAxis.title
 ``` javascript
@@ -76,8 +76,8 @@ var options = {
 |option|bar|column|line|area|combo|pie|map|
 |---|---|---|---|---|---|---|---|
 |[title](#optionsxaxistitle)|O|O|O|O|O|X|X|
-|[min](#optionsxaxismin)|O|X|X|X|X|X|X|
-|[max](#optionsxaxismax)|O|X|X|X|X|X|X|
+|[min](#optionsxaxismin-optionsxaxismax)|O|X|X|X|X|X|X|
+|[max](#optionsxaxismin-optionsxaxismax)|O|X|X|X|X|X|X|
 |[labelInterval](#optionsaxislabelInterval)|X|O|O|O|O|X|X|
 
 ##### options.xAxis.title
