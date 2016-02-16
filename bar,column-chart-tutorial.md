@@ -36,6 +36,10 @@ var data = {
 series 옵션은 차트의 그래프 영역에 변화를 줄 수 있는 옵션입니다.<br>
 기본 옵션은 [options.series](https://github.nhnent.com/fe/tui.chart/wiki/options#optionsseries)를 참고하시기 바랍니다.
 
+##### [options.series.showLabel](https://github.nhnent.com/fe/tui.chart/wiki/options#optionsseriesshowlabel)
+
+##### [options.series.hasSelection](https://github.nhnent.com/fe/tui.chart/wiki/options#optionsserieshasselection)
+
 ##### options.series.stacked
 ``` javascript
 var options = {
