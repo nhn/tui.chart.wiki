@@ -1,6 +1,6 @@
 #### [Getting start](getting-start)
 
-#### Tutorial
+#### [Tutorial](tutorial)
 * Chart
   * [Bar, Column chart](bar,column-chart-tutorial)
   * Line, Area chart
