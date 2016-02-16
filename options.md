@@ -4,13 +4,13 @@
 
 |option|bar|column|line|area|combo|pie|map|
 |---|---|---|---|---|---|---|---|
-|[options.series.showLabel](#optionsseriesshowlabel)|O|O|O|O|O|O|O|
-|[options.series.hasSelection](#optionsserieshasselction)|O|O|O|O|O|O|X|
-|[options.series.stacked](#optionsseriesstacked)|O|O|X|X|O|X|X|
-|[options.series.diverging](#optionsseriesdiverging)|O|O|X|X|X|X|X|
-|[options.series.barWidth](#optionsseriesbarWidth)|O|O|X|X|O|X|X|
-|[options.series.hasDot](#optionsserieshasdot)|X|X|O|O|O|X|X|
-|[options.series.spline](#optionsseriesspline)|X|X|O|O|O|X|X|
+|[showLabel](#optionsseriesshowlabel)|O|O|O|O|O|O|O|
+|[hasSelection](#optionsserieshasselction)|O|O|O|O|O|O|X|
+|[stacked](#optionsseriesstacked)|O|O|X|X|O|X|X|
+|[diverging](#optionsseriesdiverging)|O|O|X|X|X|X|X|
+|[barWidth](#optionsseriesbarWidth)|O|O|X|X|O|X|X|
+|[hasDot](#optionsserieshasdot)|X|X|O|O|O|X|X|
+|[spline](#optionsseriesspline)|X|X|O|O|O|X|X|
 
 ##### options.series.showLabel
 ``` javascript
