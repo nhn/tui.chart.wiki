@@ -36,7 +36,7 @@ var data = {
 
 ***
 
-### Chart의 label보여주기
+### Chart의 label 보여주기
 기본적으로 차트를 생성하면, 차트의 값은 tooltip에만 표현됩니다.<br>
 값을 series위에 label로 표현해주고 싶다면, series.showLabel옵션을 이용하면 됩니다.<br>
 다음은 사용 예제입니다.
