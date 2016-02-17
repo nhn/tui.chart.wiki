@@ -56,7 +56,7 @@ tui.chart.barChart(container, data, options);
 
 ### Stacked Chart 생성하기
 Stacked Chart는 'normal'과 'percent' 두가지 타입이 있습니다.<br>
-'normal'은 입력 값 그대로를 쌓아서 보여주는 형태이고 'percent'는 값의 비율을 구해 %로 표현해 주는 형태입니다.<br>
+'normal'은 입력 값 그대로를 쌓아서 보여주는 형태이고 'percent'는 값의 비율을 구해 %로<br>표현해 주는 형태입니다.<br>
 series.stacked 옵션을 지정하여 사용할 수 있습니다. 다음은 사용 예제입니다.
 
 #### Normal Stacked Bar Chart
@@ -91,8 +91,8 @@ tui.chart.columnChart(container, data, options);
 ***
 
 ### Diverging Bar(Column) Chart 생성하기
-series.diverging 옵션을 이용하면 인구분포도와 같이 값이 양방향으로 표현되는 diverging 차트를 생성할 수 있습니다.<br>
-stacked 옵션과 함께 사용하면 Stacked Diverging Chart를 표현할 수 도 있습니다. 다음은 사용 예제입니다.
+series.diverging 옵션을 이용하면 인구분포도와 같이 값이 양방향으로 표현되는 diverging 차트를<br>생성할 수 있습니다.<br>
+stacked 옵션과 함께 사용하면 Stacked Diverging Chart를 표현할 수 도 있습니다.<br>다음은 사용 예제입니다.
 
 #### Diverging Bar Chart
 diverging 옵션만 있는 경우에는 series에서 앞선 두개의 data 그룹을 추출하여 양방향으로 표현합니다.<br>
