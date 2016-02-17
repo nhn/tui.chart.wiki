@@ -91,7 +91,7 @@ tui.chart.lineChart(container, data, options);
 ### Stacked Area Chart와 Group tooltip 생성하기
 'normal'은 입력 값 그대로를 쌓아서 보여주는 형태이고 'percent'는 값의 비율을 구해 %로<br>표현해 주는 형태입니다.<br>
 series.stacked 옵션을 지정하여 사용할 수 있습니다.<br>
-또한 tooltip.grouped 옵션을 사용하면 툴팁이 그룹지어 보이게 됩니다.<br>
+또한 tooltip.grouped 옵션을 사용하면 툴팁이 xAxis의 tick 라인 기준으로 그룹지어 보이게 됩니다.<br>
 다음은 사용 예제입니다.
 
 ```javascript
