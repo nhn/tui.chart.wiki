@@ -53,6 +53,7 @@ tui.chart.columnChart(container, data);
 다음은 사용 예제입니다.
 
 ```javascript
+//...
 var options = {
       //...
     series: {
