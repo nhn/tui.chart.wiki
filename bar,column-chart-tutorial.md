@@ -51,7 +51,8 @@ var options = {
 tui.chart.barChart(container, data, options);
 ```
 ![Chart label](https://cloud.githubusercontent.com/assets/2888775/12045566/9480963e-aee9-11e5-9fa8-8ae565bd43a8.png)
-[Chart Label Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-02-negative-bar-chart.html)
+
+* _[Chart Label Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-02-negative-bar-chart.html)_
 
 ***
 
@@ -71,8 +72,9 @@ var options = {
 };
 tui.chart.barChart(container, data, options);
 ```
-![Normal Stacked Bar Chart](https://cloud.githubusercontent.com/assets/2888775/12045565/947979bc-aee9-11e5-842e-123190fcb621.png)<br>
-[Normal Stacked Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-03-normal-stacked-bar-chart.html)
+![Normal Stacked Bar Chart](https://cloud.githubusercontent.com/assets/2888775/12045565/947979bc-aee9-11e5-842e-123190fcb621.png)
+
+* _[Normal Stacked Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-03-normal-stacked-bar-chart.html)_
 
 
 #### Percent Stacked Column Chart
@@ -86,8 +88,9 @@ var options = {
 };
 tui.chart.columnChart(container, data, options);
 ```
-![Percent Stacked Bar Chart](https://cloud.githubusercontent.com/assets/2888775/12045573/ac8fd51e-aee9-11e5-8e73-23cf05929034.png)<br>
-[Percent Stacked Column Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-03-percent-stacked-column-chart.html)
+![Percent Stacked Bar Chart](https://cloud.githubusercontent.com/assets/2888775/12045573/ac8fd51e-aee9-11e5-8e73-23cf05929034.png)
+
+* _[Percent Stacked Column Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-03-percent-stacked-column-chart.html)_
 
 ***
 
@@ -127,8 +130,9 @@ var options = {
 };
 tui.chart.barChart(container, data, options);
 ```
-![Diverging Bar Chart](https://cloud.githubusercontent.com/assets/2888775/12807006/ab5edd8a-cb4e-11e5-88a4-ca9368c147af.png)<br>
-[Diverging Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-04-diverging-bar-chart.html)
+![Diverging Bar Chart](https://cloud.githubusercontent.com/assets/2888775/12807006/ab5edd8a-cb4e-11e5-88a4-ca9368c147af.png)
+
+* _[Diverging Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-04-diverging-bar-chart.html)_
 
 
 #### Stacked Diverging Column Chart
@@ -171,6 +175,6 @@ var options = {
 };
 tui.chart.columnChart(container, data, options);
 ```
-![Diverging Stacked Column Chart](https://cloud.githubusercontent.com/assets/2888775/13099310/51caaada-d574-11e5-84a1-89464b76d141.png)<br>
-[Diverging Stacked Column Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-04-stacked-diverging-column-chart.html)
+![Diverging Stacked Column Chart](https://cloud.githubusercontent.com/assets/2888775/13099310/51caaada-d574-11e5-84a1-89464b76d141.png)
 
+* _[Diverging Stacked Column Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-04-stacked-diverging-column-chart.html)_
