@@ -8,7 +8,7 @@
 ***
 
 ### Data type
-Bar, Column Chart는 Basic Data Type을 사용합니다.
+Bar, Column Chart는 기본 Data Type을 사용합니다.
 
 ```javascript
 var data = {
