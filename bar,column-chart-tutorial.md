@@ -2,7 +2,7 @@
 * Bar Chart
   * Bar Chart는 사용자의 입력값을 가로형의 Bar로 표현해주는 Chart입니다.
 * Column Chart
-  * Column Chart도 Bar로 표현합니다. 다만 Bar Chart와는 달리 세로형의 Bar로 표현합니다.
+  * Column Chart도 Bar로 표현합니다. 다만 Bar Chart와는 달리 세로형의 Bar로<br>표현합니다.
 * Chart의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
 
 ***
