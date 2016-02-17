@@ -53,6 +53,7 @@ dot를 표현하고 싶다면, series.hasDot 옵션을 사용하면 됩니다.<b
 다음은 사용 예제입니다.
 
 ```javascript
+//...
 var options = {
       //...
     series: {
@@ -67,11 +68,12 @@ tui.chart.lineChart(container, data, options);
 
 ***
 
-### Spline Chart 생성
+### Spline Chart 생성하기
 spline chart를 생성하고 싶다면 series.spline 옵션을 이용하시기 바랍니다.
 다음은 사용 예제입니다.
 
 ```javascript
+//...
 var options = {
       //...
     series: {
@@ -86,21 +88,27 @@ tui.chart.lineChart(container, data, options);
 
 ***
 
-### 그룹툴팁 사용하기
-그룹툴팁을 사용하려면 
+### Stacked Area Chart와 Group tooltip 생성하기
+'normal'은 입력 값 그대로를 쌓아서 보여주는 형태이고 'percent'는 값의 비율을 구해 %로<br>표현해 주는 형태입니다.<br>
+series.stacked 옵션을 지정하여 사용할 수 있습니다.<br>
+또한 tooltip.grouped 옵션을 사용하면 툴팁이 그룹지어 보이게 됩니다.<br>
 다음은 사용 예제입니다.
 
 ```javascript
+//...
 var options = {
       //...
     series: {
-        spline: true
+        stacked: 'normal'
+    },
+    tooltip: {
+        grouped: true
     }
 };
-tui.chart.lineChart(container, data, options);
+tui.chart.areaChart(container, data, options);
 ```
-![Spline Line Chart](https://cloud.githubusercontent.com/assets/2888775/12045581/bf45f788-aee9-11e5-8fe4-5a7d264d941b.png)
+![Stacked Area Chart & Group Tooltip](https://cloud.githubusercontent.com/assets/2888775/12045583/bf466e48-aee9-11e5-9c76-00c3a2a6d687.png)
 
-* _[Spline Line Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample03-02-spline-line-chart.html)_
+* _[Stacked Area Chart & Group Tooltip Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample06-01-area-chart.html)_
 
 ***
