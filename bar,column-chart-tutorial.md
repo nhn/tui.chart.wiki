@@ -87,7 +87,7 @@ tui.chart.columnChart(container, data, options);
 series.diverging 옵션을 이용하면 인구분포도와 같이 값이 양방향으로 표현되는 diverging 차트를 생성할 수 있습니다.<br>
 stacked 옵션과 함께 사용하면 Stacked Diverging Chart를 표현할 수 도 있습니다. 다음은 사용 예제입니다.
 
-##### Diverging Bar Chart
+#### Diverging Bar Chart
 diverging 옵션만 있는 경우에는 series에서 앞선 두개의 data 그룹을 추출하여 양방향으로 표현합니다.
 ```javascript
 //...
@@ -116,7 +116,7 @@ tui.chart.barChart(container, data, options);
 [Diverging Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-04-diverging-bar-chart.html)
 
 
-##### Stacked Diverging Column Chart
+#### Stacked Diverging Column Chart
 diverging 옵션과 stacked옵션을 같이 사용하면 data의 stack값을 기준으로 그룹지어 양방향으로 표현합니다.<br>
 stack이 3개 이상일 경우에는 앞선 두개의 stack 그룹만 표현합니다.
 
