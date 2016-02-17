@@ -36,6 +36,15 @@ var data = {
 
 ***
 
+### 기본 차트 생성
+```javascript
+// bar chart
+tui.chart.barChart(container, data, options);
+
+// column chart
+tui.chart.columnChart(container, data, options);
+```
+
 ### Chart의 label 보여주기
 기본적으로 차트를 생성하면, 차트의 값은 tooltip에만 표현됩니다.<br>
 값을 series위에 label로 표현해주고 싶다면, series.showLabel옵션을 이용하면 됩니다.<br>
