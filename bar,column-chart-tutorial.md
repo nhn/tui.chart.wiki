@@ -5,6 +5,8 @@
   * Column Chart도 Bar로 표현합니다. 다만 Bar Chart와는 달리 세로형의 Bar로 표현합니다.
 * Chart의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
 
+***
+
 ### Data type
 Bar, Column Chart는 Basic Data Type을 사용합니다.
 
@@ -32,6 +34,8 @@ var data = {
 };
 ```
 
+***
+
 ### Chart의 label보여주기
 기본적으로 차트를 생성하면, 차트의 값은 tooltip에만 표현됩니다.<br>
 값을 series위에 label로 표현해주고 싶다면, series.showLabel옵션을 이용하면 됩니다.<br>
@@ -47,6 +51,8 @@ var options = {
 tui.chart.barChart(container, data, options);
 ```
 ![Chart label](https://cloud.githubusercontent.com/assets/2888775/12045566/9480963e-aee9-11e5-9fa8-8ae565bd43a8.png)
+
+***
 
 ### Stacked Chart 생성하기
 Stacked Chart는 'normal'과 'percent' 두가지 타입이 있습니다.<br>
@@ -82,6 +88,7 @@ tui.chart.columnChart(container, data, options);
 ![Percent Stacked Bar Chart](https://cloud.githubusercontent.com/assets/2888775/12045573/ac8fd51e-aee9-11e5-8e73-23cf05929034.png)<br>
 [Percent Stacked Column Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-03-percent-stacked-column-chart.html)
 
+***
 
 ### Diverging Bar(Column) Chart 생성하기
 series.diverging 옵션을 이용하면 인구분포도와 같이 값이 양방향으로 표현되는 diverging 차트를 생성할 수 있습니다.<br>
