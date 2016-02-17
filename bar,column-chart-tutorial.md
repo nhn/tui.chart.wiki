@@ -51,6 +51,7 @@ var options = {
 tui.chart.barChart(container, data, options);
 ```
 ![Chart label](https://cloud.githubusercontent.com/assets/2888775/12045566/9480963e-aee9-11e5-9fa8-8ae565bd43a8.png)
+[Chart Label Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-02-negative-bar-chart.html)
 
 ***
 
