@@ -7,6 +7,8 @@
   * [Combo chart](combo-chart-tutorial)
   * [Pie chart](pie-chart-tutorial)
   * [Map chart](map-chart-tutorial)
+  * [Tooltip](tooltip-tutorial)
+  * [Legend](legend-tutorial)
 * API
   * [Options](options)
   * [User event](user-event)
