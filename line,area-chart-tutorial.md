@@ -67,3 +67,40 @@ tui.chart.lineChart(container, data, options);
 
 ***
 
+### Spline Chart 생성
+spline chart를 생성하고 싶다면 series.spline 옵션을 이용하시기 바랍니다.
+다음은 사용 예제입니다.
+
+```javascript
+var options = {
+      //...
+    series: {
+        spline: true
+    }
+};
+tui.chart.lineChart(container, data, options);
+```
+![Spline Line Chart](https://cloud.githubusercontent.com/assets/2888775/12045581/bf45f788-aee9-11e5-8fe4-5a7d264d941b.png)
+
+* _[Spline Line Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample03-02-spline-line-chart.html)_
+
+***
+
+### 그룹툴팁 사용하기
+그룹툴팁을 사용하려면 
+다음은 사용 예제입니다.
+
+```javascript
+var options = {
+      //...
+    series: {
+        spline: true
+    }
+};
+tui.chart.lineChart(container, data, options);
+```
+![Spline Line Chart](https://cloud.githubusercontent.com/assets/2888775/12045581/bf45f788-aee9-11e5-8fe4-5a7d264d941b.png)
+
+* _[Spline Line Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample03-02-spline-line-chart.html)_
+
+***
