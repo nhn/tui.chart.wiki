@@ -39,10 +39,10 @@ var data = {
 ### 기본 차트 생성
 ```javascript
 // bar chart
-tui.chart.barChart(container, data, options);
+tui.chart.barChart(container, data);
 
 // column chart
-tui.chart.columnChart(container, data, options);
+tui.chart.columnChart(container, data);
 ```
 
 ### Chart의 label 보여주기
