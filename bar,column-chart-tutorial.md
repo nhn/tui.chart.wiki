@@ -36,7 +36,7 @@ var data = {
 
 ***
 
-### 기본 차트 생성
+### 기본 Chart 생성
 ```javascript
 // bar chart
 tui.chart.barChart(container, data);
@@ -44,6 +44,8 @@ tui.chart.barChart(container, data);
 // column chart
 tui.chart.columnChart(container, data);
 ```
+
+***
 
 ### Chart의 label 보여주기
 기본적으로 차트를 생성하면, 차트의 값은 tooltip에만 표현됩니다.<br>
