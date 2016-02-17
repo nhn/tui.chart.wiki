@@ -91,7 +91,7 @@ tui.chart.columnChart(container, data, options);
 
 ***
 
-### Diverging Bar(Column) Chart 생성하기
+### Diverging Chart 생성하기
 series.diverging 옵션을 이용하면 인구분포도와 같이 값이 양방향으로 표현되는 diverging 차트를<br>생성할 수 있습니다.<br>
 stacked 옵션과 함께 사용하면 Stacked Diverging Chart를 표현할 수 도 있습니다.<br>다음은 사용 예제입니다.
 
