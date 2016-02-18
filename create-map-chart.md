@@ -27,15 +27,18 @@ Map차트는 다른 차트와는 달리 map 정보를 추가로 include해야 �
 ***
 
 ### Data type
-Map차트의 data type은 Map정보에 영향을 받습니다.<br>
-Map차트 data는 다른 차트와는 달리 code 정보를 입력받고 있습니다. 이는 Map정보 중 같은 code를 갖고 있는 Map과 매칭 시키기 위함입니다.<br>
-label을 표시하게 될 경우에는 Map정보의 name정보를 label로 표시하게 되는데, 이를 변경하려면 name속성에 값을 주면 됩니다.<br>
-(world map에 대한 code 정보와 기본 name 정보는 "[Code table of world map](https://github.com/nhnent/tui.chart/wiki/map:world)"을 참고하시기 바랍니다.)<br>
-labelCoordinate는 label이 어디에 표시되는지에 대한 정보입니다.<br>
-0에 가까울 수록 좌측 상단에 표시되고 1에 가까울 수록 우측 하단에 표시됩니다.<br>
-기본 값는 0.5로 설정되어 중앙 지점에 표시됩니다. 음수값이나 1을 넘어가는 값을 입력하면 영역 바깥쪽에 표시됩니다.
+Map 차트의 data type은 Map정보에 영향을 받아 다른 차트와는 다른 형태를 갖게 됩니다.<br>
+다음은 Map 차트 data의 각 속성에 대한 설명입니다.
 
-##### 예제
+* code: Map정보의 code와 매칭 시키기 위해 필요합니다
+* name: Map정보의 name정보를 label로 표시하게 되는데, 이른 변경하려면 해당 속성을 추가해야 합니다.
+* labelCoordinate: label이 그려진 지도의 어느 부분에 표시하는지 지정하는 속성입니다.
+  * 0에 가까울 수록 좌측 상단에 표시되고 1에 가까울 수록 우측 하단에 표시됩니다.<br>
+  * 기본 값는 0.5로 설정되어 중앙 지점에 표시됩니다.<br>
+  * 음수값이나 1을 넘어가는 값을 입력하면 영역 바깥쪽에 표시됩니다.<br>
+  * 이 속성 역시 Map정보에서 정의하고 있고, 변경을 원할때 추가하면 됩니다.
+
+
 
 ```javascript
 var data = {
@@ -57,6 +60,8 @@ var data = {
     ]
 };
 ```
+
+***
 
 ### 기본 차트 생성하기
 
@@ -96,17 +101,17 @@ tui.chart.mapChart(container, data, options);
 
 ```javascript
 var mapData = [
-   {
-     code: 'MAP_CODE',
-     name: 'map name',
-     path: 'M835.13,346.53L837.55,350.71...', // svg path
-     labelCoordinate: {
-       x: 0.6,
-       y: 0.7
-     }
-   },
-   //...
- ];
+    {
+        code: 'MAP_CODE',
+        name: 'map name',
+        path: 'M835.13,346.53L837.55,350.71...', // svg path
+        labelCoordinate: {
+            x: 0.6,
+            y: 0.7
+        }
+    },
+    //...
+];
 tui.chart.registerMap('customMap', mapData);
 ```
 
@@ -116,16 +121,17 @@ tui.chart.registerMap('customMap', mapData);
 
 ```javascript
 var data = {
-  series: [
-    {
-      code: 'MAP_CODE',
-      data: 100
-    },
-    //...           
+    series: [
+        {
+            code: 'MAP_CODE',
+            data: 100
+        },
+        //...
+   ]
 };
 var options = {
-  //...
-  map: 'customMap'
+    //...
+    map: 'customMap'
 }
 tui.chart.mapChart(container, data, options);
 ```
