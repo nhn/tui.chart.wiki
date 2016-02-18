@@ -1,4 +1,4 @@
-## Bar, Column chart tutorial
+## Bar, Column Chart Tutorial
 * Bar Chart
   * Bar Chart는 사용자의 입력값을 가로형의 Bar로 표현해주는 Chart입니다.
 * Column Chart
@@ -36,7 +36,7 @@ var data = {
 
 ***
 
-### 기본 Chart 생성
+### 기본 Chart 생성하기
 ```javascript
 // bar chart
 tui.chart.barChart(container, data);
@@ -112,7 +112,7 @@ stacked 옵션과 함께 사용하면 Stacked Diverging Chart를 표현할 수 �
 
 #### Diverging Bar Chart
 diverging 옵션만 있는 경우에는 series에서 앞선 두개의 data 그룹을 추출하여 양방향으로<br>표현합니다.<br>
-또한 yAxis옵션을 두개를 설정하여 배열로 넣게되면 yAxis를 양쪽으로 배치시킬 수 있습니다.
+또한 yAxis옵션 두개를 설정하여 배열로 넣게되면 yAxis를 양쪽으로 배치시킬 수 있습니다.
 
 ```javascript
 //...
@@ -132,9 +132,9 @@ var data = {
 var options = {
       //...
     yAxis: [{
-        "title": "Month"
+        title: 'Month'
     }, {
-        "title": "Month"
+        title: 'Month'
     }],
     series: {
         diverging: true
