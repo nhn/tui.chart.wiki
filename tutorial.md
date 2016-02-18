@@ -1,16 +1,16 @@
 # Tutorial
 
 * Create Charts
-  * [Bar, Column chart](bar,column-chart-tutorial)
-  * [Line, Area chart](line,area-chart-tutorial)
-  * [Combo chart](combo-chart-tutorial)
-  * [Pie chart](pie-chart-tutorial)
-  * [Map chart](map-chart-tutorial)
-  * [Tooltip](tooltip-tutorial)
-  * [Legend](legend-tutorial)
-* API
-  * [Options](options)
-  * [User event](user-event)
-  * [Methods](methods)
-  * [More API](https://nhnent.github.io/tui.chart/latest/)
+  * [Bar, Column chart](create-bar,column-chart)
+  * [Line, Area chart](create-line,area-chart)
+  * [Combo chart](create-combo-chart)
+  * [Pie chart](create-pie-chart)
+  * [Map chart](create-map-chart)
+* Feature
+  * [Chart](feature-chart)
+  * [Series](feature-series)
+  * [Axis](feture-axis)
+  * [Tooltip](feature-tooltip)
+  * [Legend](feature-legend)
+* [Options](options)
 * [Theme](theme)

@@ -50,6 +50,7 @@ Stacked Chart는 'normal'과 'percent' 두가지 타입이 있습니다.<br>
 series.stacked 옵션을 지정하여 사용할 수 있습니다. 다음은 사용 예제입니다.
 
 #### Normal Stacked Bar Chart
+
 ```javascript
 //...
 var options = {
@@ -60,12 +61,14 @@ var options = {
 };
 tui.chart.barChart(container, data, options);
 ```
+
 ![Normal Stacked Bar Chart](https://cloud.githubusercontent.com/assets/2888775/12045565/947979bc-aee9-11e5-842e-123190fcb621.png)
 
 * _[Normal Stacked Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-03-normal-stacked-bar-chart.html)_
 
 
 #### Percent Stacked Column Chart
+
 ```javascript
 //...
 var options = {
@@ -76,6 +79,7 @@ var options = {
 };
 tui.chart.columnChart(container, data, options);
 ```
+
 ![Percent Stacked Bar Chart](https://cloud.githubusercontent.com/assets/2888775/12045573/ac8fd51e-aee9-11e5-8e73-23cf05929034.png)
 
 * _[Percent Stacked Column Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-03-percent-stacked-column-chart.html)_

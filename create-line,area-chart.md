@@ -47,27 +47,6 @@ tui.chart.areaChart(container, data);
 
 ***
 
-### Dot 표현하기
-기본 Chart에서는 dot없이 선(line)으로만 표현합니다.<br>
-dot를 표현하고 싶다면, series.hasDot 옵션을 사용하면 됩니다.<br>
-다음은 사용 예제입니다.
-
-```javascript
-//...
-var options = {
-      //...
-    series: {
-        hasDot: true
-    }
-};
-tui.chart.lineChart(container, data, options);
-```
-![Line Chart](https://cloud.githubusercontent.com/assets/2888775/12045582/bf4638e2-aee9-11e5-9e62-d5e66b842165.png)
-
-* _[Line Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample03-01-line-chart.html)_
-
-***
-
 ### Spline Chart 생성하기
 spline chart를 생성하고 싶다면 series.spline 옵션을 이용하시기 바랍니다.
 다음은 사용 예제입니다.
