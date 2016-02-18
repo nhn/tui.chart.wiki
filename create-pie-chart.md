@@ -1,4 +1,4 @@
-## Pie 차트 Tutorial
+## Pie 차트 생성하기
 * Pie 차트는...
 * 차트의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
 

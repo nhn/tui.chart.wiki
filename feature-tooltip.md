@@ -1,3 +1,8 @@
+## Tooltip Feature
+* Tooltip과 관련된 Feature들을 소개합니다.
+
+***
+
 ### Tooltip 기본 위치 설정하기
 ```tooltip.align```옵션을 사용하면 툴팁의 기본 위치를 설정할 수 있습니다.<br>
 기본(default) align의 경우 Bar차트는'center bottom'으로 설정되며, 나머지 차트는 'center top'으로 설정됩니다.

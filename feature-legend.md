@@ -1,4 +1,9 @@
 
+## Legend Feature
+* Legend 영역과 관련된 Feature들을 소개합니다.
+
+***
+
 ### Legend 위치 변경하기
 ```legend.align```옵션을 사용하면 Legend 위치를 변경할 수 있습니다.<br>
 설정가능한 위치값은 'top', 'bottom', 'left', 'right' 등이 있습니다.<br>

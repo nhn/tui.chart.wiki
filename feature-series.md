@@ -1,4 +1,9 @@
 
+## Series Feature
+* Series 영역과 관련된 Feature들을 소개합니다.
+
+***
+
 ### Sereis 영역에 label 보여주기
 기본적으로 차트를 생성하면, 차트의 값은 tooltip에만 표현됩니다.<br>
 값을 series위에 label로 표현해주고 싶다면, ```series.showLabel```옵션을 이용하면 됩니다.<br>

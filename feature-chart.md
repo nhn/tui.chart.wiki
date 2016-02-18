@@ -1,3 +1,8 @@
+## Chart Feature
+* 차트의 기본적인 Fetature들을 소개합니다.
+
+***
+
 ### 차트 너비 높이 설정하기
 ```chart.width```, ```chart.height``` 옵션을 사용하여 차트의 너비와 높이를 설정합니다.
 
