@@ -4,7 +4,7 @@
 
 ***
 
-### Data Type
+### Data type
 Combo 차트의 data type은 기본 data type보다 조금더 복잡합니다.<br>
 categories는 기본 data type과 동일하지만 series는 data 그룹을 차트타입 별로 입력하게 되어있습니다.
 
