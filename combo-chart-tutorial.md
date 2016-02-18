@@ -42,7 +42,7 @@ var data = {
 
 ***
 
-### 기본 Combo chart 생성하기
+### 기본 Chart 생성하기
 ```javascript
 var data = {
     //...
