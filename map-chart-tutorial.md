@@ -59,6 +59,7 @@ var data = {
 
 ### 기본 차트 생성하기
 ```javascript
+//...
 var data = {
     series: [
         {
@@ -70,5 +71,16 @@ var data = {
     ]
 };
 var options = {
-
+    //...
+    map: 'world'
 };
+tui.chart.mapChart(container, data, options);
+```
+
+![Map Chart](https://cloud.githubusercontent.com/assets/2888775/12806980/6abdd4b6-cb4e-11e5-8214-bf77df4069d4.png)
+
+* _[Map Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-01-map-chart.html)_
+
+***
+
+### Custom map 차트 등록 및 사용하기
