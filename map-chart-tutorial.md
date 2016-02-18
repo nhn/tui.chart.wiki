@@ -83,6 +83,9 @@ tui.chart.mapChart(container, data, options);
 
 ***
 
+### 확대/축소 시 특정 배율에서만 label 보이게 하기
+
+
 ### Custom map 등록 및 사용하기
 * 기본으로 제공하는 map 외에 사용자가 원하는 map정보를 등록하여 사용할 수 있습니다.
 
