@@ -83,4 +83,40 @@ tui.chart.mapChart(container, data, options);
 
 ***
 
-### Custom map 차트 등록 및 사용하기
+### Custom map 등록 및 사용하기
+* 기본으로 제공하는 map 외에 사용자가 원하는 map정보를 등록하여 사용할 수 있습니다.
+
+#### Custom map 등록하기
+code
+```javascript
+var mapData = [
+   {
+     code: 'MAP_CODE',
+     name: 'map name',
+     path: 'M835.13,346.53L837.55,350.71...', // svg path
+     labelCoordinate: {
+       x: 0.6,
+       y: 0.7
+     }
+   },
+   //...
+ ];
+tui.chart.registerMap('customMap', mapData);
+```
+
+### Custom map 사용하기
+```javascript
+var data = {
+  series: [
+    {
+      code: 'MAP_CODE',
+      data: 100
+    },
+    //...           
+};
+var options = {
+  //...
+  map: 'customMap'
+}
+tui.chart.mapChart(container, data, options);
+```
