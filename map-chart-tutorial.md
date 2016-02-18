@@ -104,7 +104,7 @@ var mapData = [
 tui.chart.registerMap('customMap', mapData);
 ```
 
-### Custom map 사용하기
+#### Custom map 사용하기
 ```javascript
 var data = {
   series: [
