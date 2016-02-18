@@ -11,7 +11,7 @@
 * Feature
   * [Chart](feature-chart)
   * [Series](feature-series)
-  * [Axis](feture-axis)
+  * [Axis](feature-axis)
   * [Tooltip](feature-tooltip)
   * [Legend](feature-legend)
 * [Options](options)

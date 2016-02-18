@@ -63,11 +63,10 @@ tui.chart.lineChart(container, data, options);
 
 ***
 
-
 ### Series 선택 상태
 Series선택 시 선택 상태를 보여주려면 ```series.hasSelection``` 옵션을 사용하면됩니다.<br>
 
-##### 사용 예제
+##### 예제
 
 ```javascript
 //...
@@ -81,11 +80,13 @@ tui.chart.pieChart(container, data, options);
 
 ```
 
+***
+
 ### Series 선택 또는 선택 해제 시 해당 Series정보 얻어오기
 선택된 series에 대한 정보를 얻으려면 ```selectSeries``` 이벤트 핸들러를 등록하면되고,
 선택 해제된 정보를 얻으려면 ```unselectSereis``` 이벤트 핸들러 등록하면 됩니다.<br>
 
-##### 사용 예제
+##### 예제
 
 ```javascript
 var chart = tui.chart.barChart(data);
@@ -99,5 +100,22 @@ chart.on('unselectSeries', function(info) {
 });
 ```
 
-### Map차트의 확대/축소 시 특정 배율 이상에서만 label 보이게 하기
+***
 
+### Map차트의 확대/축소 시 특정 배율 이상에서만 label 보이게 하기
+```zoom```사용자 이벤트와 ```.showSeriesLabel```, ```.hideSeriesLabel``` API method를 이용하여<br>
+ 특정 배율 이상에서만 label이 보이게 설정할 수 있습니다.
+
+##### 예제
+
+```javascript
+var chart = tui.chart.mapChart(container, data, options);
+
+chart.on('zoom', function(magnification) {
+    if (manification > 2) { //배율이 2 이상이면
+        chart.showSeriesLabel(); // label 보이기
+    } else {
+        chart.hideSeriesLabel(); // label 감추기
+    }
+});
+```

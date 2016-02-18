@@ -1,6 +1,6 @@
-## Map Chart Tutorial
-* Map Chart는...
-* Chart의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
+## Map 차트 생성하기
+* Map 차트의 생성 방법과 map의 등록 및 사용 방법에 대해 설명합니다.
+* 차트의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
 
 ***
 
@@ -35,6 +35,7 @@ labelCoordinate는 label이 어디에 표시되는지에 대한 정보입니다.
 0에 가까울 수록 좌측 상단에 표시되고 1에 가까울 수록 우측 하단에 표시됩니다.<br>
 기본 값는 0.5로 설정되어 중앙 지점에 표시됩니다. 음수값이나 1을 넘어가는 값을 입력하면 영역 바깥쪽에 표시됩니다.
 
+##### 예제
 
 ```javascript
 var data = {
@@ -58,6 +59,9 @@ var data = {
 ```
 
 ### 기본 차트 생성하기
+
+##### 예제
+
 ```javascript
 //...
 var data = {
@@ -83,14 +87,13 @@ tui.chart.mapChart(container, data, options);
 
 ***
 
-### 확대/축소 시 특정 배율에서만 label 보이게 하기
-
-
 ### Custom map 등록 및 사용하기
 * 기본으로 제공하는 map 외에 사용자가 원하는 map정보를 등록하여 사용할 수 있습니다.
 
 #### Custom map 등록하기
-code
+
+##### 예제
+
 ```javascript
 var mapData = [
    {
@@ -108,6 +111,9 @@ tui.chart.registerMap('customMap', mapData);
 ```
 
 #### Custom map 사용하기
+
+##### 예제
+
 ```javascript
 var data = {
   series: [

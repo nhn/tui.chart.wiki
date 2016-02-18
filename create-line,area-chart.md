@@ -1,14 +1,11 @@
-## Line, Area chart tutorial
-* Line Chart
-  * Line Chart는 사용자의 입력값을 선으로 표현해주는 Chart입니다.
-* Area Chart
-  * Area Chart는 Line Chart기반에 ...
-* Chart의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
+## Line 차트, Area 차트 생성하기
+* Line 차트와 Area 차트의 여러 옵션에 따른 생성 방법에 대해 설명합니다.
+* 차트의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
 
 ***
 
 ### Data type
-Line, Area Chart는 기본 Data Type을 사용합니다.
+Line 차트, Area 차트는 기본 Data Type을 사용합니다.
 
 ```javascript
 var data = {
@@ -36,20 +33,24 @@ var data = {
 
 ***
 
-### 기본 Chart 생성
+### 기본 차트 생성
+
+##### 예제
+
 ```javascript
-// line chart
+// line 차트
 tui.chart.barChart(container, data);
 
-// area chart
+// area 차트
 tui.chart.areaChart(container, data);
 ```
 
 ***
 
-### Spline Chart 생성하기
-spline chart를 생성하고 싶다면 series.spline 옵션을 이용하시기 바랍니다.
-다음은 사용 예제입니다.
+### Spline 차트 생성하기
+spline 차트를 생성하고 싶다면 ```series.spline``` 옵션을 이용하시기 바랍니다.
+
+##### 예제
 
 ```javascript
 //...
@@ -67,10 +68,11 @@ tui.chart.lineChart(container, data, options);
 
 ***
 
-### Stacked Area Chart 생성하기
+### Stacked Area 차트 생성하기
 'normal'은 입력 값 그대로를 쌓아서 보여주는 형태이고 'percent'는 값의 비율을 구해 %로<br>
-표현해 주는 형태이며, series.stacked 옵션을 지정하여 사용할 수 있습니다.<br>
-다음은 사용 예제입니다.
+표현해 주는 형태이며, ```series.stacked``` 옵션을 지정하여 사용할 수 있습니다.<br>
+
+##### 예제
 
 ```javascript
 //...

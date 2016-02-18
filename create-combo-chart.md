@@ -1,12 +1,12 @@
-## Combo Chart Tutorial
-* Combo Chart는 Column chart와 Line chart를 결합하여 보여주는 차트입니다.
-* Chart의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
+## Combo 차트 생성하기
+* Combo 차트의 여러 옵션에 따른 생성 방법에 대해 설명합니다.
+* 차트의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
 
 ***
 
 ### Data Type
-Combo Chart의 data type은 기본 data type보다 조금더 복잡합니다.<br>
-categories는 기본 data type과 동일하지만 series는 data그룹을 chart타입 별로 입력하게 되어있습니다.
+Combo 차트의 data type은 기본 data type보다 조금더 복잡합니다.<br>
+categories는 기본 data type과 동일하지만 series는 data 그룹을 차트타입 별로 입력하게 되어있습니다.
 
 ```javascript
 var data = {
@@ -42,7 +42,10 @@ var data = {
 
 ***
 
-### 기본 Chart 생성하기
+### 기본 차트 생성하기
+
+##### 예제
+
 ```javascript
 var data = {
     //...
@@ -72,9 +75,11 @@ tui.chart.comboChart(container, data);
 ***
 
 ### yAxis 양쪽으로 배치하기
-yAxis옵션 두개를 설정하여 배열로 넣게되면 yAxis를 양쪽으로 배치시킬 수 있습니다.<br>
-yAxis옵션에 chartType을 지정하면 원하는 chart의 수치를 적용할 수 있습니다.<br>
-chartType을 지정하지 않으면 기본적으로 좌측은 column chart의 data를, 우측은 line chart data를 표현합니다.
+```yAxis```옵션 두개를 설정하여 배열로 넣게되면 Y Axis를 양쪽으로 배치시킬 수 있습니다.<br>
+```yAxis```옵션에 ```chartType```을 지정하면 원하는 차트의 수치를 적용할 수 있습니다.<br>
+```chartType```을 지정하지 않으면 기본적으로 좌측은 Column 차트의 data를, 우측은 Line 차트 data를 표현합니다.
+
+##### 예제
 
 ```javascript
 //...

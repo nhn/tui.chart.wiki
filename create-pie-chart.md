@@ -1,11 +1,11 @@
-## Pie Chart Tutorial
-* Pie Chart는...
-* Chart의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
+## Pie 차트 Tutorial
+* Pie 차트는...
+* 차트의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
 
 ***
 
 ### Data type
-Pie chart의 data type은 기본 타입에 비해 단순합니다.
+Pie 차트의 data type은 기본 타입에 비해 단순합니다.
 
 ```javascript
 var data = {
@@ -38,7 +38,10 @@ var data = {
 };
 ```
 
-### 기본 Chart 생성하기
+### 기본 차트 생성하기
+
+##### 예제
+
 ```javascript
 var data = {
     categories: ['Browser'],
@@ -59,7 +62,9 @@ tui.chart.pieChart(container, data);
 ***
 
 ### 차트 각 호의 중심에 범례 표시하기
-* legend.align옵션에 'center'값을 설정하면 차트 각 호의 중심에 범례를 표시할 수 있습니다.
+```egend.align```옵션에 'center'값을 설정하면 차트 각 호의 중심에 범례를 표시할 수 있습니다.
+
+##### 예제
 
 ```javascript
 //...
@@ -77,7 +82,9 @@ tui.chart.pieChart(container, data, options);
 ***
 
 ### 차트 외곽에 범례 표시하기
-* legend.align옵션에 'outer'값을 설정하면 차트 외곽에 범례를 표시할 수 있습니다.
+```legend.align```옵션에 'outer'값을 설정하면 차트 외곽에 범례를 표시할 수 있습니다.
+
+##### 예제
 
 ```javascript
 //...
