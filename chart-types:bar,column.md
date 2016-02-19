@@ -1,4 +1,4 @@
-## Bar 차트, Column 차트 생성하기
+## Bar 차트, Column 차트
 * Bar 차트와 Column 차트의 여러 옵션에 따른 생성 방법에 대해 설명합니다.
 * 차트의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
 

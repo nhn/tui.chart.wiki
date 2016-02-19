@@ -32,7 +32,7 @@ Bar 차트는 X Axis에 값이 표현되며 Column, Line, Area, Combo 차트는 
 ``` javascript
 //...
 var options = {
-    xAxis = {
+    xAxis: {
         min: 0,
         max: 1000
     }
@@ -48,7 +48,7 @@ tui.chart.barChart(container, data, options);
 ``` javascript
 //...
 var options = {
-    yAxis = {
+    yAxis: {
         min: 0,
         max: 1000
     }
@@ -65,7 +65,7 @@ X Axis를 category로 사용하는 Column, Line, Area, Combo Chart에서만 유�
 ``` javascript
 //...
 var options = {
-    xAxis = {
+    xAxis: {
         labelInterval: 2
     }
 };

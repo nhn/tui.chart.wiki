@@ -9,7 +9,7 @@
 ##### 예제
 ``` javascript
 var options = {
-  series = {
+  chart: {
     width: 500,
     height: 400
   }
@@ -25,7 +25,7 @@ var options = {
 ##### 예제
 ``` javascript
 var options = {
-  series = {
+  chart: {
     title: 'Chart Title'
   }
 };
@@ -40,7 +40,7 @@ var options = {
 ##### 예제
 ``` javascript
 var options = {
-  series = {
+  chart: {
     format: '1,000' // '0011', '0.000'
   }
 };

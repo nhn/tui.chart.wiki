@@ -12,7 +12,7 @@
 ```javascript
 //...
 var options = {
-    series = {
+    tooltip: {
         align: 'center top'
     }
 };
@@ -29,7 +29,7 @@ tui.chart.barChart(container, data, options);
 ```javascript
 //...
 var options = {
-    series = {
+    tooltip: {
         position: {
             left: 10,
             top: -10
@@ -49,7 +49,7 @@ tui.chart.barChart(container, data, options);
 ```javascript
 //...
 var options = {
-    series = {
+    tooltip: {
         grouped: true
     }
 };

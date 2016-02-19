@@ -2,17 +2,17 @@
 
 #### [Tutorial](tutorial)
 
-* Create Charts
-  * [Bar, Column chart](create-bar,column-chart)
-  * [Line, Area chart](create-line,area-chart)
-  * [Combo chart](create-combo-chart)
-  * [Pie chart](create-pie-chart)
-  * [Map chart](create-map-chart)
-* Feature
-  * [Chart](feature-chart)
-  * [Series](feature-series)
-  * [Axis](feature-axis)
-  * [Tooltip](feature-tooltip)
-  * [Legend](feature-legend)
-* [Options](options)
+* Chart Types
+  * [Bar, Column chart](chart-types:bar,column)
+  * [Line, Area chart](chart-types:line,area)
+  * [Combo chart](chart-types:combo)
+  * [Pie chart](chart-types:pie)
+  * [Map chart](chart-types:map)
+* Features
+  * [Chart](features:chart)
+  * [Series](features:series)
+  * [Axes](features:axes)
+  * [Tooltip](features:tooltip)
+  * [Legend](features:legend)
+  * [Table of supported options](table-of-supported-options)
 * [Theme](theme)

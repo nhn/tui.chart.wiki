@@ -36,7 +36,7 @@ Bar, Column 차트에서 Bar의 너비를 조절하려면, ```series.barWidth```
 //...
 var options = {
     //...
-    series = {
+    series: {
         barWidth: 20
     }
 };

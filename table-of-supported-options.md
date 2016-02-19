@@ -1,10 +1,10 @@
-## Options
+## 지원 옵션 표
 
-차트별로 적용되는 옵션입니다.<br>
+차트별로 지원하는 옵션입니다.<br>
 옵션에 대한 더 많은 정보는 [API문서](https://nhnent.github.io/tui.chart/latest)를 참고하시기 바랍니다.
 
 |option|Bar|Column|Line|Area|Combo|Pie|Map|
-|---|---|---|---|---|---|---|---|
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |chart.width|O|O|O|O|O|O|O|
 |chart.height|O|O|O|O|O|O|O|
 |chart.title|O|O|O|O|O|O|O|

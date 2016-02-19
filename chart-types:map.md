@@ -1,4 +1,4 @@
-## Map 차트 생성하기
+## Map 차트
 * Map 차트의 생성 방법과 map의 등록 및 사용 방법에 대해 설명합니다.
 * 차트의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
 
@@ -6,8 +6,8 @@
 
 ### Map 정보 include 하기
 Map차트는 다른 차트와는 달리 map 정보를 추가로 include해야 합니다.<br>
-기본 제공 map 정보는 dist/maps 폴더에 보관되어있습니다.<br>
-라이브러리와 chart.min.js인클루드 한 후에 dist/maps/world.js를 include하시면 됩니다.
+기본 제공 Map은 dist/maps 폴더에 보관되어있습니다.<br>
+라이브러리와 ```chart.min.js``` include 한 후에 {map name}.js(ex: ```dist/maps/world.js```)를 include 하시면 됩니다.
 
 > 현재 맵은 세계지도(world.js)하나만 지원하고 있습니다.<br>
 > 지원 맵은 정기배포마다 계속해서 추가 될 예정입니다.<br>
