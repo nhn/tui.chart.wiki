@@ -27,18 +27,7 @@ Map차트는 다른 차트와는 달리 map 정보를 추가로 include해야 �
 ***
 
 ### Data type
-Map 차트의 data type은 Map정보에 영향을 받아 다른 차트와는 다른 형태를 갖게 됩니다.<br>
-다음은 Map 차트 data의 각 속성에 대한 설명입니다.
-
-* code: Map정보의 code와 매칭 시키기 위해 필요합니다
-* name: Map정보의 name정보를 label로 표시하게 되는데, 이른 변경하려면 해당 속성을 추가해야 합니다.
-* labelCoordinate: label이 그려진 지도의 어느 부분에 표시하는지 지정하는 속성입니다.
-  * 0에 가까울 수록 좌측 상단에 표시되고 1에 가까울 수록 우측 하단에 표시됩니다.<br>
-  * 기본 값는 0.5로 설정되어 중앙 지점에 표시됩니다.<br>
-  * 음수값이나 1을 넘어가는 값을 입력하면 영역 바깥쪽에 표시됩니다.<br>
-  * 이 속성 역시 Map정보에서 정의하고 있고, 변경을 원할때 추가하면 됩니다.
-
-
+Map 차트의 data type은 Map정보에 영향을 받아 다른 차트와는 다른 형태를 갖게 됩니다.
 
 ```javascript
 var data = {
@@ -60,6 +49,25 @@ var data = {
     ]
 };
 ```
+##### data 속성 설명
+* code: Map정보의 code와 매칭 시키기 위해 필요합니다.
+* name: Map정보의 name정보를 label로 표시하게 되는데, 이른 변경하려면 해당 속성을 추가해야 합니다.
+* labelCoordinate: label이 그려진 지도의 어느 부분에 표시하는지 지정하는 속성입니다.
+  * 0에 가까울 수록 좌측 상단에 표시되고 1에 가까울 수록 우측 하단에 표시됩니다.<br>
+  * 기본 값는 0.5로 설정되어 중앙 지점에 표시됩니다.<br>
+  * 음수값이나 1을 넘어가는 값을 입력하면 영역 바깥쪽에 표시됩니다.<br>
+  * 이 속성 역시 Map정보에서 정의하고 있고, 변경을 원할때 추가하면 됩니다.
+
+***
+
+### Code Table
+기본으로 제공하는 Map은 Code Table을 제공합니다.<br>
+현재는 세계지도 하나만 제공하고 있습니다.
+
+|이름|파일명|Code Table 링크|
+|---|---|---|
+|세계지도|world.js|https://github.com/nhnent/tui.chart/wiki/map:world|
+
 
 ***
 
@@ -92,10 +100,14 @@ tui.chart.mapChart(container, data, options);
 
 ***
 
-### Custom map 등록 및 사용하기
-* 기본으로 제공하는 map 외에 사용자가 원하는 map정보를 등록하여 사용할 수 있습니다.
+### Custom Map 등록 및 사용하기
+기본으로 제공하는 Map 외에 사용자가 원하는 map정보를 등록하여 사용할 수 있습니다.
 
-#### Custom map 등록하기
+#### Custom Map 등록하기
+```tui.chart.registerMap```을 이용하여 테마를 등록합니다.<br>
+첫번째 인자로 입력되는 Map명은(예제에서는 'customMap')은 Map 사용시 필요합니다.
+
+#####
 
 ##### 예제
 
@@ -114,8 +126,17 @@ var mapData = [
 ];
 tui.chart.registerMap('customMap', mapData);
 ```
+##### data 속성 설명
+* code: 사용자가 입력하는 data와 매칭 시키기 위해 필요합니다.
+* name: Map의 label로 표시됩니다.
+* path: Map을 그리는 필수 정보이며, SVG Path 정보를 입력해야 합니다.
+* labelCoordinate: label이 그려진 지도의 어느 부분에 표시하는지 지정하는 속성입니다.
+  * 0에 가까울 수록 좌측 상단에 표시되고 1에 가까울 수록 우측 하단에 표시됩니다.<br>
+  * 기본 값는 0.5로 설정되어 중앙 지점에 표시됩니다.<br>
+  * 음수값이나 1을 넘어가는 값을 입력하면 영역 바깥쪽에 표시됩니다.
 
-#### Custom map 사용하기
+#### Custom Map 사용하기
+Map 등록에서 사용한 Map명('customMap')을 ```map```옵션에 설정하여 Map을 사용합니다.
 
 ##### 예제
 
