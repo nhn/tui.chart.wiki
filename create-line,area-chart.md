@@ -39,7 +39,7 @@ var data = {
 
 ```javascript
 // line 차트
-tui.chart.barChart(container, data);
+tui.chart.lineChart(container, data);
 
 // area 차트
 tui.chart.areaChart(container, data);
@@ -62,7 +62,7 @@ var options = {
 };
 tui.chart.lineChart(container, data, options);
 ```
-![Spline Line Chart](https://cloud.githubusercontent.com/assets/2888775/12045581/bf45f788-aee9-11e5-8fe4-5a7d264d941b.png)
+![Spline Line Chart](https://cloud.githubusercontent.com/assets/2888775/13161387/aed38e1e-d6e0-11e5-84f4-fbead6c6445b.png)
 
 * _[Spline Line Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample03-02-spline-line-chart.html)_
 
@@ -84,7 +84,7 @@ var options = {
 };
 tui.chart.areaChart(container, data, options);
 ```
-![Stacked Area Chart](https://cloud.githubusercontent.com/assets/2888775/12045583/bf466e48-aee9-11e5-9c76-00c3a2a6d687.png)
+![Stacked Area Chart](https://cloud.githubusercontent.com/assets/2888775/13161453/1d87cb5e-d6e1-11e5-82cc-7f1ba612a7a7.png)
 
 * _[Stacked Area Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample06-01-area-chart.html)_
 
