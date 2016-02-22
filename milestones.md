@@ -67,6 +67,7 @@
 
 ### 트렌드 기준으로 작업 일정 재배치
 ![image](https://cloud.githubusercontent.com/assets/2888775/13213515/e4db7eb4-d98c-11e5-8792-3ce4095a97b2.png)
+https://www.google.com/trends/explore#q=radar%20chart%2C%20donut%20chart%2C%20bubble%20chart%2C%20scatter%20chart%2C%20range%20chart&cmpt=q&tz=Etc%2FGMT-9
 
 1. range
 1. bubble
