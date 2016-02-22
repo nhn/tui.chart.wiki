@@ -65,15 +65,15 @@
 ### milestone-201602
 * tutorial 개선 작업
 
-### 트렌드 기준으로 작업 일정 재배치
+### 트렌드 기준으로 신규 차트 추가 일정 재배치
 ![image](https://cloud.githubusercontent.com/assets/2888775/13213515/e4db7eb4-d98c-11e5-8792-3ce4095a97b2.png)
 https://www.google.com/trends/explore#q=radar%20chart%2C%20donut%20chart%2C%20bubble%20chart%2C%20scatter%20chart%2C%20range%20chart&cmpt=q&tz=Etc%2FGMT-9
 
-1. range
-1. bubble
-1. scatter
-1. radar
-1. donut
+1. 3월, range
+1. 4월, bubble
+1. 5월, scatter
+1. 6월, radar
+1. 6~7월 donut, semidonut
 
 ### milstone-201603
 * bar, column group stacked 옵션 추가
