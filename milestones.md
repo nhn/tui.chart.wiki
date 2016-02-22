@@ -65,9 +65,8 @@
 ### milestone-201602
 * tutorial 개선 작업
 
+### 트렌드 기준으로 작업 일정 재배치
 ![image](https://cloud.githubusercontent.com/assets/2888775/13213515/e4db7eb4-d98c-11e5-8792-3ce4095a97b2.png)
-
-트렌드 기준으로 작업 일정 재배치
 
 1. range
 1. bubble
