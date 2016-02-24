@@ -68,8 +68,8 @@ tui.chart.lineChart(container, data, options);
 
 ### Setting template of tooltip
 
-Using ```tooltip.template``` option, you can change template of tooltip.
-This option can be set to function. And by processing forwarded the information received must be returned in html.<br>
+Using ```tooltip.template``` option, you can change template of tooltip.<br>
+This option can be set to function. And by processing forwarded the information received should be returned in html.<br>
 tooltip.template options can be set to function, and should return an HTML.
 
 #### Setting template of basic tooltip

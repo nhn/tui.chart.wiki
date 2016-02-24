@@ -6,9 +6,9 @@
 
 ### How to include map data
 
-Map chart, unlike other charts must include the map data.<br>
+Map chart should include the map data, unlike other charts.<br>
 Map data provided by default are stored in a 'dist / maps' folder.<br>
-You must include map data(ex: ```dist/maps/world.js```) after include libraries and ```chart.min.js```.
+You should include map data(ex: ```dist/maps/world.js```) after include libraries and ```chart.min.js```.
 
 > Currently, it is providing only the world map data(world.js).<br>
 > Map data is going to continue to add.<br>
@@ -122,7 +122,6 @@ var mapData = [
 tui.chart.registerMap('customMap', mapData);
 ```
 ##### properties
-* path: svg path for drawing map
 * code: This is key for match with map data.
 * name: This is label property, and overrides the attributes of map data.
 * path: This is svg path for drawing map.
