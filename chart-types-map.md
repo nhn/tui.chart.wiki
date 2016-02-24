@@ -64,7 +64,7 @@ Currently, it is providing only the code table of the map data.
 
 |name|file name|link|
 |---|---|---|
-|World map|world.js|[Code table of world map](code-table-world)|
+|World map|world.js|[Code table of world map](code-table-of-world-map)|
 
 
 ***
