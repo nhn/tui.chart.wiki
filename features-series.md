@@ -95,7 +95,7 @@ tui.chart.pieChart(container, data, options);
 
 ### Getting selection information of series
 
-If you attach ```selectSeries``` custom event, you can get series information when selected series.<br>
+If you attach ```selectSeries``` custom event, you can get series information when selected series.
 And attach ```uselectSeries``` custom event, you can get series information when deselected series.
 
 ##### Example
