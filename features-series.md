@@ -22,7 +22,7 @@ tui.chart.barChart(container, data, options);
 
 ![Chart label](https://cloud.githubusercontent.com/assets/2888775/12045566/9480963e-aee9-11e5-9fa8-8ae565bd43a8.png)
 
-* _[Chart Label Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-02-negative-bar-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-02-negative-bar-chart.html)_
 
 ***
 
@@ -68,7 +68,7 @@ tui.chart.lineChart(container, data, options);
 
 ![Line Chart](https://cloud.githubusercontent.com/assets/2888775/12045582/bf4638e2-aee9-11e5-9e62-d5e66b842165.png)
 
-* _[Line Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample03-01-line-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample03-01-line-chart.html)_
 
 ***
 

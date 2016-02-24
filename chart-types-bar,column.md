@@ -135,7 +135,7 @@ tui.chart.barChart(container, data, options);
 ```
 ![Diverging Bar Chart](https://cloud.githubusercontent.com/assets/2888775/13161827/9dab5ef2-d6e3-11e5-9716-fe54b5acb864.png)
 
-* _[Diverging Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-04-diverging-bar-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-04-diverging-bar-chart.html)_
 
 
 #### Stacked diverging column chart
@@ -182,4 +182,4 @@ tui.chart.columnChart(container, data, options);
 ```
 ![Diverging Stacked Column Chart](https://cloud.githubusercontent.com/assets/2888775/13162206/95824e7c-d6e6-11e5-8b6b-3b729b8a9fe7.png)
 
-* _[Diverging Stacked Column Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-04-stacked-diverging-column-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-04-stacked-diverging-column-chart.html)_
