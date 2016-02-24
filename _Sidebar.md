@@ -1,4 +1,4 @@
-#### [Getting start](getting-start)
+#### [Getting started](getting-started)
 
 #### [Tutorial](tutorial)
 
