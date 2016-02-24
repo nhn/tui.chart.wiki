@@ -39,7 +39,7 @@ You can use following sample.
 
 If you complete the installation, now you can create a chart.
 
-The following example is creating a bar chart. (For a description of options, please see below.)
+The following example is creating a bar chart.
 ```javascript
 var container = document.getElementById('container-id'),
     data = {
