@@ -125,10 +125,10 @@ If you are attaching the ```.showSeriesLabel``` custom event and using the ```.h
 var chart = tui.chart.mapChart(container, data, options);
 
 chart.on('zoom', function(magnification) {
-    if (manification > 2) { //배율이 2 이상이면
-        chart.showSeriesLabel(); // label 보이기
+    if (manification > 2) {
+        chart.showSeriesLabel();
     } else {
-        chart.hideSeriesLabel(); // label 감추기
+        chart.hideSeriesLabel();
     }
 });
 ```
