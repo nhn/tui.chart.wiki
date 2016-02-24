@@ -1,8 +1,3 @@
-### [ci](http://fe.nhnent.com:8080/jenkins/job/application-chart/)
-### [차트 구성 요소](./chart-component-info)
+### [Tutorial](https://github.com/nhnent/fe.application-chart/wiki/tutorial)
 
-### [Milestones](./milestones)
-
-### [옵션 정리](./options)
-
-### [스펙](./spec)
+### [Samples](https://nhnent.github.io/tui.chart/latest/tutorial.html)
