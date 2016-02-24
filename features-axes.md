@@ -64,9 +64,7 @@ tui.chart.columnChart(container, data, options);
 
 ### To display the axis label sparsely in the X axis?
 
-If you set 'center' to series.align option, you can display a legend label to each center of a piece of the pie graph.
-
-Using ```xAxis.labelInterval``` option, you can display the axis label sparsely.
+Using ```xAxis.labelInterval``` option, you can display the axis label sparsely.<br>
 This option is available in the column , line, area , combo chart.
 
 ##### Example

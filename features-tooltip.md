@@ -6,8 +6,7 @@
 ### To align the tooltip
 
 Using ```tooltip.align``` option, you can set base position.<br>
-Align option of bar chart set 'center bottom'. But other charts set 'center top'.
-The default option of the bar chart is set to 'center bottom', the rest of the chart is set to 'center top'.
+The default option of the bar chart is set to 'center bottom', the rest of the charts are to 'center top'.
 
 ##### Example
 
@@ -69,8 +68,7 @@ tui.chart.lineChart(container, data, options);
 ### Setting template of tooltip
 
 Using ```tooltip.template``` option, you can change template of tooltip.<br>
-This option can be set to function. And by processing forwarded the information received should be returned in html.<br>
-tooltip.template options can be set to function, and should return an HTML.
+This option can be set to function, and must return an HTML.
 
 #### Setting template of basic tooltip
 

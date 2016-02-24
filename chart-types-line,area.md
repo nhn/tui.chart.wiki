@@ -88,6 +88,6 @@ tui.chart.areaChart(container, data, options);
 ```
 ![Stacked Area Chart](https://cloud.githubusercontent.com/assets/2888775/13161453/1d87cb5e-d6e1-11e5-82cc-7f1ba612a7a7.png)
 
-* _[Stacked Area Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample06-01-area-chart.html)_
+* _[Stacked Area Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample06-02-stacked-area-chart.html)_
 
 ***

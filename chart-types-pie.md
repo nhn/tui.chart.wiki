@@ -61,7 +61,7 @@ tui.chart.pieChart(container, data);
 
 ***
 
-### Displaying a legend label to each center of a piece of the pie graph
+### Displaying a legend label to each center of a piece in the pie graph
 
 If you set 'center' to series.align option, you can display a legend label to each center of a piece of the pie graph.
 

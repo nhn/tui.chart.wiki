@@ -99,8 +99,8 @@ You can also use ```series.stacked``` option to create stacked diverging chart.
 
 #### Normal diverging bar Chart
 
-The normal diverging chart uses the first and second elements in ```data.series```.
-Also, Using two ```yAxis``` options, you can place Y axes the left and right.
+The normal diverging chart uses the first and second elements in ```data.series```.<br>
+Also, using two ```yAxis``` options, you can place Y axes the left and right.
 
 
 ##### Example
@@ -139,9 +139,8 @@ tui.chart.barChart(container, data, options);
 
 
 #### Stacked diverging column chart
-The stacked diverging chart is groupings based on the stack properties of ```data.series``` elements,<br>
-and then uses the first and second elements in there group.
-
+The stacked diverging chart is groupings based on the stack properties of ```data.series``` elements,
+and then uses the first and second group.
 
 ##### Example
 
