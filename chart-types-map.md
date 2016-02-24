@@ -1,17 +1,19 @@
-## Map 차트
-* Map 차트의 생성 방법과 map의 등록 및 사용 방법에 대해 설명합니다.
-* 차트의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
+## Map chart
+* This section describes how to create a map chart and register map data.
+* You can refer to the [Getting start](getting-start) for base installation of Toast UI Chart.
 
 ***
 
-### Map 정보 include 하기
-Map차트는 다른 차트와는 달리 map 정보를 추가로 include해야 합니다.<br>
-기본 제공 Map은 dist/maps 폴더에 보관되어있습니다.<br>
-라이브러리와 ```chart.min.js``` include 한 후에 {map name}.js(ex: ```dist/maps/world.js```)를 include 하시면 됩니다.
+### How to include map data
 
-> 현재 맵은 세계지도(world.js)하나만 지원하고 있습니다.<br>
-> 지원 맵은 정기배포마다 계속해서 추가 될 예정입니다.<br>
-> custom map을 등록하는 방법도 있는데, 이는 하단에서 따로 설명하겠습니다.
+Map chart, unlike other charts must include the map data.
+Map data provided by default are stored in a 'dist / maps' folder.<br>
+You must include map data(ex: ```dist/maps/world.js```) after include libraries and ```chart.min.js```.
+
+> Currently, it is providing only the world map data(world.js).<br>
+> Map data is going to continue to add.<br>
+> If you want register custom map, refer to the bottom.
+
 
 ```html
 <!-- include libraries -->
@@ -27,7 +29,8 @@ Map차트는 다른 차트와는 달리 map 정보를 추가로 include해야 �
 ***
 
 ### Data type
-Map 차트의 data type은 Map정보에 영향을 받아 다른 차트와는 다른 형태를 갖게 됩니다.
+
+Data type of map chart has been affected in map data.
 
 ```javascript
 var data = {
@@ -49,31 +52,26 @@ var data = {
     ]
 };
 ```
-##### data 속성 설명
-* code: Map정보의 code와 매칭 시키기 위해 필요합니다.
-* name: Map정보의 name정보를 label로 표시하게 되는데, 이른 변경하려면 해당 속성을 추가해야 합니다.
-* labelCoordinate: label이 그려진 지도의 어느 부분에 표시하는지 지정하는 속성입니다.
-  * 0에 가까울 수록 좌측 상단에 표시되고 1에 가까울 수록 우측 하단에 표시됩니다.<br>
-  * 기본 값는 0.5로 설정되어 중앙 지점에 표시됩니다.<br>
-  * 음수값이나 1을 넘어가는 값을 입력하면 영역 바깥쪽에 표시됩니다.<br>
-  * 이 속성 역시 Map정보에서 정의하고 있고, 변경을 원할때 추가하면 됩니다.
+##### properties
+* code: This is key for match with map data.
+* name: This is label property, and overrides the attributes of map data.
+* labelCoordinate: This is the coordinate property of the label, and overrides the attributes of map data.
 
 ***
 
-### Code Table
-기본으로 제공하는 Map은 Code Table을 제공합니다.<br>
-현재는 세계지도 하나만 제공하고 있습니다.
+### Code table for map data
+Currently, it is providing only the code table of the map data.
 
-|이름|파일명|Code Table 링크|
+|name|file name|link|
 |---|---|---|
-|세계지도|world.js|https://github.com/nhnent/tui.chart/wiki/map:world|
+|World map|world.js|[Code table of world map](code-table-world)|
 
 
 ***
 
-### 기본 차트 생성하기
+### Creating a basic chart
 
-##### 예제
+##### Example
 
 ```javascript
 //...
@@ -100,16 +98,13 @@ tui.chart.mapChart(container, data, options);
 
 ***
 
-### Custom Map 등록 및 사용하기
-기본으로 제공하는 Map 외에 사용자가 원하는 map정보를 등록하여 사용할 수 있습니다.
+### Custom map registration and use
 
-#### Custom Map 등록하기
-```tui.chart.registerMap```을 이용하여 테마를 등록합니다.<br>
-첫번째 인자로 입력되는 Map명은(예제에서는 'customMap')은 Map 사용시 필요합니다.
+#### Custom map registration
 
-#####
+You can register the custom map by using the ```tui.chart.registerMap```
 
-##### 예제
+##### Example
 
 ```javascript
 var mapData = [
@@ -126,19 +121,18 @@ var mapData = [
 ];
 tui.chart.registerMap('customMap', mapData);
 ```
-##### data 속성 설명
-* code: 사용자가 입력하는 data와 매칭 시키기 위해 필요합니다.
-* name: Map의 label로 표시됩니다.
-* path: Map을 그리는 필수 정보이며, SVG Path 정보를 입력해야 합니다.
-* labelCoordinate: label이 그려진 지도의 어느 부분에 표시하는지 지정하는 속성입니다.
-  * 0에 가까울 수록 좌측 상단에 표시되고 1에 가까울 수록 우측 하단에 표시됩니다.<br>
-  * 기본 값는 0.5로 설정되어 중앙 지점에 표시됩니다.<br>
-  * 음수값이나 1을 넘어가는 값을 입력하면 영역 바깥쪽에 표시됩니다.
+##### properties
+* path: svg path for drawing map
+* code: This is key for match with map data.
+* name: This is label property, and overrides the attributes of map data.
+* path: This is svg path for drawing map.
+* labelCoordinate: This is the coordinate property of the label, and overrides the attributes of map data.
 
-#### Custom Map 사용하기
-Map 등록에서 사용한 Map명('customMap')을 ```map```옵션에 설정하여 Map을 사용합니다.
+#### Using the custom map
 
-##### 예제
+You can use the custom map by setting the ```map``` option.
+
+##### Example
 
 ```javascript
 var data = {

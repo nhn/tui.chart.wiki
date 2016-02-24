@@ -1,11 +1,11 @@
-## Pie 차트
-* Pie 차트의 여러 옵션에 따른 생성 방법에 대해 설명합니다.
-* 차트의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
+## Pie chart
+* This section describes how to create pie chart with options.
+* You can refer to the [Getting start](getting-start) for base installation of Toast UI Chart.
 
 ***
 
 ### Data type
-Pie 차트의 data type은 기본 타입에 비해 단순합니다.
+The data type of the pie chart is simpler than the [basic data type](chart-types-bar,column#data-type).
 
 ```javascript
 var data = {
@@ -38,9 +38,9 @@ var data = {
 };
 ```
 
-### 기본 차트 생성하기
+### Creating a basic chart
 
-##### 예제
+##### Example
 
 ```javascript
 var data = {
@@ -61,10 +61,11 @@ tui.chart.pieChart(container, data);
 
 ***
 
-### 차트 각 호의 중심에 범례 표시하기
-```egend.align```옵션에 'center'값을 설정하면 차트 각 호의 중심에 범례를 표시할 수 있습니다.
+### Displaying a legend label to each center of a piece of the pie graph
 
-##### 예제
+If you set 'center' to series.align option, you can display a legend label to each center of a piece of the pie graph.
+
+##### Example
 
 ```javascript
 //...
@@ -81,10 +82,10 @@ tui.chart.pieChart(container, data, options);
 
 ***
 
-### 차트 외곽에 범례 표시하기
-```legend.align```옵션에 'outer'값을 설정하면 차트 외곽에 범례를 표시할 수 있습니다.
+### displaying a legend label to outer of pie graph
+If you set 'outer' to ```series.align``` option, you can display a legend label to outer of pie graph.
 
-##### 예제
+##### Example
 
 ```javascript
 //...

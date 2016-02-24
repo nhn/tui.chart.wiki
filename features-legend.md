@@ -1,15 +1,16 @@
-
 ## Legend Feature
-* Legend 영역과 관련된 Feature들을 소개합니다.
+* This section introduces about feature of legend.
 
 ***
 
-### Legend 위치 변경하기
-```legend.align```옵션을 사용하면 Legend 위치를 변경할 수 있습니다.<br>
-설정가능한 위치값은 'top', 'bottom', 'left', 'right' 등이 있습니다.<br>
-[Pie 차트](create-pie-chart)에서는 'center', 'outer'값을 설정하여 범례를 series에 포함시켜 표현할 수 있습니다.
+### Changing legend align
 
-##### 예제
+Using ```legend.align``` option, you can change align of legend.<br>
+Kind of align options are 'top', 'bottom', 'left', 'right'.
+The [pie chart](create-pie-chart#displaying-a-legend-label-to-each-center-of-a-piece-of-the-pie-graph) can be used in addition to the type of option values ​​, such as the 'center', 'outer'.
+
+##### Example
+
 ```javascript
 //...
 var options = {
@@ -22,10 +23,12 @@ tui.chart.barChart(container, data, options);
 
 ***
 
-### Legend 숨기기
-```legend.hidden```옵션을 사용하면 Legend를 숨길 수 있습니다.
+### Hiding legend
 
-##### 예제
+Using ```legend.hidden``` option, you can hide legend.
+
+##### Example
+
 ```javascript
 //...
 var options = {
@@ -38,11 +41,12 @@ tui.chart.barChart(container, data, options);
 
 ***
 
-### Legend 체크박스 숨기기
-```legend.hasCheckbox```옵션을 사용하면 Legend를 숨길 수 있습니다.<br>
-기본값은 ```true```로 설정되며, ```false```를 설정할 경우 숨겨지게 됩니다.
+### Hideng checkbox of legend
+Using ```legend.hasCheckbox``` option, you can hide checkbox of legend.
+The default value for this option is ```true``` and will be hidden when you set up ```false```.
 
-##### 예제
+##### Example
+
 ```javascript
 //...
 var options = {
@@ -55,10 +59,10 @@ tui.chart.barChart(container, data, options);
 
 ***
 
-### Legend 선택 시 선택 Legend정보 얻어오기
-```selectLegend``` 이벤트 핸들러를 등록하면 선택된 Legend에 대한 정보를 얻을 수 있습니다.
+### Getting information of legend when selecting legend
+If you attach ```selectLegend``` event handler, you can getting information of legend when selecting legend.
 
-##### 예제
+##### Example
 
 ```javascript
 //...

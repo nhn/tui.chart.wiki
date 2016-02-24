@@ -1,12 +1,14 @@
-## Combo 차트
-* Combo 차트의 여러 옵션에 따른 생성 방법에 대해 설명합니다.
-* 차트의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
+## Combo chart
+* This section describes how to create Combo chart with options.
+* You can refer to the [Getting start](getting-start) for base installation of Toast UI Chart.
 
 ***
 
 ### Data type
-Combo 차트의 data type은 기본 data type보다 조금더 복잡합니다.<br>
-categories는 기본 data type과 동일하지만 series는 data 그룹을 차트타입 별로 입력하게 되어있습니다.
+
+The data type of the combo chart is more complex than the [basic data type](chart-types-bar,column#data-type).<br>
+Features of this data type, you will need to enter the data for each chart type.
+
 
 ```javascript
 var data = {
@@ -42,9 +44,9 @@ var data = {
 
 ***
 
-### 기본 차트 생성하기
+### Creating a basic chart
 
-##### 예제
+##### Example
 
 ```javascript
 var data = {
@@ -74,12 +76,11 @@ tui.chart.comboChart(container, data);
 
 ***
 
-### yAxis 양쪽으로 배치하기
-```yAxis```옵션 두개를 설정하여 배열로 넣게되면 Y Axis를 양쪽으로 배치시킬 수 있습니다.<br>
-```yAxis```옵션에 ```chartType```을 지정하면 원하는 차트의 수치를 적용할 수 있습니다.<br>
-```chartType```을 지정하지 않으면 기본적으로 좌측은 Column 차트의 data를, 우측은 Line 차트 data를 표현합니다.
+### How to using two yAxis
 
-##### 예제
+Using two ```yAxis``` options, you can place Y axes the left and right.
+
+##### Example
 
 ```javascript
 //...

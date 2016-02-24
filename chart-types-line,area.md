@@ -1,11 +1,11 @@
-## Line 차트, Area 차트
-* Line 차트와 Area 차트의 여러 옵션에 따른 생성 방법에 대해 설명합니다.
-* 차트의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
+## Line chart and area chart
+* This section describes how to create line chart and area chart with options.
+* You can refer to the [Getting start](getting-start) for base installation of Toast UI Chart.
 
 ***
 
 ### Data type
-Line 차트, Area 차트는 기본 Data Type을 사용합니다.
+Line chart and area chart use the default data type.
 
 ```javascript
 var data = {
@@ -33,24 +33,25 @@ var data = {
 
 ***
 
-### 기본 차트 생성
+### Creating a basic chart
 
-##### 예제
+##### Example
 
 ```javascript
-// line 차트
+// line chart
 tui.chart.lineChart(container, data);
 
-// area 차트
+// area chart
 tui.chart.areaChart(container, data);
 ```
 
 ***
 
-### Spline 차트 생성하기
-spline 차트를 생성하고 싶다면 ```series.spline``` 옵션을 이용하시기 바랍니다.
+### Creating a spline chart
 
-##### 예제
+You can create a spline chart by setting the ```series.spline``` option.
+
+##### Example
 
 ```javascript
 //...
@@ -68,11 +69,14 @@ tui.chart.lineChart(container, data, options);
 
 ***
 
-### Stacked Area 차트 생성하기
-'normal'은 입력 값 그대로를 쌓아서 보여주는 형태이고 'percent'는 값의 비율을 구해 %로<br>
-표현해 주는 형태이며, ```series.stacked``` 옵션을 지정하여 사용할 수 있습니다.<br>
+### Creating a stacked area chart
 
-##### 예제
+You can create a stacked chart by setting the ```series.stacked``` option.<br>
+The stacked chart has two types, 'normal' and 'percent'.<br>
+'normal' stack data up as a form of absolute values,<br>
+while 'percent' as ratio over the sum in the same category.<br>
+
+##### Example
 
 ```javascript
 //...

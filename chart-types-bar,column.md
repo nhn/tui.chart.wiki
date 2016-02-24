@@ -1,11 +1,11 @@
-## Bar 차트, Column 차트
-* Bar 차트와 Column 차트의 여러 옵션에 따른 생성 방법에 대해 설명합니다.
-* 차트의 기본 설치와 생성은 [Getting start](getting-start)를 참고하시기 바랍니다.
+## Bar chart and column chart
+* This section describes how to create bar chart and column chart with options.
+* You can refer to the [Getting start](getting-start) for base installation of Toast UI Chart.
 
 ***
 
 ### Data type
-Bar, Column 차트는 기본 Data Type을 사용합니다.
+Bar chart and column chart use the default data type.
 
 ```javascript
 var data = {
@@ -33,9 +33,9 @@ var data = {
 
 ***
 
-### 기본 차트 생성하기
+### Creating a basic chart
 
-##### 예제
+##### Example
 
 ```javascript
 // bar chart
@@ -47,14 +47,16 @@ tui.chart.columnChart(container, data);
 
 ***
 
-### Stacked 차트 생성하기
-Stacked 차트는 'normal'과 'percent' 두가지 타입이 있습니다.<br>
-'normal'은 입력 값 그대로를 쌓아서 보여주는 형태이고 'percent'는 값의 비율을 구해 %로<br>표현해 주는 형태입니다.<br>
-```series.stacked``` 옵션을 지정하여 사용할 수 있습니다. 다음은 사용 예제입니다.
+### Creating a stacked chart
 
-#### Normal Stacked Bar 차트
+You can create a stacked chart by setting the ```series.stacked``` option.<br>
+The stacked chart has two types, 'normal' and 'percent'.<br>
+'normal' stack data up as a form of absolute values,<br>
+while 'percent' as ratio over the sum in the same category.<br>
 
-##### 예제
+#### Stacked bar chart of normal type
+
+##### Example
 
 ```javascript
 //...
@@ -67,14 +69,14 @@ var options = {
 tui.chart.barChart(container, data, options);
 ```
 
-![Normal Stacked Bar Chart](https://cloud.githubusercontent.com/assets/2888775/13161327/60cfc75a-d6e0-11e5-9771-9c625c39d9eb.png)
+![Stacked bar chart of normal type](https://cloud.githubusercontent.com/assets/2888775/13161327/60cfc75a-d6e0-11e5-9771-9c625c39d9eb.png)
 
-* _[Normal Stacked Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-03-normal-stacked-bar-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-03-normal-stacked-bar-chart.html)_
 
 
-#### Percent Stacked Column 차트
+#### Stacked bar chart of percent type
 
-##### 예제
+##### Example
 
 ```javascript
 //...
@@ -87,21 +89,23 @@ var options = {
 tui.chart.columnChart(container, data, options);
 ```
 
-![Percent Stacked Bar Chart](https://cloud.githubusercontent.com/assets/2888775/13161350/7d84b504-d6e0-11e5-854f-f4672fdb4c36.png)
+![Stacked bar chart of percent type](https://cloud.githubusercontent.com/assets/2888775/13161350/7d84b504-d6e0-11e5-854f-f4672fdb4c36.png)
 
-* _[Percent Stacked Column Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-03-percent-stacked-column-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-03-percent-stacked-column-chart.html)_
 
 ***
 
-### Diverging 차트 생성하기
-```series.diverging``` 옵션을 이용하면 인구분포도와 같이 값이 양방향으로 표현되는 diverging 차트를<br>생성할 수 있습니다.<br>
-stacked 옵션과 함께 사용하면 Stacked Diverging 차트를 표현할 수 도 있습니다.
+### Creating a diverging chart
+Using ```series.diverging``` option, you can create a normal diverging chart that is like population distribution chart.<br>
+You can also use ```series.stacked``` option to create stacked diverging chart.
 
-#### Diverging Bar 차트
-```diverging``` 옵션만 있는 경우에는 series에서 앞선 두개의 data 그룹을 추출하여 양방향으로<br>표현합니다.<br>
-또한 ```yAxis```옵션 두개를 설정하여 배열로 넣게되면 Y Axis를 양쪽으로 배치시킬 수 있습니다.
+#### Normal diverging bar Chart
 
-##### 예제
+The normal diverging chart uses the first and second elements in ```data.series```.
+Also, Using two ```yAxis``` options, you can place Y axes the left and right.
+
+
+##### Example
 
 ```javascript
 //...
@@ -136,11 +140,12 @@ tui.chart.barChart(container, data, options);
 * _[Diverging Bar Chart Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-04-diverging-bar-chart.html)_
 
 
-#### Stacked Diverging Column 차트
-```diverging``` 옵션과 ```stacked```옵션을 같이 사용하면 data의 stack값을 기준으로 그룹지어 양방향으로<br>표현합니다.<br>
-stack이 3개 이상일 경우에는 앞선 두개의 stack 그룹만 표현합니다.
+#### Stacked diverging column chart
+The stacked diverging chart is groupings based on the stack properties of ```data.series``` elements,<br>
+and then uses the first and second elements in there group.
 
-##### 예제
+
+##### Example
 
 ```javascript
 //...

@@ -1,13 +1,15 @@
 ## Tooltip Feature
-* Tooltip과 관련된 Feature들을 소개합니다.
+* This section introduces about feature of tooltip.
 
 ***
 
-### Tooltip 기본 위치 설정하기
-```tooltip.align```옵션을 사용하면 툴팁의 기본 위치를 설정할 수 있습니다.<br>
-기본(default) align의 경우 Bar차트는'center bottom'으로 설정되며, 나머지 차트는 'center top'으로 설정됩니다.
+### To align the tooltip
 
-##### 예제
+Using ```tooltip.align``` option, you can set base position.<br>
+Align option of bar chart set 'center bottom'. But other charts set 'center top'.
+The default option of the bar chart is set to 'center bottom', the rest of the chart is set to 'center top'.
+
+##### Example
 
 ```javascript
 //...
@@ -21,10 +23,11 @@ tui.chart.barChart(container, data, options);
 
 ***
 
-### Tooltip 세부 위치 설정하기
-```tooltip.position```옵션을 사용하면 툴팁의 세부위치를 설정할 수 있습니다.
+### Tooltip positioning
 
-##### 예제
+Using ```tooltip.position``` option, you can set position of tooltip.
+
+##### Example
 
 ```javascript
 //...
@@ -41,10 +44,11 @@ tui.chart.barChart(container, data, options);
 
 ***
 
-### Group Tooltip 사용하기
-그룹툴팁을 사용하려면 ```tooltip.grouped```옵션을 사용하시면 됩니다.
+### Using group tooltip
 
-##### 예제
+Using ```tooltip.grouped``` option, you can use group tooltip.
+
+##### Example
 
 ```javascript
 //...
@@ -60,18 +64,19 @@ tui.chart.lineChart(container, data, options);
 
 * _[Group Tooltip Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample06-01-area-chart.html)_
 
-
 ***
 
-### Tooltip Template 설정하기
-```tooltip.template```옵션을 설정하여 template을 변경할 수 있습니다.<br>
-```tooltip.template```옵션은 함수(function)형태로 설정 가능하며,<br>
-전달 받은 정보를 가공하여 html로 반환해야 합니다.
+### Setting template of tooltip
 
-#### 단독 Tooltip Template 설정하기
-단독 tooltip은 category와 item(```{value: String, legend: String}```)정보를 전달받아 html을 생성해야 합니다.   
+Using ```tooltip.template``` option, you can change template of tooltip.
+This option can be set to function. And by processing forwarded the information received must be returned in html.<br>
+tooltip.template options can be set to function, and should return an HTML.
 
-##### 예제
+#### Setting template of basic tooltip
+
+The basic tooltip template receives the category and item(```{value: String, legend: String}```) information. 
+
+##### Example
 
 ```javascript
 //...
@@ -87,11 +92,11 @@ var options = {
 tui.chart.lineChart(container, data, options);
 ```
 
-#### 그룹 Tooltip Template 설정하기
-그룹 tooltip은 category와 items(```Array.<{value: String, legend: String}>```)정보를 전달받아 html을 생성해야 합니다.   
+#### Setting template of group tooltip
 
-##### 예제
+The group tooltip template receives the category and items(```Array.<{value: String, legend: String}>```) information.
 
+##### Example
 
 ```javascript
 //...
@@ -112,13 +117,11 @@ tui.chart.lineChart(container, data, options);
 
 ***
 
-### Tooltip 위치 동적으로 변경하기
-```.beforeShowTooltip```, ```.afterShowTooltip```등의 사용자 이벤트와 ```.setTooltipPosition```, ```.resetTooltipPosition```등의
-API method를 활용하여 tooltip의 위치를 동적으로 변경할 수 있습니다.
+### Dynamically change the position of the tooltip
 
-##### 예제
-본 예제는 첫번째 툴팁(단독 툴팁)이 띄워질 때 첫번째 Legend일 경우 tooltip의 위치를 이동시키는 예제입니다.<br>
-툴팁이 뜨기 전에 tooltip.position 옵션을 변경하고 툴팁이 뜨고 난 후에 초기화 시킵니다. 
+Using some user event(```.beforeShowTooltip```, ```.afterShowTooltip```) and some method(```.setTooltipPosition```, ```.resetTooltipPosition```), you can dynamically change the position of the tooltip.
+
+##### Example
 
 ```javascript
 //...
