@@ -14,4 +14,3 @@
   * [Legend](features-legend)
   * [Table of supported options](table-of-supported-options)
 * [Theme](theme)
-

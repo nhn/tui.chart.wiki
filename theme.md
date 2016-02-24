@@ -270,5 +270,4 @@ var theme = {
  }
 };
 tui.chart.registerTheme('newTheme', theme);
- ```
-
+```
