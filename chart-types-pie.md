@@ -82,7 +82,7 @@ tui.chart.pieChart(container, data, options);
 
 ***
 
-### displaying a legend label to outer of pie graph
+### Displaying a legend label to outer of pie graph
 If you set 'outer' to ```series.align``` option, you can display a legend label to outer of pie graph.
 
 ##### Example

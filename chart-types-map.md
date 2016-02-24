@@ -6,7 +6,7 @@
 
 ### How to include map data
 
-Map chart, unlike other charts must include the map data.
+Map chart, unlike other charts must include the map data.<br>
 Map data provided by default are stored in a 'dist / maps' folder.<br>
 You must include map data(ex: ```dist/maps/world.js```) after include libraries and ```chart.min.js```.
 

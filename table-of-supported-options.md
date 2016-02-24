@@ -1,7 +1,6 @@
-## 지원 옵션 표
+## Table of supported options.
 
-차트별로 지원하는 옵션입니다.<br>
-옵션에 대한 더 많은 정보는 [API문서](https://nhnent.github.io/tui.chart/latest)를 참고하시기 바랍니다.
+For more information about options, refer to the [API documentation](https://nhnent.github.io/tui.chart/latest).
 
 |option|Bar|Column|Line|Area|Combo|Pie|Map|
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|

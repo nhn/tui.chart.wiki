@@ -67,7 +67,7 @@ tui.chart.columnChart(container, data, options);
 If you set 'center' to series.align option, you can display a legend label to each center of a piece of the pie graph.
 
 Using ```xAxis.labelInterval``` option, you can display the axis label sparsely.
-This options is available in the column , line, area , combo chart.
+This option is available in the column , line, area , combo chart.
 
 ##### Example
 
