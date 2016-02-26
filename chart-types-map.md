@@ -59,16 +59,16 @@ var data = {
 
 ### Code table for map data
 
-|name|file name|link|
+|map name|file name|link|
 |---|---|---|
-|World map|world.js|[Code table of world map](code-table-of-world-map)|
-|World map|southKorea.js|[Code table of south korea map](code-table-of-south-korea-map)|
-|World map|japan.js|[Code table of japan map](code-table-of-japan-map)|
-|World map|china.js|[Code table of china map](code-table-of-china-map)|
-|World map|usa.js|[Code table of usa map](code-table-of-usa-map)|
-|World map|singapore.js|[Code table of singapore map](code-table-of-singapore-map)|
-|World map|thailand.js|[Code table of thailand map](code-table-of-thailand-map)|
-|World map|taiwan.js|[Code table of taiwan map](code-table-of-taiwan-map)|
+|world|world.js|[Code table of world map](code-table-of-world-map)|
+|south korea|south-korea.js|[Code table of south korea map](code-table-of-south-korea-map)|
+|japan|japan.js|[Code table of japan map](code-table-of-japan-map)|
+|china|china.js|[Code table of china map](code-table-of-china-map)|
+|USA|usa.js|[Code table of usa map](code-table-of-usa-map)|
+|singapore|singapore.js|[Code table of singapore map](code-table-of-singapore-map)|
+|thailand|thailand.js|[Code table of thailand map](code-table-of-thailand-map)|
+|taiwan|taiwan.js|[Code table of taiwan map](code-table-of-taiwan-map)|
 
 
 ***
