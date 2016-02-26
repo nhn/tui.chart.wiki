@@ -10,8 +10,6 @@ Map chart should include the map data, unlike other charts.<br>
 Map data provided by default are stored in a 'dist / maps' folder.<br>
 You should include map data(ex: ```dist/maps/world.js```) after include libraries and ```chart.min.js```.
 
-> Currently, it is providing only the world map data(world.js).<br>
-> Map data is going to continue to add.<br>
 > If you want register custom map, refer to the bottom.
 
 
@@ -60,11 +58,17 @@ var data = {
 ***
 
 ### Code table for map data
-Currently, it is providing only the code table of the map data.
 
 |name|file name|link|
 |---|---|---|
 |World map|world.js|[Code table of world map](code-table-of-world-map)|
+|World map|southKorea.js|[Code table of south korea map](code-table-of-south-korea-map)|
+|World map|japan.js|[Code table of japan map](code-table-of-japan-map)|
+|World map|china.js|[Code table of world map](code-table-of-china-map)|
+|World map|usa.js|[Code table of world map](code-table-of-usa-map)|
+|World map|singapore.js|[Code table of singapore map](code-table-of-singapore-map)|
+|World map|thailand.js|[Code table of thailand map](code-table-of-thailand-map)|
+|World map|taiwan.js|[Code table of taiwan map](code-table-of-taiwan-map)|
 
 
 ***
