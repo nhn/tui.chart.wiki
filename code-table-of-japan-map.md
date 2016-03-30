@@ -1,4 +1,4 @@
-### Code table of japan map(maps/japan.js)
+### Code table of Japan map(maps/japan.js)
 
 |Code|Name|
 |---|---|

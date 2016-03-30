@@ -1,4 +1,4 @@
-### Code table of south korea map(maps/southKorea.js)
+### Code table of South Korea map(maps/south-korea.js)
 
 |Code|Name|
 |---|---|
@@ -6,7 +6,7 @@
 |KR-BS|Busan|
 |KR-DG|Daegu|
 |KR-IC|Incheon|
-|KR-KJ|Gwangju|
+|KR-GJ|Gwangju|
 |KR-DJ|Daejeon|
 |KR-US|Ulsan|
 |KR-GG|Gyeonggi|
@@ -17,5 +17,5 @@
 |KR-SJ|South Jeolla|
 |KR-NG|North Gyeongsang|
 |KR-SG|South Gyeongsang|
-|KR-CJ|Jeju|
-|KR-SJ|Sejong|
+|KR-JJ|Jeju|
+|KR-SE|Sejong|

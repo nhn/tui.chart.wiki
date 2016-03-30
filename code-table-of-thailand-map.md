@@ -1,4 +1,4 @@
-### Code table of thailand map(maps/thailand.js)
+### Code table of Thailand map(maps/thailand.js)
 
 |Code|Name|
 |---|---|

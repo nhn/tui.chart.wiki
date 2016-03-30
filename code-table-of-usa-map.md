@@ -1,4 +1,4 @@
-### Code table of usa map(maps/usa.js)
+### Code table of USA map(maps/usa.js)
 
 |Code|Name|
 |---|---|

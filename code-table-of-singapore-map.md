@@ -1,4 +1,4 @@
-### Code table of singapore map(maps/singapore.js)
+### Code table of Singapore map(maps/singapore.js)
 
 |Code|Name|
 |---|---|

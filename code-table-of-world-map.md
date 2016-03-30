@@ -1,4 +1,4 @@
-### Code table of world map(maps/world.js)
+### Code table of World map(maps/world.js)
 
 |Code|Name|
 |---|---|

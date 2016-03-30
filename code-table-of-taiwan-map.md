@@ -1,4 +1,4 @@
-### Code table of taiwan map(maps/taiwan.js)
+### Code table of Taiwan map(maps/taiwan.js)
 
 |Code|Name|
 |---|---|

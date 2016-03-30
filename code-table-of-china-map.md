@@ -1,4 +1,4 @@
-### Code table of china map(maps/china.js)
+### Code table of China map(maps/china.js)
 
 |Code|Name|
 |---|---|
@@ -28,7 +28,7 @@
 |CN-SA|Shaanxi|
 |CN-SH|Sichuan|
 |CN-SD|Shandong|
-|CN-SH|Shanghai|
+|CN-SI|Shanghai|
 |CN-SX|Shanxi|
 |CN-TJ|Tianjin|
 |CN-TW|Taiwan|
