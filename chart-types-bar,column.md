@@ -7,6 +7,8 @@
 ### Data type
 Bar chart and column chart use the default data type.
 
+#### Normal data type
+
 ```javascript
 var data = {
     categories: ['cate1', 'cate2', 'cate3'],
@@ -31,6 +33,26 @@ var data = {
 };
 ```
 
+#### Range data type
+
+Range data types are only available in the bar chart and column chart.<br>
+If you follow this example, you can use range data.
+
+```javascript
+var data = {
+    categories: ['cate1', 'cate2', 'cate3'],
+    series: [
+        {
+            name: 'Legend1',
+            data: [[10, 20], [20, 30], [40, 60]]
+        },
+        //...
+    ]
+};
+```
+
+
+
 ***
 
 ### Creating a basic chart
@@ -44,6 +66,31 @@ tui.chart.barChart(container, data);
 // column chart
 tui.chart.columnChart(container, data);
 ```
+
+***
+
+### Creating a range bar chart
+
+You can create range bar chart by using range data type.
+
+```javascript
+//...
+var data = {
+    categories: ['Jan', 'Feb', 'Mar','Apr', 'May', 'June', 'July', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+    series: [
+        {
+            name: 'Seoul',
+            data: [[-8.3, 0.3], [-5.8, 3.1], [-0.6, 9.1], [5.8, 16.9], [11.5, 22.6], [16.6, 26.6], [21.2, 28.8], [21.8, 30.0], [15.8, 25.6], [8.3, 19.6], [1.4, 11.1], [-5.2, 3.2]]
+        }
+    ]
+};
+tui.chart.barChart(container, data);
+```
+
+![Range bar chart](https://cloud.githubusercontent.com/assets/2888775/14136752/66d94eee-f69f-11e5-9e40-5b58c071e74d.png)
+
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-06-range-bar-chart.html)_
+
 
 ***
 
@@ -91,15 +138,60 @@ tui.chart.columnChart(container, data, options);
 
 * _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-03-percent-stacked-column-chart.html)_
 
+#### Group stacked column chart
+
+If you add the stack properties to the data, you can create group stacked chart.
+
+```javascript
+//...
+var data = {
+   categories: ["0 ~ 9", "10 ~ 19", "20 ~ 29", "30 ~ 39", "40 ~ 49", "50 ~ 59", "60 ~ 69", "70 ~ 79", "80 ~ 89", "90 ~ 99", "100 ~"],
+   series: [
+       {
+           name: 'Male - Seoul',
+           data: [400718, 506749, 722122, 835851, 850007, 773094, 496232, 267037, 67004, 7769, 1314],
+           stack: 'Male'
+       },
+       {
+           name: 'Female - Seoul',
+           data: [380595, 472893, 724408, 829149, 853032, 812687, 548381, 316142, 127406, 22177, 3770],
+           stack: 'Female'
+       },
+       {
+           name: 'Male - Incheon',
+           data: [139283, 167132, 209256, 233977, 261195, 251151, 127721, 61452, 17138, 1974, 194],
+           stack: 'Male'
+       },
+       {
+           name: 'Female - Incheon',
+           data: [132088, 155895, 192760, 221250, 255601, 243374, 130406, 80763, 38005, 6057, 523],
+           stack: 'Female'
+       }
+   ]
+};
+var options = {
+      //...
+    series: {
+        stacked: 'normal'
+    }
+};
+tui.chart.columnChart(container, data, options);
+```
+
+![Group stacked bar chart](https://cloud.githubusercontent.com/assets/2888775/14137076/143d9bde-f6a1-11e5-818a-da6b24ad8031.png)
+
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-04-group-stacked-column-chart.html)_
+
 ***
 
 ### Creating a diverging chart
 Using ```series.diverging``` option, you can create a normal diverging chart that is like population distribution chart.<br>
-You can also use ```series.stacked``` option to create stacked diverging chart.
+If you use ```yAxis.align=center``` option, you can create diverging chart, which yAxis is placed at the center.
+And also use ```series.stacked``` option to create stacked diverging chart.
 
-#### Normal diverging bar Chart
+#### Diverging bar Chart
 
-The normal diverging chart uses the first and second elements in ```data.series```.<br>
+The diverging chart uses the first and second elements in ```data.series```.<br>
 Also, using two ```yAxis``` options, you can place Y axes the left and right.
 
 
@@ -137,6 +229,41 @@ tui.chart.barChart(container, data, options);
 
 * _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-04-diverging-bar-chart.html)_
 
+#### Diverging bar chart, which yAxis is placed at the center.
+If you set single yAxis option and setting ```yAxis.align``` to 'center', you can create diverging chart, which yAxis is placed at the center.
+
+##### Example
+
+```javascript
+//...
+var data = {
+    categories: ['100 ~', '90 ~ 99', '80 ~ 89', '70 ~ 79', '60 ~ 69', '50 ~ 59', '40 ~ 49', '30 ~ 39', '20 ~ 29', '10 ~ 19', '0 ~ 9'],
+    series: [
+        {
+            name: 'Male',
+            data: [3832, 38696, 395906, 1366738, 2482657, 4198869, 4510524, 3911135, 3526321, 2966126, 2362433]
+        },
+        {
+            name: 'Female',
+            data: [12550, 128464, 839761, 1807901, 2630336, 4128479, 4359815, 3743214, 3170926, 2724383, 2232516]
+        }
+    ]
+};
+var options = {
+      //...
+    yAxis: {
+        title: 'Age Group',
+        align: 'center'
+    },
+    series: {
+        diverging: true
+    }
+};
+tui.chart.barChart(container, data, options);
+```
+![Single yAxis Diverging Bar Chart](https://cloud.githubusercontent.com/assets/2888775/14136037/bac25112-f69b-11e5-8df1-dcd75bf9356c.png)
+
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-05-single-yaxis-diverging-bar-chart.html)_
 
 #### Stacked diverging column chart
 The stacked diverging chart is groupings based on the stack properties of ```data.series``` elements,
@@ -182,4 +309,4 @@ tui.chart.columnChart(container, data, options);
 ```
 ![Diverging Stacked Column Chart](https://cloud.githubusercontent.com/assets/2888775/13162206/95824e7c-d6e6-11e5-8b6b-3b729b8a9fe7.png)
 
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-04-stacked-diverging-column-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample02-05-stacked-diverging-column-chart.html)_
