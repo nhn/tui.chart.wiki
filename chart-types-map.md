@@ -59,16 +59,16 @@ var data = {
 
 ### Code table for map data
 
-|Map Name|File Name|Link|
-|---|---|---|
-|world|world.js|[Code table of World map](code-table-of-world-map)|
-|south-korea|south-korea.js|[Code table of South Korea map](code-table-of-south-korea-map)|
-|usa|usa.js|[Code table of USA map](code-table-of-usa-map)|
-|china|china.js|[Code table of China map](code-table-of-china-map)|
-|japan|japan.js|[Code table of Japan map](code-table-of-japan-map)|
-|singapore|singapore.js|[Code table of Singapore map](code-table-of-singapore-map)|
-|thailand|thailand.js|[Code table of Thailand map](code-table-of-thailand-map)|
-|taiwan|taiwan.js|[Code table of Taiwan map](code-table-of-taiwan-map)|
+|Map Name|File Name|Code Table Link|Sample Link|
+|---|---|---|:---:|
+|world|world.js|[Code table of World map](code-table-of-world-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-01-world-map-chart.html)|
+|south-korea|south-korea.js|[Code table of South Korea map](code-table-of-south-korea-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-02-south-korea-map-chart.html)|
+|usa|usa.js|[Code table of USA map](code-table-of-usa-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-03-usa-map-chart.html)|
+|china|china.js|[Code table of China map](code-table-of-china-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-04-china-map-chart.html)|
+|japan|japan.js|[Code table of Japan map](code-table-of-japan-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-05-japan-map-chart.html)|
+|singapore|singapore.js|[Code table of Singapore map](code-table-of-singapore-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-06-singapore-map-chart.html)|
+|thailand|thailand.js|[Code table of Thailand map](code-table-of-thailand-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-07-thailand-map-chart.html)|
+|taiwan|taiwan.js|[Code table of Taiwan map](code-table-of-taiwan-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-08-taiwan-map-chart.html)|
 
 
 ***
@@ -97,8 +97,6 @@ tui.chart.mapChart(container, data, options);
 ```
 
 ![Map Chart](https://cloud.githubusercontent.com/assets/2888775/12806980/6abdd4b6-cb4e-11e5-8214-bf77df4069d4.png)
-
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-01-map-chart.html)_
 
 ***
 
