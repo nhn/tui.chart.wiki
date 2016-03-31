@@ -16,7 +16,7 @@ bower install tui-chart
 Now, let's include the downloaded files.
 
 ### Include JS
-You can use following sample.
+
 ```html
 <!-- include libraries -->
 <script src="bower_components/tui-code-snippet/code-snippet.min.js"></script>
@@ -29,7 +29,7 @@ You can use following sample.
 ```
 
 ### Include CSS
-You can use following sample.
+
 ```html
 <!-- include application-chart.min.css -->
 <link rel="stylesheet" type="text/css" href="bower_components/tui-chart/dist/chart.min.css" />
@@ -38,8 +38,8 @@ You can use following sample.
 ## Create Chart
 
 If you complete the installation, now you can create a chart.
+The following example is creating a bar chart.
 
-The following example is creating a bar chart. (For a description of options, please see below.)
 ```javascript
 var container = document.getElementById('container-id'),
     data = {
