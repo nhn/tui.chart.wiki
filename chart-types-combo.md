@@ -72,7 +72,7 @@ tui.chart.comboChart(container, data);
 ```
 ![Combo Chart](https://cloud.githubusercontent.com/assets/2888775/13161281/1c107088-d6e0-11e5-9cb5-c1410ae77e43.png)
 
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample04-01-combo-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample06-01-combo-chart.html)_
 
 ***
 
@@ -99,6 +99,6 @@ tui.chart.comboChart(container, data, options);
 ```
 ![Combo Chart](https://cloud.githubusercontent.com/assets/2888775/13161259/faefa612-d6df-11e5-8e13-350434b7cf24.png)
 
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample04-01-combo-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample06-01-combo-chart.html)_
 
 ***

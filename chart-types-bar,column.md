@@ -35,7 +35,7 @@ var data = {
 
 #### Range data type
 
-Range data types are only available in the bar chart and column chart.<br>
+Range data type is used to represent the range of data.<br>
 If you follow this example, you can use range data.
 
 ```javascript

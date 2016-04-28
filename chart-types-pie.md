@@ -57,7 +57,7 @@ tui.chart.pieChart(container, data);
 ```
 ![Pie Chart](https://cloud.githubusercontent.com/assets/2888775/13131333/2390345e-d62e-11e5-892b-03fb7a8cf5f2.png)
 
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample05-01-pie-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-01-pie-chart.html)_
 
 ***
 
@@ -78,7 +78,7 @@ tui.chart.pieChart(container, data, options);
 ```
 ![Center Legend Pie Chart](https://cloud.githubusercontent.com/assets/2888775/13131315/03314216-d62e-11e5-90f2-4e37ac2ec11c.png)
 
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample05-02-legend-type-center-show-label-pie-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-02-legend-type-center-show-label-pie-chart.html)_
 
 ***
 
@@ -98,4 +98,4 @@ tui.chart.pieChart(container, data, options);
 ```
 ![Outer Legend Pie Chart](https://cloud.githubusercontent.com/assets/2888775/13131343/387cb7f2-d62e-11e5-8791-a71ab0bed651.png)
 
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample05-03-legend-type-outer-show-label-pie-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-03-legend-type-outer-show-label-pie-chart.html)_

@@ -31,6 +31,25 @@ var data = {
 };
 ```
 
+#### Range data type
+
+Range data type is used to represent the range of data.
+This type is available in the area chart.<br>
+If you follow this example, you can use range data.
+
+```javascript
+var data = {
+    categories: ['cate1', 'cate2', 'cate3'],
+    series: [
+        {
+            name: 'Legend1',
+            data: [[10, 20], [20, 30], [40, 60]]
+        },
+        //...
+    ]
+};
+```
+
 ***
 
 ### Creating a basic chart
@@ -88,6 +107,30 @@ tui.chart.areaChart(container, data, options);
 ```
 ![Stacked Area Chart](https://cloud.githubusercontent.com/assets/2888775/13161453/1d87cb5e-d6e1-11e5-82cc-7f1ba612a7a7.png)
 
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample06-02-stacked-area-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample04-02-stacked-area-chart.html)_
 
 ***
+
+### Creating a range area chart
+
+You can create range area chart by using range data type.
+
+```javascript
+//...
+var data = {
+    categories: ['Jan', 'Feb', 'Mar','Apr', 'May', 'June', 'July', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+    series: [
+        {
+            name: 'Seoul',
+            data: [[-8.3, 0.3], [-5.8, 3.1], [-0.6, 9.1], [5.8, 16.9], [11.5, 22.6], [16.6, 26.6], [21.2, 28.8], [21.8, 30.0], [15.8, 25.6], [8.3, 19.6], [1.4, 11.1], [-5.2, 3.2]]
+        }
+    ]
+};
+tui.chart.areaChart(container, data);
+```
+
+![Range area chart](https://cloud.githubusercontent.com/assets/2888775/14885919/0ea1c926-0d89-11e6-9a91-c7b4bc11b0fc.png)
+
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample04-03-range-area-chart.html)_
+
+
