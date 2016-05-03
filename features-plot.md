@@ -5,7 +5,7 @@
 
 ### Hiding line of plot area
 
-Using ```plot.lineLine``` option, you can hide line of plot area.
+Using ```plot.hideLine``` option, you can hide line of plot area.
 
 ##### Example
 
