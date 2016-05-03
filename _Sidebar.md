@@ -5,6 +5,7 @@
 * Chart Types
   * [Bar, Column chart](chart-types-bar,column)
   * [Line, Area chart](chart-types-line,area)
+  * [Bubble chart](chart-types-bubble)
   * [Combo chart](chart-types-combo)
   * [Pie chart](chart-types-pie)
   * [Map chart](chart-types-map)
@@ -14,5 +15,7 @@
   * [Axes](features-axes)
   * [Tooltip](features-tooltip)
   * [Legend](features-legend)
+  * [Circle legend](features-circle-legend)
+  * [Plot](features-plot)
   * [Table of supported options](table-of-supported-options)
 * [Theme](theme)

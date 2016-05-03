@@ -31,7 +31,7 @@ You should include map data(ex: ```dist/maps/world.js```) after include librarie
 Data type of map chart has been affected in map data.
 
 ```javascript
-var data = {
+var rawData = {
     series: [
         {
             code: 'KR',
@@ -79,7 +79,7 @@ var data = {
 
 ```javascript
 //...
-var data = {
+var rawData = {
     series: [
         {
             code: 'KR',
@@ -93,7 +93,7 @@ var options = {
     //...
     map: 'world'
 };
-tui.chart.mapChart(container, data, options);
+tui.chart.mapChart(container, rawData, options);
 ```
 
 ![Map Chart](https://cloud.githubusercontent.com/assets/2888775/12806980/6abdd4b6-cb4e-11e5-8214-bf77df4069d4.png)
@@ -136,7 +136,7 @@ You can use the custom map by setting the ```map``` option.
 ##### Example
 
 ```javascript
-var data = {
+var rawData = {
     series: [
         {
             code: 'MAP_CODE',
@@ -149,5 +149,5 @@ var options = {
     //...
     map: 'customMap'
 }
-tui.chart.mapChart(container, data, options);
+tui.chart.mapChart(container, rawData, options);
 ```

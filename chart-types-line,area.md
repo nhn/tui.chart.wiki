@@ -8,7 +8,7 @@
 Line chart and area chart use the default data type.
 
 ```javascript
-var data = {
+var rawData = {
     categories: ['cate1', 'cate2', 'cate3'],
     series: [
         {
@@ -38,7 +38,7 @@ This type is available in the area chart.<br>
 If you follow this example, you can use range data.
 
 ```javascript
-var data = {
+var rawData = {
     categories: ['cate1', 'cate2', 'cate3'],
     series: [
         {
@@ -80,7 +80,7 @@ var options = {
         spline: true
     }
 };
-tui.chart.lineChart(container, data, options);
+tui.chart.lineChart(container, rawData, options);
 ```
 ![Spline Line Chart](https://cloud.githubusercontent.com/assets/2888775/13161387/aed38e1e-d6e0-11e5-84f4-fbead6c6445b.png)
 
@@ -103,7 +103,7 @@ var options = {
         stacked: 'normal'
     }
 };
-tui.chart.areaChart(container, data, options);
+tui.chart.areaChart(container, rawData, options);
 ```
 ![Stacked Area Chart](https://cloud.githubusercontent.com/assets/2888775/13161453/1d87cb5e-d6e1-11e5-82cc-7f1ba612a7a7.png)
 
@@ -117,7 +117,7 @@ You can create range area chart by using range data type.
 
 ```javascript
 //...
-var data = {
+var rawData = {
     categories: ['Jan', 'Feb', 'Mar','Apr', 'May', 'June', 'July', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
     series: [
         {
@@ -126,7 +126,7 @@ var data = {
         }
     ]
 };
-tui.chart.areaChart(container, data);
+tui.chart.areaChart(container, rawData);
 ```
 
 ![Range area chart](https://cloud.githubusercontent.com/assets/2888775/14885919/0ea1c926-0d89-11e6-9a91-c7b4bc11b0fc.png)

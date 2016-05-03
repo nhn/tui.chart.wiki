@@ -11,7 +11,7 @@ Features of this data type, you will need to enter the data for each chart type.
 
 
 ```javascript
-var data = {
+var rawData = {
     categories: ['cate1', 'cate2', 'cate3'],
     series: {
         column: [
@@ -49,7 +49,7 @@ var data = {
 ##### Example
 
 ```javascript
-var data = {
+var rawData = {
     //...
     series: {
         column: [
@@ -68,7 +68,7 @@ var data = {
     }
 };
 //...
-tui.chart.comboChart(container, data);
+tui.chart.comboChart(container, rawData);
 ```
 ![Combo Chart](https://cloud.githubusercontent.com/assets/2888775/13161281/1c107088-d6e0-11e5-9cb5-c1410ae77e43.png)
 
@@ -95,7 +95,7 @@ var options = {
     }]
 };
 //...
-tui.chart.comboChart(container, data, options);
+tui.chart.comboChart(container, rawData, options);
 ```
 ![Combo Chart](https://cloud.githubusercontent.com/assets/2888775/13161259/faefa612-d6df-11e5-8e13-350434b7cf24.png)
 

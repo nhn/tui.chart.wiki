@@ -41,7 +41,7 @@ tui.chart.barChart(container, data, options);
 
 ***
 
-### Hideng checkbox of legend
+### Hiding checkbox of legend
 Using ```legend.hasCheckbox``` option, you can hide checkbox of legend.<br>
 The default value for this option is ```true``` and will be hidden when you set up ```false```.
 

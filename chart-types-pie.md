@@ -8,7 +8,7 @@
 The data type of the pie chart is simpler than the [basic data type](chart-types-bar,column#data-type).
 
 ```javascript
-var data = {
+var rawData = {
     series: [
         {
             name: 'Legend1',
@@ -43,7 +43,7 @@ var data = {
 ##### Example
 
 ```javascript
-var data = {
+var rawData = {
     categories: ['Browser'],
     series: [
         {
@@ -53,7 +53,7 @@ var data = {
         //...
     ]
 };
-tui.chart.pieChart(container, data);
+tui.chart.pieChart(container, rawData);
 ```
 ![Pie Chart](https://cloud.githubusercontent.com/assets/2888775/13131333/2390345e-d62e-11e5-892b-03fb7a8cf5f2.png)
 
@@ -74,7 +74,7 @@ var options = {
         align: 'center'
     }
 };
-tui.chart.pieChart(container, data, options);
+tui.chart.pieChart(container, rawData, options);
 ```
 ![Center Legend Pie Chart](https://cloud.githubusercontent.com/assets/2888775/13131315/03314216-d62e-11e5-90f2-4e37ac2ec11c.png)
 
@@ -94,7 +94,7 @@ var options = {
         align: 'outer'
     }
 };
-tui.chart.pieChart(container, data, options);
+tui.chart.pieChart(container, rawData, options);
 ```
 ![Outer Legend Pie Chart](https://cloud.githubusercontent.com/assets/2888775/13131343/387cb7f2-d62e-11e5-8791-a71ab0bed651.png)
 

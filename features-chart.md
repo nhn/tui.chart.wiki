@@ -35,19 +35,83 @@ var options = {
 
 ***
 
-### formatting values
+### Formatting for values
+Using ```chart.format``` option, you can format for rendering values.
 
-Using ```chart.format``` option, you can format about inserted values.<br>
-Kind of format are '1,000', '0011', '0.000'.
+#### Simple formatting
+If you set option to string like '1,000', '0011', '0.000', you can format like examples.
 
 ##### Example
 
 ```javascript
+// raw data
+var rawData = {
+    series: [
+        {
+            data: 9000
+        }
+    ]
+};
+
+// formatting to comma
 var options = {
   chart: {
-    format: '1,000' // '0011', '0.000'
+    format: '1,000'
   }
 };
+// 9,000
+
+
+// formatting to zero fill
+var options = {
+  chart: {
+    format: '01000'
+  }
+};
+// 09000
+
+// formatting to decimal point
+var options = {
+  chart: {
+    format: '0.00'
+  }
+};
+// 9000.00
+
+
+```
+
+#### Custom formatting
+If you set option to function, you can custom formatting for rendering value.
+
+##### Example
+
+```javascript
+// raw data
+var rawData = {
+    series: [
+        {
+            data: 9000
+        }
+    ]
+};
+
+// custom formatting
+// areaType is kind of rendered area like 'series', 'yAxis', 'xAxis', 'circleLegend', 'legend'
+// valueType is kind of value like 'value', 'x', 'y', 'r'. (default: value)
+var options = {
+  chart: {
+    format: function(value, areaType, valuetype) {
+        if (areaType === 'series') { // formatting at series area
+            formattedValue = tui.chart.renderUtil.formatToComma(value);
+        } else {
+            formattedValue = value;
+        }
+        return value;
+    }
+  }
+}
+
 ```
 
 ***

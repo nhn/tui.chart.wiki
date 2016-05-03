@@ -10,7 +10,7 @@ Bar chart and column chart use the default data type.
 #### Normal data type
 
 ```javascript
-var data = {
+var rawData = {
     categories: ['cate1', 'cate2', 'cate3'],
     series: [
         {
@@ -39,7 +39,7 @@ Range data type is used to represent the range of data.<br>
 If you follow this example, you can use range data.
 
 ```javascript
-var data = {
+var rawData = {
     categories: ['cate1', 'cate2', 'cate3'],
     series: [
         {
@@ -75,7 +75,7 @@ You can create range bar chart by using range data type.
 
 ```javascript
 //...
-var data = {
+var rawData = {
     categories: ['Jan', 'Feb', 'Mar','Apr', 'May', 'June', 'July', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
     series: [
         {
@@ -84,7 +84,7 @@ var data = {
         }
     ]
 };
-tui.chart.barChart(container, data);
+tui.chart.barChart(container, rawData);
 ```
 
 ![Range bar chart](https://cloud.githubusercontent.com/assets/2888775/14136752/66d94eee-f69f-11e5-9e40-5b58c071e74d.png)
@@ -111,7 +111,7 @@ var options = {
         stacked: 'normal'
     }
 };
-tui.chart.barChart(container, data, options);
+tui.chart.barChart(container, rawData, options);
 ```
 
 ![Stacked bar chart of normal type](https://cloud.githubusercontent.com/assets/2888775/13161327/60cfc75a-d6e0-11e5-9771-9c625c39d9eb.png)
@@ -131,7 +131,7 @@ var options = {
         stacked: 'percent'
     }
 };
-tui.chart.columnChart(container, data, options);
+tui.chart.columnChart(container, rawData, options);
 ```
 
 ![Stacked bar chart of percent type](https://cloud.githubusercontent.com/assets/2888775/13161350/7d84b504-d6e0-11e5-854f-f4672fdb4c36.png)
@@ -144,7 +144,7 @@ If you add the stack properties to the data, you can create group stacked chart.
 
 ```javascript
 //...
-var data = {
+var rawData = {
    categories: ["0 ~ 9", "10 ~ 19", "20 ~ 29", "30 ~ 39", "40 ~ 49", "50 ~ 59", "60 ~ 69", "70 ~ 79", "80 ~ 89", "90 ~ 99", "100 ~"],
    series: [
        {
@@ -175,7 +175,7 @@ var options = {
         stacked: 'normal'
     }
 };
-tui.chart.columnChart(container, data, options);
+tui.chart.columnChart(container, rawData, options);
 ```
 
 ![Group stacked bar chart](https://cloud.githubusercontent.com/assets/2888775/14137076/143d9bde-f6a1-11e5-818a-da6b24ad8031.png)
@@ -199,7 +199,7 @@ Also, using two ```yAxis``` options, you can place Y axes the left and right.
 
 ```javascript
 //...
-var data = {
+var rawData = {
     categories: ['100 ~', '90 ~ 99', '80 ~ 89', '70 ~ 79', '60 ~ 69', '50 ~ 59', '40 ~ 49', '30 ~ 39', '20 ~ 29', '10 ~ 19', '0 ~ 9'],
     series: [
         {
@@ -223,7 +223,7 @@ var options = {
         diverging: true
     }
 };
-tui.chart.barChart(container, data, options);
+tui.chart.barChart(container, rawData, options);
 ```
 ![Diverging Bar Chart](https://cloud.githubusercontent.com/assets/2888775/13161827/9dab5ef2-d6e3-11e5-9716-fe54b5acb864.png)
 
@@ -236,7 +236,7 @@ If you set single yAxis option and setting ```yAxis.align``` to 'center', you ca
 
 ```javascript
 //...
-var data = {
+var rawData = {
     categories: ['100 ~', '90 ~ 99', '80 ~ 89', '70 ~ 79', '60 ~ 69', '50 ~ 59', '40 ~ 49', '30 ~ 39', '20 ~ 29', '10 ~ 19', '0 ~ 9'],
     series: [
         {
@@ -259,7 +259,7 @@ var options = {
         diverging: true
     }
 };
-tui.chart.barChart(container, data, options);
+tui.chart.barChart(container, rawData, options);
 ```
 ![Single yAxis Diverging Bar Chart](https://cloud.githubusercontent.com/assets/2888775/14136037/bac25112-f69b-11e5-8df1-dcd75bf9356c.png)
 
@@ -273,7 +273,7 @@ and then uses the first and second group.
 
 ```javascript
 //...
-var data = {
+var rawData = {
    categories: ["0 ~ 9", "10 ~ 19", "20 ~ 29", "30 ~ 39", "40 ~ 49", "50 ~ 59", "60 ~ 69", "70 ~ 79", "80 ~ 89", "90 ~ 99", "100 ~"],
    series: [
        {
@@ -305,7 +305,7 @@ var options = {
         stacked: 'normal'
     }
 };
-tui.chart.columnChart(container, data, options);
+tui.chart.columnChart(container, rawData, options);
 ```
 ![Diverging Stacked Column Chart](https://cloud.githubusercontent.com/assets/2888775/13162206/95824e7c-d6e6-11e5-8b6b-3b729b8a9fe7.png)
 
