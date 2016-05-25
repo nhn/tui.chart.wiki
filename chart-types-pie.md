@@ -99,3 +99,25 @@ tui.chart.pieChart(container, rawData, options);
 ![Outer Legend Pie Chart](https://cloud.githubusercontent.com/assets/2888775/13131343/387cb7f2-d62e-11e5-8791-a71ab0bed651.png)
 
 * _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-03-legend-type-outer-show-label-pie-chart.html)_
+
+***
+
+### Changing size of radius
+
+If you using radiusRatio option, you can change size of radius for pie graph.<br>
+Value of radiusRatio option is ratio about max radius.<br>
+This option available donut chart.
+
+##### Example
+
+```javascript
+//...
+var options = {
+    series: {
+        radiusRatio: 0.5
+    }
+};
+tui.chart.pieChart(container, rawData, options);
+```
+
+![radiusRatio option](https://cloud.githubusercontent.com/assets/2888775/15539764/4246cb46-22bf-11e6-8c25-1ed9bff44bca.png)

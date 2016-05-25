@@ -1,12 +1,12 @@
-## Combo chart
-* This section describes how to create Combo chart with options.
+## Column & Line Combo chart
+* This section describes how to create column & line combo chart with options.
 * You can refer to the [Getting start](getting-start) for base installation of Toast UI Chart.
 
 ***
 
 ### Data type
 
-The data type of the combo chart is more complex than the [basic data type](chart-types-bar,column#data-type).<br>
+The data type of the column & line combo chart is one level deeper than the depth of [basic data type](chart-types-bar,column#data-type).
 Features of this data type, you will need to enter the data for each chart type.
 
 

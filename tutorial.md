@@ -4,8 +4,12 @@
   * [Bar, Column chart](chart-types-bar,column)
   * [Line, Area chart](chart-types-line,area)
   * [Bubble chart](chart-types-bubble)
-  * [Combo chart](chart-types-combo)
+  * [Scatter chart](chart-types-scatter)
+  * Combo chart
+    * [Column & Line](chart-types-column-line-combo)
+    * [Pie & Donut](chart-types-pie-donut-combo)
   * [Pie chart](chart-types-pie)
+  * [Donut chart](chart-types-donut)
   * [Map chart](chart-types-map)
 * Features
   * [Chart](features-chart)

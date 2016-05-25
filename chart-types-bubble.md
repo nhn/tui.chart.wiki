@@ -8,7 +8,7 @@
 Bubble chart use the coordinate data type.
 
 #### Coordinate data type
-Coordinate data type has values like x, y, r , and it optionally has a label value.
+Coordinate data type has x and y values, and it optionally has r or label values.
 
 
 ```javascript
