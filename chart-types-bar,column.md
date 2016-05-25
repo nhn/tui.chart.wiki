@@ -96,7 +96,7 @@ tui.chart.barChart(container, rawData);
 
 ### Creating a stacked chart
 
-You can create a stacked chart by setting the ```series.stacked``` option.<br>
+You can create a stacked chart by setting the ```series.stackType``` option.<br>
 The stacked chart has two types, 'normal' and 'percent'.
 
 #### Stacked bar chart of normal type
@@ -108,7 +108,7 @@ The stacked chart has two types, 'normal' and 'percent'.
 var options = {
       //...
     series: {
-        stacked: 'normal'
+        stackType: 'normal'
     }
 };
 tui.chart.barChart(container, rawData, options);
@@ -128,7 +128,7 @@ tui.chart.barChart(container, rawData, options);
 var options = {
       //...
     series: {
-        stacked: 'percent'
+        stackType: 'percent'
     }
 };
 tui.chart.columnChart(container, rawData, options);
@@ -172,7 +172,7 @@ var rawData = {
 var options = {
       //...
     series: {
-        stacked: 'normal'
+        stackType: 'normal'
     }
 };
 tui.chart.columnChart(container, rawData, options);
@@ -187,7 +187,7 @@ tui.chart.columnChart(container, rawData, options);
 ### Creating a diverging chart
 Using ```series.diverging``` option, you can create a normal diverging chart that is like population distribution chart.<br>
 If you use ```yAxis.align=center``` option, you can create diverging chart, which yAxis is placed at the center.
-And also use ```series.stacked``` option to create stacked diverging chart.
+And also use ```series.stackType``` option to create stacked diverging chart.
 
 #### Diverging bar Chart
 
@@ -302,7 +302,7 @@ var options = {
       //...
     series: {
         diverging: true,
-        stacked: 'normal'
+        stackType: 'normal'
     }
 };
 tui.chart.columnChart(container, rawData, options);

@@ -25,7 +25,7 @@ tui.chart.barChart(container, data, options);
 
 ### Hiding legend
 
-Using ```legend.hidden``` option, you can hide legend.
+Using ```legend.visible``` option, you can hide legend.
 
 ##### Example
 
@@ -33,7 +33,7 @@ Using ```legend.hidden``` option, you can hide legend.
 //...
 var options = {
     legend: {
-        hidden: true
+        visible: false
     }
 };
 tui.chart.barChart(container, data, options);
@@ -42,7 +42,7 @@ tui.chart.barChart(container, data, options);
 ***
 
 ### Hiding checkbox of legend
-Using ```legend.hasCheckbox``` option, you can hide checkbox of legend.<br>
+Using ```legend.showCheckbox``` option, you can hide checkbox of legend.<br>
 The default value for this option is ```true``` and will be hidden when you set up ```false```.
 
 ##### Example
@@ -51,7 +51,7 @@ The default value for this option is ```true``` and will be hidden when you set 
 //...
 var options = {
     legend: {
-        hasCheckbox: false
+        showCheckbox: false
     }
 };
 tui.chart.barChart(container, data, options);

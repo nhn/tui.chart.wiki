@@ -199,14 +199,14 @@ tui.chart.registerTheme('newTheme', theme);
 #### Setting selection color of series.
 
 Using ```series.selectionColor``` property, you can set selection color of series.<br>
-This property is available when using ```series.hasSelection``` option.
+This property is available when using ```series.allowSelect``` option.
 
 ##### Example
 
 ```javascript
 var theme = {
     series: {
-        borderColor: 'brown'
+        selectionColor: 'brown'
     }
 };
 tui.chart.registerTheme('newTheme', theme);

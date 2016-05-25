@@ -5,7 +5,7 @@
 
 ### Hiding circle legend
 
-Using ```circleLegend.hidden``` option, you can hide circle legend.
+Using ```circleLegend.visible``` option, you can hide circle legend.
 
 ##### Example
 
@@ -13,7 +13,7 @@ Using ```circleLegend.hidden``` option, you can hide circle legend.
 //...
 var options = {
     circleLegend: {
-        hidden: true
+        visible: false
     }
 };
 tui.chart.bubbleChart(container, data, options);

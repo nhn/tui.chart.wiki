@@ -49,7 +49,7 @@ tui.chart.barChart(container, data, options);
 
 ### Showing dot on series area
 
-Using ```series.hasDot``` option, you can show dot in the series area.<br>
+Using ```series.showDot``` option, you can show dot in the series area.<br>
 These option is available in the line, area chart.
 
 
@@ -60,7 +60,7 @@ These option is available in the line, area chart.
 var options = {
       //...
     series: {
-        hasDot: true
+        showDot: true
     }
 };
 tui.chart.lineChart(container, data, options);
@@ -72,9 +72,9 @@ tui.chart.lineChart(container, data, options);
 
 ***
 
-### Showing selection of series
+### Allow select of series
 
-Using ```series.hasSelection``` option, you can show selection of series.<br>
+Using ```series.allowSelect``` option, you can allow select of series.<br>
 The color of the selected series will be changed.
 
 ##### Example
@@ -84,7 +84,7 @@ The color of the selected series will be changed.
 var options = {
       //...
     series: {
-        hasSelection: true
+        allowSelect: true
     }
 };
 tui.chart.pieChart(container, data, options);

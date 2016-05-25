@@ -90,7 +90,7 @@ tui.chart.lineChart(container, rawData, options);
 
 ### Creating a stacked area chart
 
-You can create a stacked chart by setting the ```series.stacked``` option.<br>
+You can create a stacked chart by setting the ```series.stackType``` option.<br>
 The stacked chart has two types, 'normal' and 'percent'.
 
 ##### Example
@@ -100,7 +100,7 @@ The stacked chart has two types, 'normal' and 'percent'.
 var options = {
       //...
     series: {
-        stacked: 'normal'
+        stackType: 'normal'
     }
 };
 tui.chart.areaChart(container, rawData, options);
