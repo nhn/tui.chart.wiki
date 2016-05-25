@@ -61,14 +61,14 @@ var rawData = {
 
 |Map Name|File Name|Code Table Link|Sample Link|
 |---|---|---|:---:|
-|world|world.js|[Code table of World map](code-table-of-world-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample08-01-world-map-chart.html)|
-|south-korea|south-korea.js|[Code table of South Korea map](code-table-of-south-korea-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample08-02-south-korea-map-chart.html)|
-|usa|usa.js|[Code table of USA map](code-table-of-usa-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample08-03-usa-map-chart.html)|
-|china|china.js|[Code table of China map](code-table-of-china-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample08-04-china-map-chart.html)|
-|japan|japan.js|[Code table of Japan map](code-table-of-japan-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample08-05-japan-map-chart.html)|
-|singapore|singapore.js|[Code table of Singapore map](code-table-of-singapore-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample08-06-singapore-map-chart.html)|
-|thailand|thailand.js|[Code table of Thailand map](code-table-of-thailand-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample08-07-thailand-map-chart.html)|
-|taiwan|taiwan.js|[Code table of Taiwan map](code-table-of-taiwan-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample08-08-taiwan-map-chart.html)|
+|world|world.js|[Code table of World map](code-table-of-world-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample10-01-world-map-chart.html)|
+|south-korea|south-korea.js|[Code table of South Korea map](code-table-of-south-korea-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample10-02-south-korea-map-chart.html)|
+|usa|usa.js|[Code table of USA map](code-table-of-usa-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample10-03-usa-map-chart.html)|
+|china|china.js|[Code table of China map](code-table-of-china-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample10-04-china-map-chart.html)|
+|japan|japan.js|[Code table of Japan map](code-table-of-japan-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample10-05-japan-map-chart.html)|
+|singapore|singapore.js|[Code table of Singapore map](code-table-of-singapore-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample10-06-singapore-map-chart.html)|
+|thailand|thailand.js|[Code table of Thailand map](code-table-of-thailand-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample10-07-thailand-map-chart.html)|
+|taiwan|taiwan.js|[Code table of Taiwan map](code-table-of-taiwan-map)|[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample10-08-taiwan-map-chart.html)|
 
 
 ***
