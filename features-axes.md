@@ -21,6 +21,7 @@ var options = {
 };
 tui.chart.barChart(container, data, options);
 ```
+***
 
 ### Setting min, max at axis of value type
 
@@ -62,7 +63,9 @@ var options = {
 tui.chart.columnChart(container, data, options);
 ```
 
-### To display the axis label sparsely in the X axis?
+***
+
+### How to display the axis label sparsely in the X axis?
 
 Using ```xAxis.labelInterval``` option, you can display the axis label sparsely.<br>
 This option is available in the column , line, area , combo chart.
@@ -78,3 +81,45 @@ var options = {
 };
 tui.chart.columnChart(container, data, options);
 ```
+
+***
+
+### How to not rotated label of x axis?
+
+Label of x axis is rotated, when a width for label is wider than the width of the rendering area.<br>
+If you do not want rotating label of x axis, you can use ```xAxis.rotateLabel``` option.
+
+##### Example
+
+``` javascript
+//...
+var options = {
+    xAxis: {
+        rotateLabel: false
+    }
+};
+tui.chart.columnChart(container, data, options);
+```
+
+![rotateLabel option](https://cloud.githubusercontent.com/assets/2888775/15560313/649adae6-2325-11e6-89d9-fcae657277b2.png)
+
+***
+
+### How to not rotated title of y axis?
+
+Title of y axis is rotated, when rendering.<br>
+If you do not want rotating title of y axis, you can use ```yAxis.rotateTitle``` option.
+
+##### Example
+
+``` javascript
+//...
+var options = {
+    yAxis: {
+        rotateTitle: false
+    }
+};
+tui.chart.columnChart(container, data, options);
+```
+
+![rotateTitle option](https://cloud.githubusercontent.com/assets/2888775/15560163/ea8343d4-2323-11e6-9f30-1611bd50686a.png)
