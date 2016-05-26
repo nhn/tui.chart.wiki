@@ -1,6 +1,6 @@
 ## Column & Line Combo chart
 * This section describes how to create column & line combo chart with options.
-* You can refer to the [Getting start](getting-start) for base installation of Toast UI Chart.
+* You can refer to the [Getting started](getting-started) for base installation of Toast UI Chart.
 
 ***
 

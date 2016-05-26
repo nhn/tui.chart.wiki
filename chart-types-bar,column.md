@@ -1,6 +1,6 @@
 ## Bar chart and column chart
 * This section describes how to create bar chart and column chart with options.
-* You can refer to the [Getting start](getting-start) for base installation of Toast UI Chart.
+* You can refer to the [Getting started](getting-started) for base installation of Toast UI Chart.
 
 ***
 

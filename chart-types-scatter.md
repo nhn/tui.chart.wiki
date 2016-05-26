@@ -1,6 +1,6 @@
 ## Scatter chart
 * This section describes how to create scatter chart with options.
-* You can refer to the [Getting start](getting-start) for base installation of Toast UI Chart.
+* You can refer to the [Getting started](getting-started) for base installation of Toast UI Chart.
 
 ***
 
