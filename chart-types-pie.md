@@ -121,7 +121,7 @@ tui.chart.pieChart(container, rawData, options);
 
 ![Donut Chart](https://cloud.githubusercontent.com/assets/2888775/15539508/e81745fc-22bd-11e6-9631-21e7a834ecb4.png)
 
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-01-pie-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-04-donut-chart.html)_
 
 ***
 
@@ -174,4 +174,4 @@ tui.chart.pieChart(container, rawData, options);
 
 ![Semi Circle Donut Chart](https://cloud.githubusercontent.com/assets/2888775/15539472/b105dd62-22bd-11e6-8598-97d446035f60.png)
 
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample08-02-semi-circle-donut-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-05-semi-circle-donut-chart.html)_
