@@ -9,7 +9,6 @@
     * [Column & Line](chart-types-column-line-combo)
     * [Pie & Donut](chart-types-pie-donut-combo)
   * [Pie chart](chart-types-pie)
-  * [Donut chart](chart-types-donut)
   * [Map chart](chart-types-map)
 * Features
   * [Chart](features-chart)
