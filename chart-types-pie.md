@@ -102,11 +102,10 @@ tui.chart.pieChart(container, rawData, options);
 
 ***
 
-### Changing size of radius
+### Creating a donut chart
 
-If you using radiusRatio option, you can change size of radius for pie graph.<br>
-Value of radiusRatio option is ratio about max radius.<br>
-This option available donut chart.
+If you using radiusRange option, you can creating a donut chart.<br>
+radiusRange option is an array type having a percentage value.
 
 ##### Example
 
@@ -114,10 +113,65 @@ This option available donut chart.
 //...
 var options = {
     series: {
-        radiusRatio: 0.5
+        radiusRange: ['70%', '100%']
+    }
+};
+tui.chart.pieChart(container, rawData, options);
+```
+
+![Donut Chart](https://cloud.githubusercontent.com/assets/2888775/15539508/e81745fc-22bd-11e6-9631-21e7a834ecb4.png)
+
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-01-pie-chart.html)_
+
+***
+
+### Changing size of radius
+
+Also, if you using radiusRange option, you can change size of radius for pie graph.<br>
+
+
+##### Example
+
+```javascript
+//...
+var options = {
+    series: {
+        radiusRange: ['50%']
     }
 };
 tui.chart.pieChart(container, rawData, options);
 ```
 
 ![radiusRatio option](https://cloud.githubusercontent.com/assets/2888775/15539764/4246cb46-22bf-11e6-8c25-1ed9bff44bca.png)
+
+***
+
+### Semi circle pie chart
+
+If you using startAngle and endAngle options, you can make semi circle chart.
+
+##### Example
+
+```javascript
+var rawData = {
+    categories: ['Browser'],
+    series: [
+        {
+            name: 'Chrome',
+            data: 46.02
+        },
+        //...
+    ]
+};
+var options = {
+    series: {
+        startAngle: -90,
+        endAngle: 90
+    }
+}
+tui.chart.pieChart(container, rawData, options);
+```
+
+![Semi Circle Donut Chart](https://cloud.githubusercontent.com/assets/2888775/15539472/b105dd62-22bd-11e6-8598-97d446035f60.png)
+
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample08-02-semi-circle-donut-chart.html)_

@@ -12,8 +12,12 @@ Features of this data type, you will need to enter the data for each chart type.
 ```javascript
 var rawData = {
     categories: ['cate1', 'cate2', 'cate3'],
+    seriesAlias: {
+        pie1: 'pie'
+        donut1: 'pie'
+    },
     series: {
-        pie: [
+        pie1: [
             {
                 name: 'Legend1',
                 data: 20
@@ -31,7 +35,7 @@ var rawData = {
                 data: 80
             }
         ],
-        donut: [
+        donut1: [
             {
                 name: 'Legend5',
                 data: 10
@@ -62,15 +66,19 @@ var rawData = {
 ```javascript
 var rawData = {
     //...
+    seriesAlias: {
+        pie1: 'pie'
+        donut1: 'pie'
+    },
     series: {
-        pie: [
+        pie1: [
             {
                 name: 'Chrome',
                 data: 40
             },
             //...
         ],
-        donut: [
+        donut1: [
             {
                 name: 'Chrome 1',
                 data: 30
@@ -87,4 +95,4 @@ tui.chart.comboChart(container, rawData);
 ```
 ![Pie & Donut Combo Chart](https://cloud.githubusercontent.com/assets/2888775/15540328/a7c51ac0-22c1-11e6-8727-224089a3f762.png)
 
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample09-02-pie-donut-combo-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample08-02-pie-donut-combo-chart.html)_
