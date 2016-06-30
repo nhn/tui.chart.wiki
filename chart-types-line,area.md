@@ -157,7 +157,7 @@ tui.chart.areaChart(container, rawData, options);
 ### Automatically adjusting count of tick
 
 
-If you use a lot of data, you will be difficult to read the label of x-axis.
+If you use a lot of data, you will be difficult to read the label of x-axis.<br>
 In this case, you can adjusting count of tick by using ```tickInterval=auto``` option.
 
 ```javascript
