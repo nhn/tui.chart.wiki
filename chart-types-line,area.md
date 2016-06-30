@@ -133,4 +133,103 @@ tui.chart.areaChart(container, rawData);
 
 * _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample04-03-range-area-chart.html)_
 
+***
 
+### Zoom by mouse drag
+
+If you use ```zoomable``` option, you can zoom by mouse drag.
+
+```javascript
+var options = {
+    series: {
+        zoomable: true;
+    }
+}
+tui.chart.areaChart(container, rawData, options);
+```
+
+![zoomable](https://cloud.githubusercontent.com/assets/2888775/16506811/04a66cb6-3f60-11e6-985d-31b8c5f2ba30.gif)
+
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample04-04-area-autotick-zoomable-chart.html)_
+
+***
+
+### Automatically adjusting count of tick
+
+
+If you use a lot of data, you will be difficult to read the label of x-axis.
+In this case, you can adjusting count of tick by using ```tickInterval=auto``` option.
+
+```javascript
+var options = {
+    xAxis: {
+        tickInterval: 'auto';
+    }
+}
+tui.chart.areaChart(container, rawData, options);
+```
+
+![tickInterval=auto](https://cloud.githubusercontent.com/assets/2888775/16507456/d2e7fbb8-3f64-11e6-9390-82c3e81fa92e.png)
+
+***
+
+### Dynamically adding data
+
+You can use the ```addData``` API to add data, it is reflected in the graph in real time.
+
+```javascript
+var rawData = {
+    series: [
+        {
+            name: 'Legend1',
+            data: [1, 2, 3]
+        },
+        {
+            name: 'Legend1',
+        data: [4, 5, 6]
+        }
+    ]
+};
+var chart = tui.chart.lineChart(container, data, options);
+
+chart.on('load', function() {
+    chart.addData('category', [7, 8]);
+    // [1, 2, 3] ==> [1, 2, 3, 7]
+    // [4, 5, 6] ==> [4, 5, 6, 8]
+});
+```
+
+![dynamic data](https://cloud.githubusercontent.com/assets/2888775/16507586/d6664b36-3f65-11e6-8357-497936e794bc.gif)
+
+And if you use ```shifting``` option, your graph is will be moving to left.
+
+```javascript
+var rawData = {
+    series: [
+        {
+            name: 'Legend1',
+            data: [1, 2, 3]
+        },
+        {
+            name: 'Legend1',
+            data: [4, 5, 6]
+        }
+    ]
+};
+var options = {
+    series: {
+        shifting: true
+    }
+}
+var chart = tui.chart.lineChart(container, data, options);
+
+chart.on('load', function() {
+    chart.addData('category', [7, 8]);
+    // [1, 2, 3] ==> [2, 3, 7]
+    // [4, 5, 6] ==> [5, 6, 8]
+});
+
+```
+![shifting](https://cloud.githubusercontent.com/assets/2888775/16507706/df00a3d0-3f66-11e6-90e5-f5ead2ce0338.gif)
+
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample11-01-dynamic-data-shifting-chart.html)_

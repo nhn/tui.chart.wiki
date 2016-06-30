@@ -41,7 +41,7 @@ var rawData = {
 ***
 
 ### Creating a basic chart
-A bubble chart displays three dimensions of data.
+A scatter chart is a type of chart that displays values for typically two variables for a set of data.
 
 ##### Example
 

@@ -12,6 +12,7 @@
     * [Pie & Donut](chart-types-pie-donut-combo)
   * [Pie chart](chart-types-pie)
   * [Map chart](chart-types-map)
+  * [Heatmap chart](chart-types-heatmap)
 * Features
   * [Chart](features-chart)
   * [Series](features-series)
