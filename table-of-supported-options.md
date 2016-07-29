@@ -2,6 +2,20 @@
 
 For more information about options, refer to the [API documentation](https://nhnent.github.io/tui.chart/latest).
 
+* [```chart``` options](#chart-options)
+* [```xAxis``` options](#xAxis-options)
+* [```yAxis``` options](#yAxis-options)
+* [```series``` options for all charts](#series-options-for-all-charts)
+* [```series``` options for bar type charts](#series-options-for-bar-type-charts)
+* [```series``` options for line type charts](#series-options-for-line-type-charts)
+* [```series``` options for pie type charts](#series-options-for-pie-type-charts)
+* [```series``` options for treemap chart](#series-options-for-treemap-chart)
+* [```tooltip``` options](#tooltip-options)
+* [etc. options](#etc-options)
+
+
+***
+
 ### ```chart``` options
 
 ```javascript
@@ -89,7 +103,7 @@ var options = {
 
 ***
 
-### ```series``` options for all chart
+### ```series``` options for all charts
 
 ```javascript
 var options = {
@@ -276,10 +290,6 @@ var options = {
 |Area|X|O|
 |Bubble|O|O|
 |Scatter|X|O|
-|Pie|X|X|
 |Column&Line Combo|X|O|
 |Pie&Donut Combo|X|X|
 |Line&Area Combo|X|O|
-|Map|X|X|
-|Heatmap|X|X|
-|Treemap|X|X|
