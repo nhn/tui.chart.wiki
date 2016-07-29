@@ -3,8 +3,8 @@
 For more information about options, refer to the [API documentation](https://nhnent.github.io/tui.chart/latest).
 
 * [```chart``` options](#chart-options)
-* [```xAxis``` options](#xAxis-options)
-* [```yAxis``` options](#yAxis-options)
+* [```xAxis``` options](#xaxis-options)
+* [```yAxis``` options](#yaxis-options)
 * [```series``` options for all charts](#series-options-for-all-charts)
 * [```series``` options for bar type charts](#series-options-for-bar-type-charts)
 * [```series``` options for line type charts](#series-options-for-line-type-charts)
