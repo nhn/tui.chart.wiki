@@ -1,4 +1,4 @@
-## Table of supported options.
+## Table of supported options
 
 For more information about options, refer to the [API documentation](https://nhnent.github.io/tui.chart/latest).
 
