@@ -93,7 +93,7 @@ var options = {
 
 ```javascript
 var options = {
-    yAxis: {
+    series: {
         showLabel: true, // whether show label or not
         allowSelect: true // whether allow select or not
     }
@@ -122,7 +122,7 @@ var options = {
 
 ```javascript
 var options = {
-    yAxis: {
+    series: {
         stackType: 'normal', // stack type ('normal' or 'percent')
         diverging: true, // whether diverging chart or not
         barWidth: 20 // bar width
@@ -142,10 +142,10 @@ var options = {
 
 ```javascript
 var options = {
-    yAxis: {
+    series: {
         showDot: true, // whether show dot or not
-        spline: true // whether spline chart or not
-        zoomable: true // whether can zoom by mouse drag or not
+        spline: true, // whether spline chart or not
+        zoomable: true, // whether can zoom by mouse drag or not
         shifting: true // whether moving to left or not, when dynamically adding data
     }
 };
@@ -164,9 +164,9 @@ var options = {
 
 ```javascript
 var options = {
-    yAxis: {
+    series: {
         radiusRange: ['50%', '90%'], // range of radius
-        startAngle: 0 // start angle
+        startAngle: 0, // start angle
         endAngle: 90 // end angle
     }
 };
@@ -182,7 +182,7 @@ var options = {
 
 ```javascript
 var options = {
-    yAxis: {
+    series: {
         useLeafLabel: true, // whether use label of leaf node or not
         useColorValue: true // whether use colorValue or not
     }
@@ -199,7 +199,7 @@ var options = {
 
 ```javascript
 var options = {
-    yAxis: {
+    tooltip: {
         grouped: true, // whether group tooltip or not
         align: 'top', // toolip align
         position: {left: 10, top: -20} // relative position of tooltip
@@ -229,7 +229,7 @@ var options = {
 
 ```javascript
 var options = {
-    yAxis: {
+    legend: {
         align: 'top', // legend align
         visible: true, // whether visible or not
         showCheckbox: true // whether show checkbox or not
