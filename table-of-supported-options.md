@@ -42,7 +42,7 @@ var options = {
         max: 100, // maximum tick value,
         labelInterval: 2, // interval for representing label
         tickInterval: 'auto', // automatically adjusting count of tick
-        rotateLabel: false // not want rotating label
+        rotateLabel: false // whether rotate label or not
     }
 };
 ```
@@ -70,7 +70,7 @@ var options = {
         align: 'center', // yAxis align
         min: 0, // minimal tick value
         max: 100, // maximum tick value
-        rotateTitle: false // not want rotating title
+        rotateTitle: false // whether rotate title or not
     }
 };
 ```
