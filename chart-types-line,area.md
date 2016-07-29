@@ -150,7 +150,7 @@ tui.chart.areaChart(container, rawData, options);
 
 ![zoomable](https://cloud.githubusercontent.com/assets/2888775/16506811/04a66cb6-3f60-11e6-985d-31b8c5f2ba30.gif)
 
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample04-04-area-autotick-zoomable-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample04-04-autotick-zoomable-area-chart.html)_
 
 ***
 
@@ -232,4 +232,4 @@ chart.on('load', function() {
 ```
 ![shifting](https://cloud.githubusercontent.com/assets/2888775/16507706/df00a3d0-3f66-11e6-90e5-f5ead2ce0338.gif)
 
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample11-01-dynamic-data-shifting-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample12-01-dynamic-data-shifting-chart.html)_
