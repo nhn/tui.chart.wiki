@@ -153,6 +153,6 @@ var options = {
 tui.chart.treemapChart(container, rawData, options);
 ```
 
-![Treemap chart](https://cloud.githubusercontent.com/assets/2888775/17206153/5f5c1324-54e9-11e6-8786-c5981d64c2e6.gif)
+![Treemap chart](https://cloud.githubusercontent.com/assets/2888775/17205783/69bdd070-54e7-11e6-8c53-18fdc337381e.gif)
 
 * _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample11-02-color-value-treemap-chart.html)_
