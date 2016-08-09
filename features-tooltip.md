@@ -3,10 +3,9 @@
 
 ***
 
-### To align the tooltip
+### Tooltip align
 
 Using ```tooltip.align``` option, you can set base position.<br>
-The default option of the bar chart is set to 'center bottom', the rest of the charts are to 'center top'.
 
 ##### Example
 
@@ -24,7 +23,7 @@ tui.chart.barChart(container, data, options);
 
 ### Tooltip positioning
 
-Using ```tooltip.position``` option, you can set position of tooltip.
+Using ```tooltip.position``` option, you can set relative position of tooltip.
 
 ##### Example
 
@@ -68,11 +67,11 @@ tui.chart.lineChart(container, data, options);
 ### Setting template of tooltip
 
 Using ```tooltip.template``` option, you can change template of tooltip.<br>
-This option can be set to function, and must return an HTML.
+This option can be set to function, and must returns HTML string.
 
 #### Setting template of basic tooltip
 
-The basic tooltip template receives the category and item(```{value: String, legend: String}```) information. 
+The basic tooltip template receives category and item(```{value: String, legend: String}```) information.
 
 ##### Example
 
@@ -92,7 +91,7 @@ tui.chart.lineChart(container, data, options);
 
 #### Setting template of group tooltip
 
-The group tooltip template receives the category and items(```Array.<{value: String, legend: String}>```) information.
+The group tooltip template receives category and items(```Array.<{value: String, legend: String}>```) information.
 
 ##### Example
 
@@ -115,9 +114,9 @@ tui.chart.lineChart(container, data, options);
 
 ***
 
-### Dynamically change the position of the tooltip
+### Dynamically change position of tooltip
 
-Using some user event(```.beforeShowTooltip```, ```.afterShowTooltip```) and some method(```.setTooltipPosition```, ```.resetTooltipPosition```), you can dynamically change the position of the tooltip.
+Using some user event(```.beforeShowTooltip```, ```.afterShowTooltip```) and some method(```.setTooltipPosition```, ```.resetTooltipPosition```), you can dynamically change position of tooltip.
 
 ##### Example
 

@@ -162,7 +162,7 @@ tui.chart.registerTheme('newTheme', theme);
 
 ***
 
-### Setting theme of series area, except map chart
+### Setting theme of series area, except map and heatmap charts
 
 You can set series colors, border color, selection color.
 
@@ -214,7 +214,7 @@ tui.chart.registerTheme('newTheme', theme);
 
 ***
 
-### Setting theme of series area in map chart.
+### Setting theme of series area at map, heatmap and treemap charts
 
 You can set start color, end color, mouseover color.
 

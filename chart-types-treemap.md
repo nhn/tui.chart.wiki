@@ -117,10 +117,10 @@ tui.chart.treemapChart(container, rawData, options);
 
 ***
 
-### Using ```colorValue``` and ```useColorValue``` option
+### Using ```colorValue``` property and ```useColorValue``` option
 
 ```value``` data is representing to size, but ```colorValue``` data is representing to color.<br>
-If you apply ```colorValue```, you can use ```useColorValue``` option.
+If you apply ```colorValue``` property, you can use ```useColorValue``` option.
 
 ```javascript
 var rawData = {

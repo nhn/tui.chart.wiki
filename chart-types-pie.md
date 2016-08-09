@@ -148,7 +148,7 @@ tui.chart.pieChart(container, rawData, options);
 
 ### Semi circle pie chart
 
-If you using startAngle and endAngle options, you can make semi circle chart.
+If you using ```startAngle``` and ```endAngle``` options with ```radiusRange``` option, you can make semi circle chart.
 
 ##### Example
 
@@ -166,7 +166,8 @@ var rawData = {
 var options = {
     series: {
         startAngle: -90,
-        endAngle: 90
+        endAngle: 90,
+        radiusRange": ['60%', '100%']
     }
 }
 tui.chart.pieChart(container, rawData, options);

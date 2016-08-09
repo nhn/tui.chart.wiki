@@ -23,14 +23,12 @@ tui.chart.barChart(container, data, options);
 ```
 ***
 
-### Setting min, max at axis of value type
-
-X axis is value type at only bar chart, but Y axis is value type at column, line, area, combo chart.
+### Setting min, max
  
 #### Setting min, max at X axis
 
 Using ```xAxis.min```, ```xAxis.max``` options, you can set about minimum or maximum value of X axis.
-These options are available only in the bar chart.
+These options are available in bar and heatmap charts.
 
 ##### Example
 
@@ -48,7 +46,7 @@ tui.chart.barChart(container, data, options);
 #### Setting min, max at Y axis
 
 Using ```yAxis.min```, ```yAxis.max``` options, you can set about minimum or maximum value of Y axis.
-These options are available in the column , line, area , combo chart.
+These options are available in column, line, area, heatmap and combo charts.
 
 ##### Example
 
@@ -68,7 +66,7 @@ tui.chart.columnChart(container, data, options);
 ### How to display the axis label sparsely in the X axis?
 
 Using ```xAxis.labelInterval``` option, you can display the axis label sparsely.<br>
-This option is available in the column , line, area , combo chart.
+This option is available in column, line, area and combo charts.
 
 ##### Example
 

@@ -101,7 +101,7 @@ var rawData = {
 // valueType is kind of value like 'value', 'x', 'y', 'r'. (default: value)
 var options = {
   chart: {
-    format: function(value, areaType, valuetype) {
+    format: function(value, chartType, areaType, valuetype) {
         if (areaType === 'series') { // formatting at series area
             formattedValue = tui.chart.renderUtil.formatToComma(value);
         } else {

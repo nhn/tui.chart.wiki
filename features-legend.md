@@ -6,8 +6,7 @@
 ### Changing legend align
 
 Using ```legend.align``` option, you can change align of legend.<br>
-Kind of align options are 'top', 'bottom', 'left', 'right'.<br>
-The [pie chart](create-pie-chart#displaying-a-legend-label-to-each-center-of-a-piece-of-the-pie-graph) can be used in addition to the type of option values ​​, such as the 'center', 'outer'.
+Kind of align option values are 'top', 'bottom', 'left' and 'right'.<br>
 
 ##### Example
 
@@ -43,7 +42,7 @@ tui.chart.barChart(container, data, options);
 
 ### Hiding checkbox of legend
 Using ```legend.showCheckbox``` option, you can hide checkbox of legend.<br>
-The default value for this option is ```true``` and will be hidden when you set up ```false```.
+Default value for this option is ```true``` and will be hidden when you set up ```false```.
 
 ##### Example
 

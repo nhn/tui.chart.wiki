@@ -50,7 +50,7 @@ tui.chart.barChart(container, data, options);
 ### Showing dot on series area
 
 Using ```series.showDot``` option, you can show dot in the series area.<br>
-These option is available in the line, area chart.
+This option is available in the line, area charts.
 
 
 ##### Example

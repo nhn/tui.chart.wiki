@@ -5,9 +5,11 @@
 ***
 
 ### Data type
-Bar chart and column chart use the default data type.
+Bar chart and column chart use the basic and range data type.
 
-#### Normal data type
+#### Basic data type
+
+Basic data type is default type for Toast UI Chart.
 
 ```javascript
 var rawData = {
@@ -51,8 +53,6 @@ var rawData = {
 };
 ```
 
-
-
 ***
 
 ### Creating a basic chart
@@ -69,9 +69,9 @@ tui.chart.columnChart(container, data);
 
 ***
 
-### Creating a range bar chart
+### Creating a range chart
 
-You can create range bar chart by using range data type.
+You can create range chart by using range data type.
 
 ```javascript
 //...
@@ -119,7 +119,7 @@ tui.chart.barChart(container, rawData, options);
 * _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-03-normal-stacked-bar-chart.html)_
 
 
-#### Stacked bar chart of percent type
+#### Stacked column chart of percent type
 
 ##### Example
 
@@ -140,7 +140,7 @@ tui.chart.columnChart(container, rawData, options);
 
 #### Group stacked column chart
 
-If you add the stack properties to the data, you can create group stacked chart.
+If you add the ```stack``` properties to the data, you can create group stacked chart.
 
 ```javascript
 //...

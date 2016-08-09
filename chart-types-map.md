@@ -7,7 +7,7 @@
 ### How to include map data
 
 Map chart should include the map data, unlike other charts.<br>
-Map data provided by default are stored in a 'dist / maps' folder.<br>
+Map data provided by default are stored in a 'dist/maps' folder.<br>
 You should include map data(ex: ```dist/maps/world.js```) after include libraries and ```chart.min.js```.
 
 > If you want register custom map, refer to the bottom.
@@ -104,7 +104,7 @@ tui.chart.mapChart(container, rawData, options);
 
 #### Custom map registration
 
-You can register the custom map by using the ```tui.chart.registerMap```
+You can register custom map by using the ```tui.chart.registerMap```
 
 ##### Example
 
