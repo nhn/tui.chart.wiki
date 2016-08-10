@@ -76,7 +76,7 @@ tui.chart.comboChart(container, rawData);
 
 ***
 
-### How to using two yAxis
+### How to use two yAxis
 
 Using two ```yAxis``` options, you can place Y axes the left and right.
 

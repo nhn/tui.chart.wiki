@@ -63,35 +63,43 @@ tui.chart.pieChart(container, rawData);
 
 ### Displaying a legend label to each center of a piece in the pie graph
 
-If you set 'center' to series.align option, you can display a legend label to each center of a piece of the pie graph.
+If you set ```true``` to ```series.showLegend``` option and set 'center' to ```series.labelAlign``` option, you can display a legend label to each center of a piece of the pie graph.
 
 ##### Example
 
 ```javascript
 //...
 var options = {
+    series: {
+        showLegend: true,
+        labelAlign: 'center'
+    },
     legend: {
-        align: 'center'
+        visible: false
     }
 };
 tui.chart.pieChart(container, rawData, options);
 ```
 ![Center Legend Pie Chart](https://cloud.githubusercontent.com/assets/2888775/13131315/03314216-d62e-11e5-90f2-4e37ac2ec11c.png)
 
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-02-legend-type-center-show-label-pie-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-02-center-legend-pie-chart.html)_
 
 ***
 
 ### Displaying a legend label to outer of pie graph
-If you set 'outer' to ```series.align``` option, you can display a legend label to outer of pie graph.
+If you set 'outer' to ```series.labelAlign``` option, you can display a legend label to outer of pie graph.
 
 ##### Example
 
 ```javascript
 //...
 var options = {
+    series: {
+        showLegend: true,
+        labelAlign: 'outer'
+    },
     legend: {
-        align: 'outer'
+        visible: false
     }
 };
 tui.chart.pieChart(container, rawData, options);
@@ -104,8 +112,8 @@ tui.chart.pieChart(container, rawData, options);
 
 ### Creating a donut chart
 
-If you using radiusRange option, you can creating a donut chart.<br>
-radiusRange option is an array type having a percentage value.
+If you use ```radiusRange``` option, you can creating a donut chart.<br>
+```radiusRange``` option is an array type having a percentage value.
 
 ##### Example
 
@@ -127,7 +135,7 @@ tui.chart.pieChart(container, rawData, options);
 
 ### Changing size of radius
 
-Also, if you using radiusRange option, you can change size of radius for pie graph.<br>
+Also, if you set only first element at ```radiusRange``` option, you can change size of radius for pie graph.<br>
 
 
 ##### Example
@@ -148,7 +156,7 @@ tui.chart.pieChart(container, rawData, options);
 
 ### Semi circle pie chart
 
-If you using ```startAngle``` and ```endAngle``` options with ```radiusRange``` option, you can make semi circle chart.
+If you use ```startAngle```, ```endAngle``` options with ```radiusRange``` option, you can make semi circle chart.
 
 ##### Example
 
@@ -167,7 +175,7 @@ var options = {
     series: {
         startAngle: -90,
         endAngle: 90,
-        radiusRange": ['60%', '100%']
+        radiusRange: ['60%', '100%']
     }
 }
 tui.chart.pieChart(container, rawData, options);
