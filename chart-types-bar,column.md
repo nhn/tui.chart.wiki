@@ -263,7 +263,7 @@ tui.chart.barChart(container, rawData, options);
 ```
 ![Single yAxis Diverging Bar Chart](https://cloud.githubusercontent.com/assets/2888775/14136037/bac25112-f69b-11e5-8df1-dcd75bf9356c.png)
 
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-05-single-yaxis-diverging-bar-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-05-diverging-center-yaxis-bar-chart.html)_
 
 #### Stacked diverging column chart
 The stacked diverging chart is groupings based on the stack properties of ```data.series``` elements,

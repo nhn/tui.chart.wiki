@@ -106,7 +106,7 @@ tui.chart.pieChart(container, rawData, options);
 ```
 ![Outer Legend Pie Chart](https://cloud.githubusercontent.com/assets/2888775/13131343/387cb7f2-d62e-11e5-8791-a71ab0bed651.png)
 
-* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-03-legend-type-outer-show-label-pie-chart.html)_
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample07-03-outer-legend-pie-chart.html)_
 
 ***
 
