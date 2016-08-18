@@ -30,7 +30,7 @@ var rawData = {
 #### Range data type
 
 Range data type is used to represent the range of data.
-This type is available in the area chart.<br>
+This type is available in the area chart.
 If you follow this example, you can use range data.
 
 ```javascript
