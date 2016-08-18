@@ -14,24 +14,28 @@ Coordinate data type for scatter chart has only ```x``` and ```y``` values.
 var rawData = {
     series: [
         {
-            name: 'Legend1',
-            data: [{
-                x: 10,
-                y: 30
-            }, {
-                x: 20,
-                y: 20
-            }]
+            name: 'mail',
+            data: [
+                {x: 174, y: 65.6},
+                {x: 175.3, y: 71.8},
+                {x: 193.5, y: 80.7},
+                {x: 186.5, y: 72.6},
+                {x: 187.2, y: 78.8},
+                {x: 181.5, y: 74.8},
+                {x: 184, y: 86.4}
+            ]
         },
         {
-            name: 'Legend2',
-            data: [{
-                x: 5,
-                y: 60
-            }, {
-                x: 50,
-                y: 10
-            }]
+            name: 'femail',
+            data: [
+                {x: 161.2, y: 51.6},
+                {x: 167.5, y: 59},
+                {x: 159.5, y: 49.2},
+                {x: 157, y: 63},
+                {x: 155.8, y: 53.6},
+                {x: 170, y: 59},
+                {x: 159.1, y: 47.6}
+            ]
         }
     ]
 };

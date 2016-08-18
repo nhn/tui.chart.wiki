@@ -9,23 +9,15 @@ Line chart and area chart use the default data type.
 
 ```javascript
 var rawData = {
-    categories: ['cate1', 'cate2', 'cate3'],
+    categories: ['June', 'July', 'Aug', 'Sep', 'Oct', 'Nov'],
     series: [
         {
-            name: 'Legend1',
-            data: [20, 30, 50]
+            name: 'Budget',
+            data: [5000, 3000, 6000, 3000, 6000, 4000]
         },
         {
-            name: 'Legend2',
-            data: [40, 40, 60]
-        },
-        {
-            name: 'Legend3',
-            data: [60, 50, 10]
-        },
-        {
-            name: 'Legend4',
-            data: [80, 10, 70]
+            name: 'Income',
+            data: [8000, 1000, 7000, 2000, 5000, 3000]
         }
     ]
 };
@@ -39,11 +31,11 @@ If you follow this example, you can use range data.
 
 ```javascript
 var rawData = {
-    categories: ['cate1', 'cate2', 'cate3'],
+    categories: ['Jan', 'Feb', 'Mar','Apr', 'May', 'June', 'July', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
     series: [
         {
-            name: 'Legend1',
-            data: [[10, 20], [20, 30], [40, 60]]
+            name: 'Seoul',
+            data:  [[-8.3, 0.3], [-5.8, 3.1], [-0.6, 9.1], [5.8, 16.9], [11.5, 22.6], [16.6, 26.6], [21.2, 28.8], [21.8, 30.0], [15.8, 25.6], [8.3, 19.6], [1.4, 11.1], [-5.2, 3.2]]
         },
         //...
     ]
