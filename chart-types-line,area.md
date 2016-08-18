@@ -5,7 +5,11 @@
 ***
 
 ### Data type
-Line chart and area chart use the default data type.
+Line chart and area chart use the basic data type.
+
+#### Basic data type
+
+Basic data type is default type for Toast UI Chart.
 
 ```javascript
 var rawData = {

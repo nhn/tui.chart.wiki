@@ -2,22 +2,22 @@
 
 ## Download
 
-To use the Toast UI Chart you will need to download the chart source and associated libraries.
-This application is dependent on tui.code-snippet, tui.component-effects and Raphael.js.
+You should download Toast UI Chart files and associated libraries.
+This is dependent on tui.code-snippet, tui.component-effects and Raphael.js.
 
-#### Bower install
-Using the Bower, you can download them easily. The downloaded file will be saved in ```bower_components``` directory.
-If you want to know more about the Bower, please refer to the http://bower.io/.
+#### Install with Bower
+Using Bower, you can download them easily. The downloaded file will be saved in "bower_components" directory.
+If you want to know more about the Bower, please refer to the [http://bower.io/](http://bower.io/).
 ```
 bower install tui-chart
 ```
 
-## Installation
+## Include files
 Now, let's include the downloaded files.
 
-### Include JS
-
 ```html
+<!-- include application-chart.min.css -->
+<link rel="stylesheet" type="text/css" href="bower_components/tui-chart/dist/chart.min.css" />
 <!-- include libraries -->
 <script src="bower_components/tui-code-snippet/code-snippet.min.js"></script>
 <script src="bower_components/tui-component-effects/effects.min.js"></script>
@@ -28,16 +28,9 @@ Now, let's include the downloaded files.
 <script src="bower_components/tui-chart/dist/maps/world.js"></script>
 ```
 
-### Include CSS
-
-```html
-<!-- include application-chart.min.css -->
-<link rel="stylesheet" type="text/css" href="bower_components/tui-chart/dist/chart.min.css" />
-```
-
 ## Create Chart
 
-If you complete the installation, now you can create a chart.
+If you included files, now you can create a chart.
 The following example is creating a bar chart.
 
 ```javascript

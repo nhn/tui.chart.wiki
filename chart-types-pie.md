@@ -5,7 +5,7 @@
 ***
 
 ### Data type
-The data type of the pie chart is simpler than the [basic data type](chart-types-bar,column#data-type).
+The data type of the pie chart is simpler than the [basic data type](chart-types-bar,column#basic-data-type).
 
 ```javascript
 var rawData = {

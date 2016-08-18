@@ -6,7 +6,7 @@
 
 ### Data type
 
-The data type of the column & line combo chart is one level deeper than the depth of [basic data type](chart-types-bar,column#data-type).
+The data type of the column & line combo chart is one level deeper than the depth of [basic data type](chart-types-bar,column#basic-data-type).
 Features of this data type, you will need to enter the data for each chart type.
 
 
