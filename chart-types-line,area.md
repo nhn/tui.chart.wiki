@@ -175,27 +175,38 @@ tui.chart.areaChart(container, rawData, options);
 
 ### Dynamically adding data
 
-You can use the ```addData``` API to add data, it is reflected in the graph in real time.
+You can use the ```addData``` API to add data, it is reflected on the graph in real time.
 
 ```javascript
 var rawData = {
+    categories: ['18:40:10', '18:40:11', '18:40:12']
     series: [
         {
-            name: 'Legend1',
-            data: [1, 2, 3]
+            name: 'SiteA',
+            data: [110, 120, 130]
         },
         {
-            name: 'Legend1',
-        data: [4, 5, 6]
+            name: 'SiteB',
+            data: [140, 150, 160]
         }
     ]
 };
 var chart = tui.chart.lineChart(container, data, options);
 
 chart.on('load', function() {
-    chart.addData('category', [7, 8]);
-    // [1, 2, 3] ==> [1, 2, 3, 7]
-    // [4, 5, 6] ==> [4, 5, 6, 8]
+    chart.addData('18:40:13', [170, 180]);
+    // ['18:40:10', '18:40:11', '18:40:12'] ==> ['18:40:10', '18:40:11', '18:40:12', '18:40:13']
+    // [110, 120, 130] ==> [110, 120, 130, 170]
+    // [140, 150, 160] ==> [140, 150, 160, 180]
+
+    setTimout(function() {
+        chart.addData('18:40:14', [190, 200]);
+        // ['18:40:10', '18:40:11', '18:40:12', '18:40:13'] ==> ['18:40:10', '18:40:11', '18:40:12', '18:40:13', '18:40:14']
+        // [110, 120, 130, 170] ==> [110, 120, 130, 170, 190]
+        // [140, 150, 160, 180] ==> [140, 150, 160, 180, 200]
+    }, 1000);
+
+    //...
 });
 ```
 
@@ -205,14 +216,15 @@ And if you use ```shifting``` option, your graph is will be moving to left.
 
 ```javascript
 var rawData = {
+    categories: ['18:40:10', '18:40:11', '18:40:12']
     series: [
         {
-            name: 'Legend1',
-            data: [1, 2, 3]
+            name: 'SiteA',
+            data: [110, 120, 130]
         },
         {
-            name: 'Legend1',
-            data: [4, 5, 6]
+            name: 'SiteB',
+            data: [140, 150, 160]
         }
     ]
 };
@@ -224,9 +236,19 @@ var options = {
 var chart = tui.chart.lineChart(container, data, options);
 
 chart.on('load', function() {
-    chart.addData('category', [7, 8]);
-    // [1, 2, 3] ==> [2, 3, 7]
-    // [4, 5, 6] ==> [5, 6, 8]
+    chart.addData('18:40:13', [170, 180]);
+    // ['18:40:10', '18:40:11', '18:40:12'] ==> ['18:40:11', '18:40:12', '18:40:13']
+    // [110, 120, 130] ==> [120, 130, 170]
+    // [140, 150, 160] ==> [150, 160, 180]
+
+    setTimout(function() {
+        chart.addData('18:40:14', [190, 200]);
+        // ['18:40:11', '18:40:12', '18:40:13'] ==> ['18:40:12', '18:40:13', '18:40:14']
+        // [120, 130, 170] ==> [130, 170, 190]
+        // [150, 160, 180] ==> [160, 180, 200]
+    }, 1000);
+
+    //...
 });
 
 ```
