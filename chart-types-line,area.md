@@ -46,6 +46,36 @@ var rawData = {
 };
 ```
 
+#### Coordinate data type
+If you want represent Line and Area chart using non-contiguous data, you can use coordinate data type.
+
+```javascript
+var rawData = {
+    series: [
+        // x, y object type
+        {
+            name: 'SiteA',
+            data: [
+                {x: new Date('08/22/2016 10:00:00'), y: 202},
+                {x: '08/22/2016 10:05:00', y: 212},
+                {x: '08/22/2016 10:10:00', y: 222},
+                //...
+            ]
+        },
+        // Array type
+        {
+            name: 'SiteB',
+            data: [
+                ['08/22/2016 10:00:00', 312],
+                ['08/22/2016 10:10:00', 320],
+                ['08/22/2016 10:20:00', 295],
+                //...
+            ]
+        }
+    ]
+};
+```
+
 ***
 
 ### Creating a basic chart
@@ -64,7 +94,7 @@ tui.chart.areaChart(container, data);
 
 ### Creating a spline chart
 
-You can create a spline chart by setting the ```series.spline``` option.
+You can create a spline chart by setting the `series.spline` option.
 
 ##### Example
 
@@ -86,7 +116,7 @@ tui.chart.lineChart(container, rawData, options);
 
 ### Creating a stacked area chart
 
-You can create a stacked chart by setting the ```series.stackType``` option.<br>
+You can create a stacked chart by setting the `series.stackType` option.<br>
 The stacked chart has two types, 'normal' and 'percent'.
 
 ##### Example
@@ -131,9 +161,43 @@ tui.chart.areaChart(container, rawData);
 
 ***
 
+### Creating a coordinate data type line chart
+
+You can create line chart by using coordinate data type.
+
+```javascript
+var rawData = {
+    series: [
+        {
+            name: 'SiteA',
+            data: [
+                ['08/22/2016 10:00:00', 202],
+                ['08/22/2016 10:05:00', 212],
+                ['08/22/2016 10:10:00', 222],
+                //...
+            ]
+        },
+        {
+            name: 'SiteB',
+            data: [
+                ['08/22/2016 10:00:00', 312],
+                ['08/22/2016 10:10:00', 320],
+                ['08/22/2016 10:20:00', 295],
+                //...
+            ]
+        }
+    ]
+};
+```
+![coordinate data type line chart](https://github.nhnent.com/storage/user/429/files/95bfd7e6-6b66-11e6-96a6-fe642b96b39a)
+
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample03-03-coordinate-data-line-chart.html)_
+
+***
+
 ### Zoom by mouse drag
 
-If you use ```zoomable``` option, you can zoom by mouse drag.
+If you use `zoomable` option, you can zoom by mouse drag.
 
 ```javascript
 var options = {
@@ -171,7 +235,7 @@ tui.chart.areaChart(container, rawData, options);
 
 ### Dynamically adding data
 
-You can use the ```addData``` API to add data, it is reflected on the graph in real time.
+You can use the `addData` API to add data, it is reflected on the graph in real time.
 
 ```javascript
 var rawData = {
@@ -208,7 +272,7 @@ chart.on('load', function() {
 
 ![dynamic data](https://cloud.githubusercontent.com/assets/2888775/16507586/d6664b36-3f65-11e6-8357-497936e794bc.gif)
 
-And if you use ```shifting``` option, your graph is will be moving to left.
+And if you use `shifting` option, your graph is will be moving to left.
 
 ```javascript
 var rawData = {

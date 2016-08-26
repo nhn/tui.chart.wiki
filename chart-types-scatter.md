@@ -8,7 +8,7 @@
 Scatter chart use the coordinate data type.
 
 #### Coordinate data type
-Coordinate data type for scatter chart has ```x``` and ```y``` values.
+Coordinate data type for scatter chart has `x` and `y` values.
 
 ```javascript
 var rawData = {

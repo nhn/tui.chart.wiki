@@ -2,21 +2,21 @@
 
 For more information about options, refer to the [API documentation](https://nhnent.github.io/tui.chart/latest).
 
-* [```chart``` options](#chart-options)
-* [```xAxis``` options](#xaxis-options)
-* [```yAxis``` options](#yaxis-options)
-* [```series``` options for all charts](#series-options-for-all-charts)
-* [```series``` options for bar type charts](#series-options-for-bar-type-charts)
-* [```series``` options for line type charts](#series-options-for-line-type-charts)
-* [```series``` options for pie type charts](#series-options-for-pie-type-charts)
-* [```series``` options for treemap chart](#series-options-for-treemap-chart)
-* [```tooltip``` options](#tooltip-options)
+* [`chart` options](#chart-options)
+* [`xAxis` options](#xaxis-options)
+* [`yAxis` options](#yaxis-options)
+* [`series` options for all charts](#series-options-for-all-charts)
+* [`series` options for bar type charts](#series-options-for-bar-type-charts)
+* [`series` options for line type charts](#series-options-for-line-type-charts)
+* [`series` options for pie type charts](#series-options-for-pie-type-charts)
+* [`series` options for treemap chart](#series-options-for-treemap-chart)
+* [`tooltip` options](#tooltip-options)
 * [etc. options](#etc-options)
 
 
 ***
 
-### ```chart``` options
+### `chart` options
 
 ```javascript
 var options = {
@@ -46,7 +46,7 @@ var options = {
 
 ***
 
-### ```xAxis``` options
+### `xAxis` options
 
 ```javascript
 var options = {
@@ -56,26 +56,28 @@ var options = {
         max: 100, // maximum tick value,
         labelInterval: 2, // interval for representing label
         tickInterval: 'auto', // automatically adjusting count of tick
-        rotateLabel: false // whether rotate label or not
+        rotateLabel: false, // whether rotate label or not,
+        type: 'datetime', // axis type
+        dateFormat: 'YYYY.MM' // format string for formatting datetime type label
     }
 };
 ```
 
-|Chart Type|title|min|max|labelInterval|tickInterval|rotateLabel|
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Bar|O|O|O|X|X|O|
-|Column|O|X|X|O|X|O|
-|Line|O|X|X|O|O|O|
-|Area|O|X|X|O|O|O|
-|Bubble|O|O|O|O|X|O|
-|Scatter|O|O|O|O|X|O|
-|Column&Line Combo|O|X|X|O|X|O|
-|Line&Area Combo|O|X|X|O|O|O|
-|Heatmap|O|X|X|O|X|O|
+|Chart Type|title|min|max|labelInterval|tickInterval|rotateLabel|type|dateFormat|
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|Bar|O|O|O|X|X|O|x|x|
+|Column|O|X|X|O|X|O|O|O|
+|Line|O|X|X|O|O|O|O|O|
+|Area|O|X|X|O|O|O|O|O|
+|Bubble|O|O|O|O|X|O|X|X|
+|Scatter|O|O|O|O|X|O|X|X|
+|Column&Line Combo|O|X|X|O|X|O|O|O|
+|Line&Area Combo|O|X|X|O|O|O|O|O|
+|Heatmap|O|X|X|O|X|O|O|O|
 
 ***
 
-### ```yAxis``` options
+### `yAxis` options
 
 ```javascript
 var options = {
@@ -84,26 +86,28 @@ var options = {
         align: 'center', // yAxis align
         min: 0, // minimal tick value
         max: 100, // maximum tick value
-        rotateTitle: false // whether rotate title or not
+        rotateTitle: false // whether rotate title or not,
+        type: 'datetime', // axis type
+        dateFormat: 'YYYY.MM' // format string for formatting datetime type label
     }
 };
 ```
 
-|Chart Type|title|align|min|max|rotateTitle|
-|---|:---:|:---:|:---:|:---:|:---:|
-|Bar|O|X|X|X|O|
-|Column|O|O|O|O|O|
-|Line|O|X|O|O|O|
-|Area|O|X|O|O|O|
-|Bubble|O|X|O|O|O|
-|Scatter|O|X|O|O|O|
-|Column&Line Combo|O|X|O|O|O|
-|Line&Area Combo|O|X|O|O|O|
-|Heatmap|O|X|X|X|O|
+|Chart Type|title|align|min|max|rotateTitle|type|dateFormat|
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|Bar|O|X|X|X|O|O|O|
+|Column|O|O|O|O|O|X|X|
+|Line|O|X|O|O|O|X|X|
+|Area|O|X|O|O|O|X|X|
+|Bubble|O|X|O|O|O|X|X|
+|Scatter|O|X|O|O|O|X|X|
+|Column&Line Combo|O|X|O|O|O|X|X|
+|Line&Area Combo|O|X|O|O|O|X|X|
+|Heatmap|O|X|X|X|O|O|O|
 
 ***
 
-### ```series``` options for all charts
+### `series` options for all charts
 
 ```javascript
 var options = {
@@ -132,7 +136,7 @@ var options = {
 
 ***
 
-### ```series``` options for bar type charts
+### `series` options for bar type charts
 
 ```javascript
 var options = {
@@ -152,7 +156,7 @@ var options = {
 
 ***
 
-### ```series``` options for line type charts
+### `series` options for line type charts
 
 ```javascript
 var options = {
@@ -174,7 +178,7 @@ var options = {
 
 ***
 
-### ```series``` options for pie type charts
+### `series` options for pie type charts
 
 ```javascript
 var options = {
@@ -192,7 +196,7 @@ var options = {
 
 ***
 
-### ```series``` options for treemap chart
+### `series` options for treemap chart
 
 ```javascript
 var options = {
@@ -209,37 +213,39 @@ var options = {
 
 ***
 
-### ```tooltip``` options
+### `tooltip` options
 
 ```javascript
 var options = {
     tooltip: {
         grouped: true, // whether group tooltip or not
-        align: 'top', // toolip align
-        position: {left: 10, top: -20} // relative position of tooltip
+        align: 'top', // tooltip align
+        offsetX: 10, // for moving a tooltip to left or right
+        offsetY: -20, // for moving a tooltip to top or bottom
+        position: {left: 10, top: -20} // (deprecated) moving position
     }
 };
 ```
 
-|Chart Type|grouped|align|position|
-|---|:---:|:---:|:---:|
-|Bar|O|O|O|
-|Column|O|O|O|
-|Line|O|O|O|
-|Area|O|O|O|
-|Bubble|X|O|O|
-|Scatter|X|O|O|
-|Pie|X|O|O|
-|Column&Line Combo|O|O|O|
-|Pie&Donut Combo|X|O|O|
-|Line&Area Combo|O|O|O|
-|Map|X|O|O|
-|Heatmap|X|O|O|
-|Treemap|X|X|O|
+|Chart Type|grouped|align|offsetX|offsetY|(deprecated)position|
+|---|:---:|:---:|:---:|:---:|:---:|
+|Bar|O|O|O|O|O|
+|Column|O|O|O|O|O|
+|Line|O|O|O|O|O|
+|Area|O|O|O|O|O|
+|Bubble|X|O|O|O|O|
+|Scatter|X|O|O|O|O|
+|Pie|X|O|O|O|O|
+|Column&Line Combo|O|O|O|O|O|
+|Pie&Donut Combo|X|O|O|O|O|
+|Line&Area Combo|O|O|O|O|O|
+|Map|X|O|O|O|O|
+|Heatmap|X|O|O|O|O|
+|Treemap|X|X|O|O|O|
 
 ***
 
-### ```legend``` options
+### `legend` options
 
 ```javascript
 var options = {
@@ -269,27 +275,62 @@ var options = {
 
 ***
 
-### etc. options
+### `plot` options
+
+```javascript
+var options = {
+    plot: {
+        hideLine: true, // whether hide line or not
+        bands: [
+            {
+                range: ['cate1', 'cate3'], // band range
+                color: 'yellow', // band color
+                opacity: 0.5 // band opacity
+            }
+        ],
+        lines: [
+            {
+                value: 'cate5', // matching value
+                color: 'red', // line color
+                opacity: 0.8 // line opacity
+            }
+        ]
+    }
+};
+```
+
+|Chart Type|plot.hideLine|plot.bands|plot.lines|
+|---|:---:|:---:|:---:|
+|Bar|O|X|X|
+|Column|O|X|X|
+|Line|O|O|O|
+|Area|O|O|O|
+|Bubble|O|X|X|
+|Scatter|O|X|X|
+|Column&Line Combo|O|X|X|
+|Pie&Donut Combo|X|X|X|
+|Line&Area Combo|O|O|O|
+
+***
+
+### `circleLegend` options
 
 ```javascript
 var options = {
     circleLegend: {
         visible: true // whether visible or not
-    },
-    plot: {
-        hideLine: true // whether hide line or not
     }
 };
 ```
 
-|Chart Type|circleLegend.visible|plot.hideLine|
+|Chart Type|circleLegend.visible|
 |---|:---:|:---:|
-|Bar|X|O|
-|Column|X|O|
-|Line|X|O|
-|Area|X|O|
-|Bubble|O|O|
-|Scatter|X|O|
-|Column&Line Combo|X|O|
-|Pie&Donut Combo|X|X|
-|Line&Area Combo|X|O|
+|Bar|X|
+|Column|X|
+|Line|X|
+|Area|X|
+|Bubble|O|
+|Scatter|X|
+|Column&Line Combo|X|
+|Pie&Donut Combo|X|
+|Line&Area Combo|X|

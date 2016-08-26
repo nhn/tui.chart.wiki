@@ -96,7 +96,7 @@ tui.chart.barChart(container, rawData);
 
 ### Creating a stacked chart
 
-You can create a stacked chart by setting the ```series.stackType``` option.<br>
+You can create a stacked chart by setting the `series.stackType` option.<br>
 The stacked chart has two types, 'normal' and 'percent'.
 
 #### Stacked bar chart of normal type
@@ -140,7 +140,7 @@ tui.chart.columnChart(container, rawData, options);
 
 #### Group stacked column chart
 
-If you add the ```stack``` properties to the data, you can create group stacked chart.
+If you add the `stack` properties to the data, you can create group stacked chart.
 
 ```javascript
 //...
@@ -185,14 +185,14 @@ tui.chart.columnChart(container, rawData, options);
 ***
 
 ### Creating a diverging chart
-Using ```series.diverging``` option, you can create a normal diverging chart that is like population distribution chart.<br>
-If you use ```yAxis.align=center``` option, you can create diverging chart, which yAxis is placed at the center.
-And also use ```series.stackType``` option to create stacked diverging chart.
+Using `series.diverging` option, you can create a normal diverging chart that is like population distribution chart.<br>
+If you use `yAxis.align=center` option, you can create diverging chart, which yAxis is placed at the center.
+And also use `series.stackType` option to create stacked diverging chart.
 
 #### Diverging bar Chart
 
-The diverging chart uses the first and second elements in ```data.series```.<br>
-Also, using two ```yAxis``` options, you can place Y axes the left and right.
+The diverging chart uses the first and second elements in `data.series`.<br>
+Also, using two `yAxis` options, you can place Y axes the left and right.
 
 
 ##### Example
@@ -230,7 +230,7 @@ tui.chart.barChart(container, rawData, options);
 * _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-04-diverging-bar-chart.html)_
 
 #### Diverging bar chart, which yAxis is placed at the center.
-If you set single yAxis option and setting ```yAxis.align``` to 'center', you can create diverging chart, which yAxis is placed at the center.
+If you set single yAxis option and setting `yAxis.align` to 'center', you can create diverging chart, which yAxis is placed at the center.
 
 ##### Example
 
@@ -266,7 +266,7 @@ tui.chart.barChart(container, rawData, options);
 * _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-05-diverging-center-yaxis-bar-chart.html)_
 
 #### Stacked diverging column chart
-The stacked diverging chart is groupings based on the stack properties of ```data.series``` elements,
+The stacked diverging chart is groupings based on the stack properties of `data.series` elements,
 and then uses the first and second group.
 
 ##### Example

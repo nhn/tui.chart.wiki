@@ -5,7 +5,7 @@
 
 ### Changing legend align
 
-Using ```legend.align``` option, you can change align of legend.<br>
+Using `legend.align` option, you can change align of legend.<br>
 Kind of align option values are 'top', 'bottom', 'left' and 'right'.<br>
 
 ##### Example
@@ -24,7 +24,7 @@ tui.chart.barChart(container, data, options);
 
 ### Hiding legend
 
-Using ```legend.visible``` option, you can hide legend.
+Using `legend.visible` option, you can hide legend.
 
 ##### Example
 
@@ -41,8 +41,8 @@ tui.chart.barChart(container, data, options);
 ***
 
 ### Hiding checkbox of legend
-Using ```legend.showCheckbox``` option, you can hide checkbox of legend.<br>
-Default value for this option is ```true``` and will be hidden when you set up ```false```.
+Using `legend.showCheckbox` option, you can hide checkbox of legend.<br>
+Default value for this option is `true` and will be hidden when you set up `false`.
 
 ##### Example
 
@@ -59,7 +59,7 @@ tui.chart.barChart(container, data, options);
 ***
 
 ### Getting information of legend when selecting legend
-If you attach ```selectLegend``` event handler, you can getting information of legend when selecting legend.
+If you attach `selectLegend` event handler, you can getting information of legend when selecting legend.
 
 ##### Example
 

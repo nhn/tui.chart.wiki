@@ -5,7 +5,7 @@
 
 ### Showing label on series area
 
-Using ```series.showLabel``` option, you can show label in the series area.
+Using `series.showLabel` option, you can show label in the series area.
 
 ##### Example
 
@@ -28,7 +28,7 @@ tui.chart.barChart(container, data, options);
 
 ### Changing width of series bar
 
-Using ```series.barWidth``` option, you can resize width of the series bar.<br>
+Using `series.barWidth` option, you can resize width of the series bar.<br>
 If the optional width wider than the width of a calculated, drawn by the calculated width.
 
 ##### Example
@@ -49,7 +49,7 @@ tui.chart.barChart(container, data, options);
 
 ### Showing dot on series area
 
-Using ```series.showDot``` option, you can show dot in the series area.<br>
+Using `series.showDot` option, you can show dot in the series area.<br>
 This option is available in the line, area charts.
 
 
@@ -74,7 +74,7 @@ tui.chart.lineChart(container, data, options);
 
 ### Allow select of series
 
-Using ```series.allowSelect``` option, you can allow select of series.<br>
+Using `series.allowSelect` option, you can allow select of series.<br>
 The color of the selected series will be changed.
 
 ##### Example
@@ -95,8 +95,8 @@ tui.chart.pieChart(container, data, options);
 
 ### Getting selection information of series
 
-If you attach ```selectSeries``` custom event, you can get series information when selected series.
-And attach ```uselectSeries``` custom event, you can get series information when deselected series.
+If you attach `selectSeries` custom event, you can get series information when selected series.
+And attach `uselectSeries` custom event, you can get series information when deselected series.
 
 ##### Example
 
@@ -116,7 +116,7 @@ chart.on('unselectSeries', function(info) {
 
 ### Show the label on a particular scale
 
-If you are attaching the ```.showSeriesLabel``` custom event and using the ```.hideSeriesLabel``` mtehod, you can set showing label on particular magnification.
+If you are attaching the `.showSeriesLabel` custom event and using the `.hideSeriesLabel` mtehod, you can set showing label on particular magnification.
 
 
 ##### Example

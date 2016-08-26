@@ -63,7 +63,7 @@ tui.chart.pieChart(container, rawData);
 
 ### Displaying a legend label to each center of a piece in the pie graph
 
-If you set ```true``` to ```series.showLegend``` option and set 'center' to ```series.labelAlign``` option, you can display a legend label to each center of a piece of the pie graph.
+If you set `true` to `series.showLegend` option and set 'center' to `series.labelAlign` option, you can display a legend label to each center of a piece of the pie graph.
 
 ##### Example
 
@@ -87,7 +87,7 @@ tui.chart.pieChart(container, rawData, options);
 ***
 
 ### Displaying a legend label to outer of pie graph
-If you set 'outer' to ```series.labelAlign``` option, you can display a legend label to outer of pie graph.
+If you set 'outer' to `series.labelAlign` option, you can display a legend label to outer of pie graph.
 
 ##### Example
 
@@ -112,8 +112,8 @@ tui.chart.pieChart(container, rawData, options);
 
 ### Creating a donut chart
 
-If you use ```radiusRange``` option, you can creating a donut chart.<br>
-```radiusRange``` option is an array type having a percentage value.
+If you use `radiusRange` option, you can creating a donut chart.<br>
+`radiusRange` option is an array type having a percentage value.
 
 ##### Example
 
@@ -135,7 +135,7 @@ tui.chart.pieChart(container, rawData, options);
 
 ### Changing size of radius
 
-Also, if you set only first element at ```radiusRange``` option, you can change size of radius for pie graph.<br>
+Also, if you set only first element at `radiusRange` option, you can change size of radius for pie graph.<br>
 
 
 ##### Example
@@ -156,7 +156,7 @@ tui.chart.pieChart(container, rawData, options);
 
 ### Semi circle pie chart
 
-If you use ```startAngle```, ```endAngle``` options with ```radiusRange``` option, you can make semi circle chart.
+If you use `startAngle`, `endAngle` options with `radiusRange` option, you can make semi circle chart.
 
 ##### Example
 

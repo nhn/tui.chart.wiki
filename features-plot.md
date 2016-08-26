@@ -5,7 +5,7 @@
 
 ### Hiding line of plot area
 
-Using ```plot.hideLine``` option, you can hide line of plot area.
+Using `plot.hideLine` option, you can hide line of plot area.
 
 ##### Example
 
@@ -18,3 +18,75 @@ var options = {
 };
 tui.chart.barChart(container, data, options);
 ```
+***
+
+### How to setting plot line and band.
+
+#### Using options
+If you want represent event or check time on graph, you can use `plot.bands`, `plot.lines` options.
+
+```javascript
+var rawData = {
+    series: [
+        {
+            name: 'SiteA',
+            data: [
+                ['08/22/2016 10:00:00', 202],
+                ['08/22/2016 10:05:00', 212],
+                ['08/22/2016 10:10:00', 222],
+                //...
+            ]
+        },
+        {
+            name: 'SiteB',
+            data: [
+                ['08/22/2016 10:00:00', 312],
+                ['08/22/2016 10:10:00', 320],
+                ['08/22/2016 10:20:00', 295],
+                //...
+            ]
+        }
+    ]
+};
+var options = {
+    //...
+    plot: {
+        bands: [
+            {
+                range: ['08/22/2016 10:40:00', '08/22/2016 11:00:00'],
+                color: 'gray',
+                opacity: 0.5
+            }
+        ],
+        lines: [
+            {
+                value: '08/22/2016 10:10:00',
+                color: 'red'
+            }
+        ]
+    }
+};
+```
+
+![image](https://github.nhnent.com/storage/user/429/files/50e96390-6b6a-11e6-8499-019975f8ada3)
+
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample03-03-coordinate-data-line-chart.html)_
+
+#### Using API
+Using `chart.addPlotBand`, `chart.addPlotLine` APIs, you can dynamically adding bands and lines.
+
+```javascript
+var chart = tui.util.lineChart(container, rawData, options);
+
+chart.addPlotBand({
+    "range": ["01/01/2016", "03/01/2016"],
+    "color": "yellow"
+});
+
+chart.addPlotLine({
+    "value": "05/01/2016",
+    "color": "green"
+});
+```
+
+![image](https://github.nhnent.com/storage/user/429/files/86eb0430-6b6a-11e6-9295-0358be2f37a1)

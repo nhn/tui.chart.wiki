@@ -5,7 +5,7 @@
 
 ### Hiding circle legend
 
-Using ```circleLegend.visible``` option, you can hide circle legend.
+Using `circleLegend.visible` option, you can hide circle legend.
 
 ##### Example
 

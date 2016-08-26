@@ -7,7 +7,7 @@ All themes will be set based on the default theme.
 ### How to use theme
 
 #### Register theme
-Using ```tui.chart.registerTheme```, you can register themes.<br>
+Using `tui.chart.registerTheme`, you can register themes.<br>
 
 ##### Example
 
@@ -53,7 +53,7 @@ tui.chart.registerTheme('newTheme', theme);
 
 ### Setting theme of chart title
 
-You can set font size, font type, font color and background color.
+You can set font-size, font-type, font-weight, color and background.
 
 ##### Example
 
@@ -62,6 +62,7 @@ var theme = {
     title: {
         fontSize: 20,
         fontFamily: 'Verdana',
+        fontWeight: 'bold',
         color: 'blue',
         background: 'yellow'
     }
@@ -75,7 +76,7 @@ tui.chart.registerTheme('newTheme', theme);
 
 #### Setting theme of axis title
 
-You can set font size, font family, font color.
+You can set font-size, font-family, font-weight and color.
 
 ##### Example
 ```javascript
@@ -84,6 +85,7 @@ var theme = {
         title: {
             fontSize: 14,
             fontFamily: 'Verdana',
+            fontWeight: 'bold',
             color: 'blue'
         }
     }
@@ -93,7 +95,7 @@ tui.chart.registerTheme('newTheme', theme);
 
 #### Setting theme of axis label
 
-You can set font size, font family, font color.
+You can set font-size, font-family, font-weight and color.
 
 ##### Example
 ```javascript
@@ -102,6 +104,7 @@ var theme = {
         label: {
             fontSize: 14,
             fontFamily: 'Verdana',
+            fontWeight: 'bold',
             color: 'blue'
         }
     }
@@ -111,7 +114,7 @@ tui.chart.registerTheme('newTheme', theme);
 
 #### Setting tick color of axis
 
-Using ```.tickColor``` property, you can set tick color of axis.
+Using `.tickColor` property, you can set tick color of axis.
 
 ##### Example
 ```javascript
@@ -134,7 +137,7 @@ Plot theme setting is not valid in pie and map charts.
 
 #### Setting line color of plot area
 
-Using ```plot.lineColor``` property, you can set line color of plot area.
+Using `plot.lineColor` property, you can set line color of plot area.
 
 ##### Example
 ```javascript
@@ -148,7 +151,7 @@ tui.chart.registerTheme('newTheme', theme);
 
 #### Setting backgorund of plot area
 
-Using ```plot.background``` property, you can set background color of plot area.
+Using `plot.background` property, you can set background color of plot area.
 
 ##### Example
 ```javascript
@@ -168,7 +171,7 @@ You can set series colors, border color, selection color.
 
 #### Setting colors of series
 
-Using ```series.colors``` property, you can set colors of series.
+Using `series.colors` property, you can set colors of series.
 
 ##### Example
 ```javascript
@@ -182,7 +185,7 @@ tui.chart.registerTheme('newTheme', theme);
 
 #### Setting border color of series.
 
-Using ```series.borderColor``` property, you can set border color of series.<br>
+Using `series.borderColor` property, you can set border color of series.<br>
 This property is available in the column , line, area, combo chart.
 
 ##### Example
@@ -198,8 +201,8 @@ tui.chart.registerTheme('newTheme', theme);
 
 #### Setting selection color of series.
 
-Using ```series.selectionColor``` property, you can set selection color of series.<br>
-This property is available when using ```series.allowSelect``` option.
+Using `series.selectionColor` property, you can set selection color of series.<br>
+This property is available when using `series.allowSelect` option.
 
 ##### Example
 
@@ -220,8 +223,8 @@ You can set start color, end color, mouseover color.
 
 #### Setting start color, end color of series.
 
-Using ```series.startColor``` property, you can set start color of series.
-And using ```series.endColor``` property, you can set end color of series.
+Using `series.startColor` property, you can set start color of series.
+And using `series.endColor` property, you can set end color of series.
 
 ##### Example
 
@@ -237,7 +240,7 @@ tui.chart.registerTheme('newTheme', theme);
 
 #### Setting mouseover color of series.
 
-Using ```series.overColor``` property, you can set mouseover color of series.
+Using `series.overColor` property, you can set mouseover color of series.
 
 ##### Example
 
@@ -256,7 +259,7 @@ tui.chart.registerTheme('newTheme', theme);
 
 #### Setting label theme of legend area
 
-You can set font size, font family, font color.
+You can set font-size, font-family, font-weight and color.
 
 ##### Example
 ```javascript
@@ -265,6 +268,7 @@ var theme = {
      label: {
          fontSize: 14,
          fontFamily: 'Verdana',
+         fontWeight: 'bold',
          color: 'blue'
      }
  }

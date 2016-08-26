@@ -58,8 +58,8 @@ tui.chart.treemapChart(container, rawData);
 
 ***
 
-### Using ```zoomable``` option
-If you want represent information of child node in data tree to screen, you can use ```zoomable``` option.
+### Using `zoomable` option
+If you want represent information of child node in data tree to screen, you can use `zoomable` option.
 ```javascript
 var options = {
     series: {
@@ -73,8 +73,8 @@ tui.chart.treemapChart(container, rawData, options);
 
 * _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample11-01-treemap-chart.html)_
 
-### Using ```useLeafLabel``` option
-If you use ```useLeafLabel``` option, you can represent label of leaf node in data tree.
+### Using `useLeafLabel` option
+If you use `useLeafLabel` option, you can represent label of leaf node in data tree.
 
 ```javascript
 var rawData = {
@@ -117,10 +117,10 @@ tui.chart.treemapChart(container, rawData, options);
 
 ***
 
-### Using ```colorValue``` property and ```useColorValue``` option
+### Using `colorValue` property and `useColorValue` option
 
-```value``` data is representing to size, but ```colorValue``` data is representing to color.<br>
-If you apply ```colorValue``` property, you can use ```useColorValue``` option.
+`value` data is representing to size, but `colorValue` data is representing to color.<br>
+If you apply `colorValue` property, you can use `useColorValue` option.
 
 ```javascript
 var rawData = {

@@ -35,7 +35,7 @@ var rawData = {
 
 Line & Area Combo chart can use the features and options like line and area chat.
 
-* [Zoom by mouse drag(```zoomable``` option)](chart-types-line,area#zoom-by-mouse-drag)
+* [Zoom by mouse drag(`zoomable` option)](chart-types-line,area#zoom-by-mouse-drag)
 * [Automatically adjusting count of tick(```tickInterval='auto'``` option)](chart-types-line,area#automatically-adjusting-count-of-tick)
 * [Dynamically adding data](chart-types-line,area#dynamically-adding-data)
 

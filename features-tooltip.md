@@ -5,7 +5,7 @@
 
 ### Tooltip align
 
-Using ```tooltip.align``` option, you can set base position.<br>
+Using `tooltip.align` option, you can set base position.<br>
 
 ##### Example
 
@@ -23,7 +23,8 @@ tui.chart.barChart(container, data, options);
 
 ### Tooltip positioning
 
-Using ```tooltip.position``` option, you can set relative position of tooltip.
+Using `tooltip.offsetX`, `tooltip.offsetY` option, you can moving a tooltip to four direction like top, bottom, left and right.
+Deprecated `tooltip.position` option.
 
 ##### Example
 
@@ -31,6 +32,11 @@ Using ```tooltip.position``` option, you can set relative position of tooltip.
 //...
 var options = {
     tooltip: {
+        // Recommended
+        offsetX: 10,
+        offsetY: -10
+
+        // Deprecated
         position: {
             left: 10,
             top: -10
@@ -44,7 +50,7 @@ tui.chart.barChart(container, data, options);
 
 ### Using group tooltip
 
-Using ```tooltip.grouped``` option, you can use group tooltip.
+Using `tooltip.grouped` option, you can use group tooltip.
 
 ##### Example
 
@@ -66,7 +72,7 @@ tui.chart.lineChart(container, data, options);
 
 ### Setting template of tooltip
 
-Using ```tooltip.template``` option, you can change template of tooltip.<br>
+Using `tooltip.template` option, you can change template of tooltip.<br>
 This option can be set to function, and must returns HTML string.
 
 #### Setting template of basic tooltip
@@ -116,7 +122,7 @@ tui.chart.lineChart(container, data, options);
 
 ### Dynamically change position of tooltip
 
-Using some user event(```.beforeShowTooltip```, ```.afterShowTooltip```) and some method(```.setTooltipPosition```, ```.resetTooltipPosition```), you can dynamically change position of tooltip.
+Using some user event(`.beforeShowTooltip`, `.afterShowTooltip`) and some method(`.setTooltipOffset`, `.resetTooltipOffset`), you can dynamically change position of tooltip.
 
 ##### Example
 
@@ -126,6 +132,13 @@ var chart = tui.chart.barChart(data);
 
 chart.on('beforeShowTooltip', function(info) {
     if (info.legendIndex === 0) {
+        // Recommended
+        chart.setTooltipOffset({
+            x: 20,
+            y: -10
+        });
+
+        // Deprecated
         chart.setTooltipPosition({
             left: 20,
             top: -10
@@ -134,6 +147,10 @@ chart.on('beforeShowTooltip', function(info) {
 });
 
 chart.on('afterShowTooltip', function(info) {
+    // Recommended
+    chart.resetTooltipOffset();
+
+    // Deprecated
     chart.resetTooltipPosition();
 });
 
