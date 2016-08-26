@@ -11,8 +11,9 @@ For more information about options, refer to the [API documentation](https://nhn
 * [`series` options for pie type charts](#series-options-for-pie-type-charts)
 * [`series` options for treemap chart](#series-options-for-treemap-chart)
 * [`tooltip` options](#tooltip-options)
-* [etc. options](#etc-options)
-
+* [`legend` options](#legend-options)
+* [`plot` options](#plot-options)
+* [`circleLegend` options](#circlelegend-options)
 
 ***
 
