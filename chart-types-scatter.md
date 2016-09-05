@@ -14,7 +14,7 @@ Coordinate data type for scatter chart has `x` and `y` values.
 var rawData = {
     series: [
         {
-            name: 'mail',
+            name: 'male',
             data: [
                 {x: 174, y: 65.6},
                 {x: 175.3, y: 71.8},
@@ -26,7 +26,7 @@ var rawData = {
             ]
         },
         {
-            name: 'femail',
+            name: 'female',
             data: [
                 {x: 161.2, y: 51.6},
                 {x: 167.5, y: 59},
