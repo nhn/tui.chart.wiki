@@ -254,6 +254,26 @@ tui.chart.registerTheme('newTheme', theme);
 ```
 
 ***
+### Setting theme of series for combo chart
+
+If you want setting theme of series for combo chart, you can set series type key like `column`, `line` as a child of the series property.
+And it's contents like theme of series in single chart case.
+
+##### Example
+```javascript
+var theme = {
+    series: {
+        column: {
+            colors: ['red', 'orange', 'yellow', 'green', 'blue']
+        },
+        line: {
+            colors: ['gray', 'black']
+        }
+    }
+};
+tui.chart.registerTheme('newTheme', theme);
+```
+***
 
 ### Setting theme of legend area
 
