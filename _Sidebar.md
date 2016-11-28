@@ -12,6 +12,7 @@
     * [Column & Line](chart-types-column-line-combo)
     * [Line & Area](chart-types-line-area-combo)
     * [Pie & Donut](chart-types-pie-donut-combo)
+    * [Line & Scatter](chart-types-line-scatter-combo)
   * [Map chart](chart-types-map)
   * [Heatmap chart](chart-types-heatmap)
   * [Treemap chart](chart-types-treemap)
