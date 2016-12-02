@@ -93,7 +93,7 @@ var rawData = {
 //...
 tui.chart.comboChart(container, rawData);
 ```
-![Combo Chart](https://cloud.githubusercontent.com/assets/7088720/20660078/d8f3d97c-b58a-11e6-8a77-a6c6586c779f.png)
+![image](https://cloud.githubusercontent.com/assets/7088720/20824269/9af12e9c-b89e-11e6-9e8b-1a617eebba86.png)
 
 * _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample08-04-line-scatter-combo-chart.html)_
 
