@@ -20,7 +20,7 @@ Now, let's include the downloaded files.
 <link rel="stylesheet" type="text/css" href="bower_components/tui-chart/dist/chart.min.css" />
 <!-- include libraries -->
 <script src="bower_components/tui-code-snippet/code-snippet.min.js"></script>
-<script src="bower_components/tui-component-effects/effects.min.js"></script>
+<script src="bower_components/tui-component-effects/dist/tui-component-effects.min.js"></script>
 <script src="bower_components/raphael/raphael-min.js"></script>
 <!-- include chart.min.js -->
 <script src="bower_components/tui-chart/dist/chart.min.js"></script>
