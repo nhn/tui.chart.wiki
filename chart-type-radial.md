@@ -44,6 +44,8 @@ tui.chart.radialChart(container, data);
 ### Creating radial chart with area or line series
 
 You can create a radial chart with area series by default or setting the `series.showArea` option `true`.
+<br>
+If you set `series.showArea` to `false`, rendering series type will be line.
 
 ##### Example
 
