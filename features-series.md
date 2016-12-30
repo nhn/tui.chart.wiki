@@ -132,3 +132,42 @@ chart.on('zoom', function(magnification) {
     }
 });
 ```
+
+***
+
+
+### Show particular series at initial chart rendering
+
+If you want hide particular series at initial chart rendering, add `visible` property to series datum.
+<br>
+Chart rendering done and hided series legend checkbox clicked, in that time checked series are all included to series component.
+
+##### Example
+``` javascript
+var rawData = {
+    categories: ["June, 2015", "July, 2015", "August, 2015"],
+    series: [
+        {
+            name: "Budget",
+            data: [5000, 3000, 5000]
+        },
+        {
+            name: "Income",
+            data: [8000, 1000, 7000],
+            visible: false // This series is not rendered
+                           // and legend check box has unchecked state.
+        },
+        {
+            name: "Expenses",
+            data: [4000, 4000, 6000]
+        },
+        {
+            name: "Debt",
+            data: [6000, 3000, 3000]
+        }
+    ]
+}
+        
+```
+
+![2016-12-30 11 56 59](https://cloud.githubusercontent.com/assets/7088720/21559011/23b936ea-ce87-11e6-832f-9a0d60985d3a.png)
