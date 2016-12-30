@@ -4,7 +4,7 @@
 ***
 
 ### 1. Preperation
-If you want to import chart data from existing table element, as you know, table element that attatched to HTML document required.
+If you want to import chart data from existing table element, as you know, you should have table element's reference or that table should be attatched to HTML document(and it has id property to find).
 
 #### Example
 ```html
