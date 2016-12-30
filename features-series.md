@@ -171,3 +171,45 @@ var rawData = {
 ```
 
 ![2016-12-30 11 56 59](https://cloud.githubusercontent.com/assets/7088720/21559011/23b936ea-ce87-11e6-832f-9a0d60985d3a.png)
+
+
+***
+
+### Empty data in non coordinate type data
+
+Empty data supported in non coordinate type data.
+<br>
+You can use `null` in series data to express empty data.
+
+##### Example
+
+```javascript
+{
+    categories: ['01/01/2016', '02/01/2016', '03/01/2016', '04/01/2015', '05/01/2016', '06/01/2016'],
+    series: [
+        {
+            name: 'Seoul',
+            data: [-3.5, -1.1, 4.0, 11.3, 17.5, 21.5]
+        },
+        {
+            name: 'Seattle',
+            data: [3.8, 5.6, 7.0, 9.1, 12.4, 15.3]
+
+        },
+        {
+            name: 'Sydney',
+            data: [22.1, null, 20.9, 18.3, 15.2, 12.8]
+        },
+        {
+            name: 'Moskva',
+            data: [null, -9.1, -4.1, 4.4, 12.2, 16.3]
+        },
+        {
+            name: 'Jungfrau',
+            data: [-13.2, -13.7, -13.1, null, -6.1, -3.2]
+        }
+    ]
+}
+        
+```
+![2016-12-30 12 07 33](https://cloud.githubusercontent.com/assets/7088720/21559071/953cd906-ce88-11e6-89d4-0fba34f82a84.png)
