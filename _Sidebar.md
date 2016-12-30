@@ -27,4 +27,5 @@
   * [Plot](features-plot)
   * [Table of supported options](table-of-supported-options)
   * [Chart export menu](chart-export-menu)
+  * [Import chart data from existing table element](import-chart-data-from-existing-table-element)
 * [Theme](theme)
