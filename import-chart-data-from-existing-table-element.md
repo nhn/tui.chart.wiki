@@ -7,6 +7,12 @@
 If you want to import chart data from existing table element, as you know, you should have table element's reference or that table should be attatched to HTML document(and it has id property to find).
 
 #### Example
+```javascript
+// ...
+var tableElement = document.getElementById('chart-data-table');
+// ...
+```
+#### OR
 ```html
 <html>
     <head>
