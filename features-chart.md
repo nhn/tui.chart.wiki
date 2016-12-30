@@ -53,7 +53,6 @@ var options = {
 };
 ```
 
-![moving title](https://github.nhnent.com/storage/user/429/files/f9ebb5ca-6b6e-11e6-8bf5-624494403478)
 
 ***
 
