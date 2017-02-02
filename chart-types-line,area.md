@@ -197,7 +197,7 @@ var rawData = {
 
 ### Zoom by mouse drag
 
-If you use `zoomable` option, you can zoom by mouse drag.
+If you use `zoomable` option, you can zoom by mouse drag. (Coordinate type data zoom is not supported. Use default data type.)
 
 ```javascript
 var options = {
