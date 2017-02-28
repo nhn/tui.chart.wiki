@@ -15,7 +15,10 @@ Using `tui.chart.registerTheme`, you can register themes.<br>
 var theme = {
     chart: {
         fontFamily: 'Verdana',
-        background: 'yellow'
+        background: {
+            color: 'yellow',
+            opacity: 1
+        }
     }
 };
 tui.chart.registerTheme('newTheme', theme);
