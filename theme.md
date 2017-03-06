@@ -46,7 +46,10 @@ tui.chart.barChart(container, data, options);
 var theme = {
     chart: {
         fontFamily: 'Verdana',
-        background: 'yellow'
+        background: {
+            color: 'yellow',
+            opacity: 0.5
+        }
     }
 };
 tui.chart.registerTheme('newTheme', theme);
