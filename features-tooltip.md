@@ -88,7 +88,7 @@ var options = {
         template: function(category, item) {
             var head = '<div>' + category + '</div>',
                 body = '<div>' + item.value + ':' + item.legend + '</div>';
-            return haed + body;
+            return head + body;
         }
     }
 };
@@ -111,7 +111,7 @@ var options = {
                 body = tui.util.map(items, function(item) {
                     return '<div>' + item.value + ':' + item.legend + '</div>'
                 }),join('');
-            return haed + body;
+            return head + body;
         }
     }
 };
