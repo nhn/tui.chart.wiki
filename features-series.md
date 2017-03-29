@@ -93,6 +93,31 @@ tui.chart.pieChart(container, data, options);
 
 ***
 
+### Use color by point in bar type chart
+
+Using `series.colorByPoint` option, you can set series color by each category.<br>
+This option is available in the bar, column and boxplot chart.
+
+
+##### Example
+
+```javascript
+//...
+var options = {
+      //...
+    series: {
+        colorByPoint: true // default = false
+    }
+};
+tui.chart.lineChart(container, data, options);
+```
+
+![Line Chart](https://cloud.githubusercontent.com/assets/2888775/12045582/bf4638e2-aee9-11e5-9e62-d5e66b842165.png)
+
+* _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample03-01-line-chart.html)_
+
+***
+
 ### Getting selection information of series
 
 If you attach `selectSeries` custom event, you can get series information when selected series.
