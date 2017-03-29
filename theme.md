@@ -259,6 +259,41 @@ var theme = {
 tui.chart.registerTheme('newTheme', theme);
 ```
 
+*** 
+
+#### Setting dot color of line type chart series.
+
+Using `series.dot` property, you can set dot color, stroke, radius and hovered dot styles of line type chart series.
+
+(line type chart series: line, area, radial)
+
+##### Example
+
+```javascript
+var theme = {
+    series: {
+        dot: {
+            fillColor: null, // default = null ("color = null" means inherit series color)
+            fillOpacity: 1,  // default = 1
+            radius: 3, // default = 2
+            strokeColor: '#888',
+            strokeOpacity: 1, // default = 1
+            strokeWidth: 2,        // default = 0
+            hover: {
+              fillColor: '#aa2',
+              fillOpacity: 1, // default = 1
+              radius: 10, // default = 4
+              strokeColor: '#fff',
+              strokeOpacity: 1, // default = 0.8
+              strokeWidth: 2 // default = 3
+            }
+        }
+    }
+};
+tui.chart.registerTheme('newTheme', theme);
+```
+
+
 ***
 ### Setting theme of series for combo chart
 
