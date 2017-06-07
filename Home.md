@@ -2,4 +2,4 @@
 
 ### [Tutorial](tutorial)
 
-### [Samples](https://nhnent.github.io/tui.chart/latest/tutorial.html)
+### [Samples](https://nhnent.github.io/tui.chart/latest/tutorial-sample01-01-bar-chart.html)
