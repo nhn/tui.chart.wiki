@@ -65,7 +65,7 @@ var options = {
 ```
 
 |Chart Type|title|min|max|labelInterval|tickInterval|rotateLabel|type|dateFormat|
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |Bar|O|O|O|X|X|O|x|x|
 |Column|O|X|X|O|X|O|O|O|
 |Line|O|X|X|O|O|O|O|O|
@@ -190,6 +190,7 @@ var options = {
     }
 };
 ```
+
 |Chart Type|radiusRange|startAngle|endAngle|
 |---|:---:|:---:|:---:|
 |Pie|O|O|O||
@@ -325,7 +326,7 @@ var options = {
 ```
 
 |Chart Type|circleLegend.visible|
-|---|:---:|:---:|
+|---|:---:|
 |Bar|X|
 |Column|X|
 |Line|X|
@@ -335,3 +336,4 @@ var options = {
 |Column&Line Combo|X|
 |Pie&Donut Combo|X|
 |Line&Area Combo|X|
+
