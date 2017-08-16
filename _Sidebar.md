@@ -17,7 +17,7 @@
   * [Heatmap chart](chart-types-heatmap)
   * [Treemap chart](chart-types-treemap)
   * [Radial chart](chart-type-radial)
-* Features
+* Optional Features
   * [Chart](features-chart)
   * [Series](features-series)
   * [Axes](features-axes)
