@@ -315,3 +315,19 @@ chart.on('load', function() {
 ![shifting](https://cloud.githubusercontent.com/assets/2888775/16507706/df00a3d0-3f66-11e6-90e5-f5ead2ce0338.gif)
 
 * _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample12-01-dynamic-data-shifting-chart.html)_
+
+### Set an opacity of series area
+
+You could specify the opacify of filled area, by `areaOpacity` option.
+The value of option should be a number from 0 to 1.
+If this property is not set, the default value, 0.5 will be set.
+
+```javascript
+var options = {
+    series: {
+        // ...
+        areaOpacity: 0.3
+    }
+};
+```
+
