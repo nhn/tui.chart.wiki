@@ -25,6 +25,9 @@ tui.chart.barChart(container, data, options);
 
 ### Title positioning
 
+**This is not working on v2.9.4. See [#20](https://github.com/nhnent/tui.chart/issues/20)**  
+**It will be fixed until next second release v2.11.0. on Oct 28th**
+
 If you want moving title position, you can use object type `xAxis.title`(`yAxis.title`) option.
 In this case, title text is using `xAxis.title.text` option.
 `xAxis.title.offsetX`, `xAxis.title.offsetY` options are using for moving a title to four direction like top, bottom, left and right.
