@@ -330,4 +330,4 @@ var options = {
     }
 };
 ```
-
+![areaOpacity](https://user-images.githubusercontent.com/13758710/31481371-dfe39696-af5d-11e7-89d2-582cd1429889.png)
