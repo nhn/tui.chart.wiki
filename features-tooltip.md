@@ -85,8 +85,8 @@ The basic tooltip template receives category and item(```{value: String, legend:
 //...
 var options = {
     tooltip: {
-        template: function(category, item) {
-            var head = '<div>' + category + '</div>',
+        template: function(category, item, categoryTimestamp) {
+            var head = '<div>' + category + </div>',
                 body = '<div>' + item.value + ':' + item.legend + '</div>';
             return head + body;
         }
@@ -106,11 +106,32 @@ The group tooltip template receives category and items(```Array.<{value: String,
 var options = {
     tooltip: {
         grouped: true,
-        template: function(category, items) {
+        template: function(category, items, categoryTimestamp) {
             var head = '<div>' + category + '</div>',
                 body = tui.util.map(items, function(item) {
                     return '<div>' + item.value + ':' + item.legend + '</div>'
                 }),join('');
+            return head + body;
+        }
+    }
+};
+tui.chart.lineChart(container, data, options);
+```
+
+#### Customizing a category dateFormat by tooltip.template
+If category's type is datetime, `tooltip.template` function sends timestamp as a 3rd parameter.
+By using it, category could be formatted different to Axes's date format.
+
+##### Example
+
+```javascript
+//...
+var options = {
+    tooltip: {
+        template: function(category, item, timestamp) {
+            var date = new Date(timestamp);
+            var head = '<div>' + date.getYear() + '-' + date.getMonth() + </div>',
+                body = '<div>' + item.value + ':' + item.legend + '</div>';
             return head + body;
         }
     }
