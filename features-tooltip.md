@@ -130,7 +130,7 @@ var options = {
     tooltip: {
         template: function(category, item, timestamp) {
             var date = new Date(timestamp);
-            var head = '<div>' + date.getYear() + '-' + date.getMonth() + </div>',
+            var head = '<div>' + date.getYear() + '-' + date.getMonth() + '</div>',
                 body = '<div>' + item.value + ':' + item.legend + '</div>';
             return head + body;
         }
