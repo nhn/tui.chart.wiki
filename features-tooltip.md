@@ -86,7 +86,7 @@ The basic tooltip template receives category and item(```{value: String, legend:
 var options = {
     tooltip: {
         template: function(category, item, categoryTimestamp) {
-            var head = '<div>' + category + </div>',
+            var head = '<div>' + category + '</div>',
                 body = '<div>' + item.value + ':' + item.legend + '</div>';
             return head + body;
         }
