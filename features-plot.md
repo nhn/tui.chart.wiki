@@ -72,6 +72,24 @@ var options = {
 
 * _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample03-03-coordinate-data-line-chart.html)_
 
+#### Using options - Assign the same color and opacity to multiple ranges
+Put range informations into an array.
+Set value of `range` option to this array
+```javascript
+var options.plot = {
+  bands: [
+    {
+      range: [
+        ['08/22/2016 10:10:00', '08/22/2016 10:20:00'],
+        ['08/22/2016 10:15:00', '08/22/2016 10:25:00'],
+      ],
+      color: 'gray',
+      opacity: 0.5
+    }
+  ]
+};
+```
+
 #### Using API
 Using `chart.addPlotBand`, `chart.addPlotLine` APIs, you can dynamically adding bands and lines.
 
@@ -87,6 +105,37 @@ chart.addPlotLine({
     "value": "05/01/2016",
     "color": "green"
 });
+```
+
+![image](https://github.nhnent.com/storage/user/429/files/86eb0430-6b6a-11e6-9295-0358be2f37a1)
+
+### Merge overlapping areas in the same plotBand
+When the background color is transparent, the overlapping areas are sequentially displayed.(Yellow Band)  
+If you want to display the areas as if it is one area, enable `mergeOverlapping` option.
+```javascript
+var options.plot = {
+  lines: [{
+    value: 'May',
+    color: 'red'
+  }, {
+    value: 'Aug',
+    color: 'green'
+  }],
+  bands: [{
+    range: [['Apr', 'June'], ['May', 'July']],
+    color: 'yellow',
+    opacity: 0.4
+  }, {
+    range: [['Sep', 'Nov'], ['Oct', 'Dec']],
+    color: 'brown',
+    opacity: 0.4,
+    mergeOverlappingAreas: true /* enable */
+  }, {
+    range: ['Jan', 'Mar'],
+    color: 'lightBlue',
+    opacity: 0.4
+  }]
+};
 ```
 
 ![image](https://github.nhnent.com/storage/user/429/files/86eb0430-6b6a-11e6-9295-0358be2f37a1)
