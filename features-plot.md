@@ -111,7 +111,7 @@ chart.addPlotLine({
 
 ### Merge overlapping areas in the same plotBand
 When the background color is transparent, the overlapping areas are sequentially displayed.(Yellow Band)  
-If you want to display the areas as if it is one area, enable `mergeOverlapping` option.
+If you want to display the areas as if it is one area, enable `mergeOverlappingRanges` option.
 ```javascript
 var options.plot = {
   lines: [{
@@ -129,7 +129,7 @@ var options.plot = {
     range: [['Sep', 'Nov'], ['Oct', 'Dec']],
     color: 'brown',
     opacity: 0.4,
-    mergeOverlappingAreas: true /* enable */
+    mergeOverlappingRanges: true /* enable */
   }, {
     range: ['Jan', 'Mar'],
     color: 'lightBlue',
