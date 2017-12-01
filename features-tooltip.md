@@ -176,3 +176,48 @@ chart.on('afterShowTooltip', function(info) {
 });
 
 ```
+
+***
+### Control the position of tooltips in multiple charts
+
+Tooltips among multipe charts could be synchronized by few steps
+
+1. Set a public event handler which invokes before showing tooltip.
+2. In this handler, call Chart's `showTooltip` API. This will show a tooltip pointing to the same series item.
+3. Set a public event handler whick invokes before hiding tooltip
+4. In this handler, call Chart's `hideTooltip` API. This will hide a tooltip displaying on screen.
+
+However, `showTooltip`, `hideTooltip` not works on every chart type.
+It works on **Bar**, **Column**, **Line**, **Area**, **BoxPlot** Chart.
+
+Here is the example code:
+```javascript
+chart1 = tui.chart.lineChart(container1, data, options);
+chart2 = tui.chart.lineChart(container2, data, options);
+chart3 = tui.chart.lineChart(container3, data, options);
+
+chart1.on('afterShowTooltip', function(params) { /* 1 */
+    chart2.showTooltip(params); /* 2 */
+    chart3.showTooltip(params);
+});
+chart2.on('afterShowTooltip', function(params) {
+    chart1.showTooltip(params);
+    chart3.showTooltip(params);
+});
+chart3.on('afterShowTooltip', function(params) {
+    chart1.showTooltip(params);
+    chart2.showTooltip(params);
+});
+chart1.on('beforeHideTooltip', function(params) { /* 3 */
+    chart2.hideTooltip(); /* 4 */
+    chart3.hideTooltip();
+});
+chart2.on('beforeHideTooltip', function(params) {
+    chart1.hideTooltip();
+    chart3.hideTooltip();
+});
+chart3.on('beforeHideTooltip', function(params) {
+    chart1.hideTooltip();
+    chart2.hideTooltip();
+});
+```
