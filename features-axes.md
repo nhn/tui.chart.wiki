@@ -195,3 +195,18 @@ c. `dateFormat='YYYY.MM`
 ![image](https://github.nhnent.com/storage/user/429/files/038af6be-6b96-11e6-83d2-c85ce94f2177)
 
 * _[Sample](https://nhnent.github.io/tui.chart/latest/tutorial-sample03-01-line-chart.html)_
+***
+
+### How to define distance between the axis and the label?
+If you want spread to gap the axis and label, you can use labelMargin options.
+
+##### Example
+```javascript
+//...
+var options = {
+    xAxis: {
+        labelMargin: 30
+    }
+};
+tui.chart.columnChart(container, data, options);
+```
