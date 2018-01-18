@@ -120,7 +120,8 @@ var rawData = {
 // custom formatting
 // areaType is kind of rendered area like 'series', 'yAxis', 'xAxis', 'circleLegend', 'legend'
 // valueType is kind of value like 'value', 'x', 'y', 'r'. (default: value)
-// legendName is the representative name of the value(Included if areaType is tooltip, series, or makingSeriesLabel.)
+// legendName is the representative name of the value
+//   (Included if areaType is tooltip, series, or makingSeriesLabel.)
 var options = {
     chart: {
         format: function(value, chartType, areaType, valuetype, legendName) {
