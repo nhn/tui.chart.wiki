@@ -65,9 +65,9 @@ var options = {
 };
 ```
 
-|Chart Type|title|min|max|labelInterval|labelMargin|tickInterval|rotateLabel|type|dateFormat|
-|---|---|---|---|---|---|---|---|---|---|---|
-|Bar|O|O|O|X|O|X|O|x|x|
+|Chart Type|title|min|max|labelInterval|labelMargin|tickInterval|rotateLabel|type|dateFormat|  
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|Bar|O|O|O|X|O|X|O|X|X|
 |Column|O|X|X|O|O|X|O|O|O|
 |Line|O|X|X|O|O|O|O|O|O|
 |Area|O|X|X|O|O|O|O|O|O|
@@ -76,6 +76,7 @@ var options = {
 |Column&Line Combo|O|X|X|O|O|X|O|O|O|
 |Line&Area Combo|O|X|X|O|O|O|O|O|O|
 |Heatmap|O|X|X|O|O|X|O|O|O|
+
 
 ***
 
