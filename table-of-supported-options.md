@@ -56,6 +56,7 @@ var options = {
         min: 0, // minimal tick value
         max: 100, // maximum tick value,
         labelInterval: 2, // interval for representing label
+        labelMargin: 10, // margin between xAxis and text
         tickInterval: 'auto', // automatically adjusting count of tick
         rotateLabel: false, // whether rotate label or not,
         type: 'datetime', // axis type
@@ -64,17 +65,17 @@ var options = {
 };
 ```
 
-|Chart Type|title|min|max|labelInterval|tickInterval|rotateLabel|type|dateFormat|
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Bar|O|O|O|X|X|O|x|x|
-|Column|O|X|X|O|X|O|O|O|
-|Line|O|X|X|O|O|O|O|O|
-|Area|O|X|X|O|O|O|O|O|
-|Bubble|O|O|O|O|X|O|X|X|
-|Scatter|O|O|O|O|X|O|X|X|
-|Column&Line Combo|O|X|X|O|X|O|O|O|
-|Line&Area Combo|O|X|X|O|O|O|O|O|
-|Heatmap|O|X|X|O|X|O|O|O|
+|Chart Type|title|min|max|labelInterval|labelMargin|tickInterval|rotateLabel|type|dateFormat|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Bar|O|O|O|X|O|X|O|x|x|
+|Column|O|X|X|O|O|X|O|O|O|
+|Line|O|X|X|O|O|O|O|O|O|
+|Area|O|X|X|O|O|O|O|O|O|
+|Bubble|O|O|O|O|O|X|O|X|X|
+|Scatter|O|O|O|O|O|X|O|X|X|
+|Column&Line Combo|O|X|X|O|O|X|O|O|O|
+|Line&Area Combo|O|X|X|O|O|O|O|O|O|
+|Heatmap|O|X|X|O|O|X|O|O|O|
 
 ***
 
@@ -89,23 +90,23 @@ var options = {
         max: 100, // maximum tick value
         rotateTitle: false // whether rotate title or not,
         type: 'datetime', // axis type
-        dateFormat: 'YYYY.MM' // format string for formatting datetime type label
+        dateFormat: 'YYYY.MM', // format string for formatting datetime type label
+        labelMargin: 10 // margin between yAxis and label
     }
 };
 ```
 
-|Chart Type|title|align|min|max|rotateTitle|type|dateFormat|
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Bar|O|X|X|X|O|O|O|
-|Column|O|O|O|O|O|X|X|
-|Line|O|X|O|O|O|X|X|
-|Area|O|X|O|O|O|X|X|
-|Bubble|O|X|O|O|O|X|X|
-|Scatter|O|X|O|O|O|X|X|
-|Column&Line Combo|O|X|O|O|O|X|X|
-|Line&Area Combo|O|X|O|O|O|X|X|
-|Heatmap|O|X|X|X|O|O|O|
-
+|Chart Type|title|align|min|max|rotateTitle|type|dateFormat|labelMargin|
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|Bar|O|X|X|X|O|O|O|O|
+|Column|O|O|O|O|O|X|X|O|
+|Line|O|X|O|O|O|X|X|O|
+|Area|O|X|O|O|O|X|X|O|
+|Bubble|O|X|O|O|O|X|X|O|
+|Scatter|O|X|O|O|O|X|X|O|
+|Column&Line Combo|O|X|O|O|O|X|X|O|
+|Line&Area Combo|O|X|O|O|O|X|X|O|
+|Heatmap|O|X|X|X|O|O|O|O|
 ***
 
 ### `series` options for all charts
