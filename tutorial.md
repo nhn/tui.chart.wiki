@@ -21,5 +21,7 @@
   * [Legend](features-legend)
   * [Circle legend](features-circle-legend)
   * [Plot](features-plot)
+  * [Chart Export Menu](chart-export-menu)
+  * [Import chart data from existing table element](import-chart-data-from-existing-table-element)
   * [Table of supported options](table-of-supported-options)
 * [Theme](theme)
