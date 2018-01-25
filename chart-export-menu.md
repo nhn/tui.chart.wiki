@@ -51,3 +51,17 @@ And export menu list items(xls, csv, png, jpeg) are appear depends on whether br
 
 ***
 
+### Specify the name of the file to be exported.
+Using `chartExportMenu.filename` option, you can specify the name of the file to be exported.
+
+##### Example
+
+```javascript
+//...
+var options = {
+    chartExportMenu: {
+        visible: true,
+        filename: 'custom_file_name'  // setting filename
+    }
+};
+```
