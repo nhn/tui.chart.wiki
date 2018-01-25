@@ -71,3 +71,19 @@ chart.on('selectLegend', function(info) {
   console.log(info);
 });
 ```
+***
+
+### Limit the maximum length of the legend name shown in the graph.
+Using `legend.maxWidth` option, you can omit the legend name beyond the length.
+
+##### Example
+
+```javascript
+//...
+var options = {
+    legend: {
+        maxWidth: 70
+    }
+};
+tui.chart.barChart(container, data, options);
+```
