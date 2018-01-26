@@ -21,8 +21,8 @@ And basically chart export menu appear on tabular data structure.
 
 Coordinate data, tree data structure not supported.
 
-<br>
 ### Option
+
 #### Visible option
 Using `chartExportMenu.visible` option to set visibility.
 
@@ -60,7 +60,6 @@ Using `chartExportMenu.filename` option, you can specify the name of the file to
 //...
 var options = {
     chartExportMenu: {
-        visible: true,
         filename: 'custom_file_name'  // setting filename
     }
 };
