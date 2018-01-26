@@ -256,26 +256,30 @@ var options = {
     legend: {
         align: 'top', // legend align
         visible: true, // whether visible or not
-        showCheckbox: true // whether show checkbox or not
+        showCheckbox: true, // whether show checkbox or not
+        maxWidth: 100 // maximum width of legend label, it will be abbreviated if longer
     }
 };
 ```
 
-|Chart Type|align|visible|showCheckbox|
-|---|:---:|:---:|:---:|
-|Bar|O|O|O|
-|Column|O|O|O|
-|Line|O|O|O|
-|Area|O|O|O|
-|Bubble|O|O|O|
-|Scatter|O|O|O|
-|Pie|O|O|O|
-|Column&Line Combo|O|O|O|
-|Pie&Donut Combo|O|O|O|
-|Line&Area Combo|O|O|O|
-|Map|O|X|X|
-|Heatmap|O|X|X|
-|Treemap|O|X|X|
+|Chart Type|align|visible|showCheckbox|maxWidth|
+|---|:---:|:---:|:---:|:---:|
+|Bar|O|O|O|O|
+|Column|O|O|O|O|
+|Line|O|O|O|O|
+|Area|O|O|O|O|
+|Bubble|O|O|O|O|
+|Scatter|O|O|O|O|
+|Pie|O|O|O|O|
+|Column&Line Combo|O|O|O|O|
+|Pie&Donut Combo|O|O|O|O|
+|Line&Area Combo|O|O|O|O|
+|Line&Scatter Combo|O|O|O|O|
+|Map|O|X|X|X|
+|Heatmap|O|X|X|X|
+|Treemap|O|X|X|X|
+|Radial|O|O|O|O|
+|Boxplot|O|O|O|O|
 
 ***
 
@@ -338,4 +342,3 @@ var options = {
 |Column&Line Combo|X|
 |Pie&Donut Combo|X|
 |Line&Area Combo|X|
-
