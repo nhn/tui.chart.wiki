@@ -136,6 +136,7 @@ var options = {
 |Map|O|X|
 |Heatmap|O|X|
 |Treemap|O|X|
+|Boxplot|X|X|
 
 ***
 
