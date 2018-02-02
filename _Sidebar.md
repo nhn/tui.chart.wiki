@@ -1,6 +1,6 @@
-#### [Getting started](getting-started)
+#### [Getting started](https://github.com/nhnent/tui.chart/blob/production/docs/wiki/getting-started.md)
 
-#### [Tutorial](tutorial)
+#### [Tutorial](https://github.com/nhnent/tui.chart/tree/production/docs/wiki#tutorial)
 
 * Chart Types
   * [Bar, Column chart](chart-types-bar,column)
