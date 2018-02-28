@@ -1,6 +1,7 @@
 ## Tutorials
 * [Getting Started](https://github.com/nhnent/tui.chart/blob/production/docs/wiki/getting-started.md)
 * [Discover more](https://github.com/nhnent/tui.chart/blob/production/docs/wiki/README.md)
+* [Discover more (v3.0.0 ~)](https://github.com/nhnent/tui.chart/blob/production/docs/wiki/README-v3.md)
 
 ## Documents
 
