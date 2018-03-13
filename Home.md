@@ -1,6 +1,6 @@
 ## Tutorials
-* [Getting Started](https://github.com/nhnent/tui.chart/blob/production/docs/wiki/getting-started.md)
-* [Discover more](https://github.com/nhnent/tui.chart/blob/production/docs/wiki/README.md)
+* [Getting Started](https://github.com/nhnent/tui.chart/blob/master/docs/wiki/getting-started.md)
+* [Discover more](https://github.com/nhnent/tui.chart/blob/master/docs/wiki/README.md)
 
 ## Documents
 
@@ -8,3 +8,4 @@
 * [Contribution Guide](https://github.com/nhnent/tui.chart/blob/production/CONTRIBUTING.md)
 * [Commit Message Convention](https://github.com/nhnent/tui.chart/blob/production/docs/COMMIT_MESSAGE_CONVENTION.md)
 * [API & Examples](https://nhnent.github.io/tui.chart/latest)
+* [v3.0.0 Migration Guide (Korean)](https://github.com/nhnent/tui.chart/blob/master/docs/wiki/v3.0.0-migration-guide-kor.md)
