@@ -8,4 +8,4 @@
 * [Contribution Guide](https://github.com/nhnent/tui.chart/blob/production/CONTRIBUTING.md)
 * [Commit Message Convention](https://github.com/nhnent/tui.chart/blob/production/docs/COMMIT_MESSAGE_CONVENTION.md)
 * [API & Examples](https://nhnent.github.io/tui.chart/latest)
-* [v3.0.1 Migration Guide (Korean)](https://github.com/nhnent/tui.chart/blob/master/docs/v3.0.1-migration-guide-en.md)
+* [v3.0.1 Migration Guide](https://github.com/nhnent/tui.chart/blob/master/docs/v3.0.1-migration-guide-en.md)
