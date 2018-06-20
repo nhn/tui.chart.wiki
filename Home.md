@@ -1,4 +1,4 @@
-## Tutorials
+## Tutorials!
 * [Getting Started](https://github.com/nhnent/tui.chart/blob/master/docs/wiki/getting-started.md)
 * [Discover more](https://github.com/nhnent/tui.chart/blob/master/docs/wiki/README.md)
 
